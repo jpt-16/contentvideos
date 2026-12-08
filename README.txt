@@ -28,6 +28,10 @@ CHOICES AND DEVIATIONS FROM THE BRIEF (please read)
   1. 3D, not flat 2D. You asked for 3D animation mid-build, so the characters and rooms are real 3D, blocky low-poly
      figures in flat colours (the semigenius look in your references) instead of the brief's 6 px outlined 2D style.
      Palette hexes from the brief are kept for skin, clothes, rooms and accents. No outlines, 15% vignette, no film grain.
+     Character detail pass (v2): rounded skull + jaw, big eyes with iris/pupil/glint, lashes, blush, nose, teeth and tongue
+     when talking, ears, layered hair, hoodie drawstrings/pocket, striped sweater, cardigan with lapels/buttons/lanyard
+     badge, glasses, floral dress and bun, cuffs, hands with fingers/fists, belts, trouser cuffs, shoes with soles, plus
+     key/fill/rim lighting.
   2. Carnile UI = the real carnile.com "Ask Carnile" panel, copied from the screenshot you sent
      (references/carnile_panel_reference.jpg): blue orb, "Ask Carnile / Find your way in", "Carnile asked" label, grey
      question text, the two quick-reply pills ("I don't know yet", "Show me what you mean") and the "Answer, or ask anything

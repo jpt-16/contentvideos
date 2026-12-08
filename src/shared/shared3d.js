@@ -40,7 +40,10 @@ export function lights(scene, o = {}) {
   scene.add(new THREE.HemisphereLight(o.sky || '#ffffff', o.ground || '#b9a98f', o.hemi ?? 1.15));
   const d = new THREE.DirectionalLight(o.sun || '#fff4e0', o.int ?? 2.0); d.position.set(...(o.pos || [3, 6, 5]));
   d.castShadow = true; d.shadow.mapSize.set(2048, 2048); const c = d.shadow.camera; c.left = -7; c.right = 7; c.top = 7; c.bottom = -7; c.near = 0.5; c.far = 25; d.shadow.bias = -0.0004;
-  scene.add(d); return d;
+  scene.add(d);
+  const fill = new THREE.DirectionalLight(o.fill || '#cfe0ff', o.fillInt ?? 0.55); fill.position.set(-4, 3, 6); scene.add(fill);
+  const rim = new THREE.DirectionalLight('#ffffff', o.rimInt ?? 0.5); rim.position.set(0, 4, -6); scene.add(rim);
+  return d;
 }
 export const mat = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, roughness: 0.85, metalness: 0 }, o));
 export function box(w, h, d, m, r = 0.025) {
@@ -65,72 +68,111 @@ const SPEC = {
   counselor: { skin: '#c98e68', top: '#3d8361', hair: '#7a6a62', pants: '#333a3a', brow: '#4a403c' },
   grandma: { skin: '#e6c29e', top: '#e88aa0', hair: '#cfcfd8', pants: '#6b4a6b', brow: '#9a9aa6' },
 };
+const shade = (c, a) => '#' + new THREE.Color(c).offsetHSL(0, 0, a).getHexString();
+const IRIS = { dylan: '#4a2a14', jason: '#3a2a1e', counselor: '#4f6b3a', grandma: '#5c7fa6' };
 export function makeChar(kind, o = {}) {
   const S = SPEC[kind], root = new THREE.Group(), K = {};
-  const skin = mat(S.skin), top = mat(S.top), hairM = mat(S.hair);
-  const dark = mat('#1d1d2b', { roughness: 1 });
-  // torso
-  K.torso = at(box(0.64, 0.74, 0.36, top, 0.06), 0, 0.37, 0); root.add(K.torso);
-  if (kind === 'dylan') { const hood = at(box(0.5, 0.2, 0.26, mat('#2c4182'), 0.09), 0, 0.74, -0.02); root.add(hood); [-0.07, 0.07].forEach(x => root.add(at(box(0.02, 0.2, 0.01, mat('#eee')), x, 0.58, 0.185))); }
-  if (kind === 'counselor') { root.add(at(box(0.2, 0.34, 0.02, mat('#fff')), 0, 0.55, 0.185)); [-0.1, 0.1].forEach(x => root.add(at(box(0.02, 0.5, 0.01, mat('#2b3a67')), x, 0.45, 0.19))); root.add(at(box(0.13, 0.17, 0.02, mat('#fff')), 0, 0.16, 0.2)); root.add(at(box(0.05, 0.05, 0.01, mat('#c98e68')), -0.02, 0.18, 0.212)); }
-  if (kind === 'jason') root.add(at(box(0.3, 0.07, 0.3, mat('#c98f17'), 0.03), 0, 0.73, 0));
-  if (kind === 'grandma') [[-.2, .5], [.15, .3], [.22, .55], [-.1, .2]].forEach(a => root.add(at(box(0.07, 0.07, 0.01, mat('#fff6a8')), a[0], a[1], 0.185)));
-  if (o.apron) { root.add(at(box(0.5, 0.62, 0.03, mat('#f7f4ea'), 0.03), 0, 0.33, 0.19)); root.add(at(box(0.3, 0.14, 0.02, mat('#f4b942')), 0, 0.2, 0.215)); }
-  // neck + head
-  K.neck = at(box(0.2, 0.12, 0.2, skin), 0, 0.77, 0); root.add(K.neck);
-  K.headP = at(new THREE.Group(), 0, 0.8, 0); root.add(K.headP);
-  const head = at(box(0.7, 0.7, 0.64, skin, 0.1), 0, 0.37, 0); K.headP.add(head);
-  [-1, 1].forEach(s => K.headP.add(at(box(0.05, 0.16, 0.12, skin), s * 0.37, 0.36, 0)));
-  const face = new THREE.Group(); face.position.set(0, 0.37, 0.32); K.headP.add(face); K.face = face;
-  // eyes
-  K.eye = []; K.pupil = []; K.lid = []; K.brow = []; K.bag = [];
-  const eyeW = mat('#ffffff', { roughness: 0.5 });
-  [-1, 1].forEach((s, i) => {
-    const w = at(box(0.17, 0.18, 0.03, eyeW, 0.03), s * 0.16, 0.05, 0.0); face.add(w); K.eye.push(w);
-    const p = at(box(0.085, 0.1, 0.02, mat('#2a1a14', { roughness: 0.4 }), 0.02), s * 0.16, 0.05, 0.026); face.add(p); K.pupil.push(p);
-    const l = at(box(0.18, 0.19, 0.03, skin, 0.03), s * 0.16, 0.05, 0.04); face.add(l); K.lid.push(l);
-    const b = at(box(0.19, 0.04, 0.03, mat(S.brow)), s * 0.16, 0.2, 0.02); face.add(b); K.brow.push(b);
-    const g = at(box(0.15, 0.03, 0.02, mat('#4a2f4f')), s * 0.16, -0.06, 0.015); face.add(g); K.bag.push(g);
-  });
-  face.add(at(box(0.07, 0.09, 0.06, mat(S.skin).clone()), 0, -0.07, 0.03));
-  K.mouth = at(box(0.2, 0.04, 0.03, mat('#3a1520', { roughness: 0.6 }), 0.015), 0, -0.2, 0.0); face.add(K.mouth);
-  K.corner = [-1, 1].map(s => { const c = at(box(0.075, 0.04, 0.03, mat('#3a1520')), s * 0.125, -0.2, 0.0); face.add(c); return c; });
-  K.tongue = at(box(0.14, 0.04, 0.005, mat('#e8737a')), 0, -0.22, 0.017); face.add(K.tongue);
-  K.sweat = at(new THREE.Mesh(new THREE.SphereGeometry(0.05, 12, 12), mat('#9fd8ff', { roughness: 0.2 })), 0.26, 0.24, 0.02); K.sweat.scale.set(0.8, 1.3, 0.6); face.add(K.sweat);
-  // hair
-  const H = new THREE.Group(); K.headP.add(H);
-  const hb = (w, h, d, x, y, z, rx = 0, ry = 0, rz = 0) => { const m = at(box(w, h, d, hairM, 0.03), x, y, z); m.rotation.set(rx, ry, rz); H.add(m); return m; };
-  K.spikes = [];
+  const skin = mat(S.skin, { roughness: 0.7 }), skinD = mat(shade(S.skin, -0.1), { roughness: 0.8 }), top = mat(S.top), topD = mat(shade(S.top, -0.1)), topL = mat(shade(S.top, 0.08));
+  const hairM = mat(S.hair, { roughness: 0.55 }), hairL = mat(shade(S.hair, 0.09), { roughness: 0.5 }), dark = mat('#1d1d2b', { roughness: 0.9 });
+  const add = (parent, m, x, y, z, rx = 0, ry = 0, rz = 0) => { at(m, x, y, z); m.rotation.set(rx, ry, rz); parent.add(m); return m; };
+  // ---- torso: chest + waist, rounded shoulders, hem ----
+  K.torso = at(new THREE.Group(), 0, 0.37, 0); root.add(K.torso);
+  add(K.torso, box(0.68, 0.5, 0.38, top, 0.09), 0, 0.12, 0); add(K.torso, box(0.6, 0.34, 0.35, top, 0.07), 0, -0.2, 0);
+  add(K.torso, box(0.62, 0.06, 0.36, topD, 0.02), 0, -0.36, 0);
+  [-1, 1].forEach(s => { const b = new THREE.Mesh(new THREE.SphereGeometry(0.115, 14, 12), top); b.castShadow = true; add(root, b, s * 0.4, 0.66, 0); });
+  add(root, box(0.62, 0.05, 0.37, mat('#2b2b33'), 0.02), 0, 0.03, 0);   // belt
+  add(root, box(0.07, 0.05, 0.02, mat('#d8c27a')), 0, 0.03, 0.19);
   if (kind === 'dylan') {
-    hb(0.74, 0.2, 0.68, 0, 0.78, -0.01); hb(0.74, 0.34, 0.12, 0, 0.55, -0.3); hb(0.1, 0.3, 0.6, -0.36, 0.62, 0); hb(0.1, 0.3, 0.6, 0.36, 0.62, 0); hb(0.5, 0.1, 0.1, 0.05, 0.7, 0.32, 0.1, 0, 0.1);
-    [[-0.25, 0.95, 0.1, 0.3], [0.0, 1.0, 0.05, -0.1], [0.24, 0.96, 0.0, -0.35], [-0.1, 0.95, -0.2, 0.15], [0.3, 0.9, 0.2, -0.5]].forEach(a => hb(0.12, 0.2, 0.12, a[0], a[1], a[2], 0, 0, a[3]));
-    [[-0.32, 0.92, -0.1, 0.8], [0.12, 1.03, 0.2, -0.3], [0.34, 0.86, -0.1, -0.9]].forEach(a => K.spikes.push(hb(0.11, 0.22, 0.11, a[0], a[1], a[2], 0, 0, a[3])));
-  } else if (kind === 'jason') {
-    hb(0.74, 0.18, 0.68, 0, 0.77, -0.01); hb(0.74, 0.34, 0.1, 0, 0.55, -0.3); hb(0.08, 0.3, 0.6, -0.37, 0.6, 0); hb(0.08, 0.3, 0.6, 0.37, 0.6, 0); hb(0.6, 0.09, 0.08, -0.05, 0.69, 0.32, 0, 0, 0.05);
-  } else if (kind === 'counselor') {
-    hb(0.78, 0.2, 0.72, 0, 0.78, -0.01); hb(0.8, 0.7, 0.14, 0, 0.35, -0.34); hb(0.1, 0.62, 0.66, -0.39, 0.4, -0.02); hb(0.1, 0.62, 0.66, 0.39, 0.4, -0.02); hb(0.5, 0.1, 0.1, 0.1, 0.7, 0.33, 0, 0, -0.1);
-    const gm = mat('#2b2b2b', { roughness: 0.5 });
-    [-1, 1].forEach(s => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.115, 0.014, 8, 20), gm); r.position.set(s * 0.16, 0.42, 0.335); K.headP.add(r); });
-    K.headP.add(at(box(0.08, 0.015, 0.015, gm), 0, 0.46, 0.335));
-  } else if (kind === 'grandma') {
-    hb(0.74, 0.2, 0.68, 0, 0.78, -0.01); hb(0.74, 0.3, 0.1, 0, 0.58, -0.3); hb(0.08, 0.25, 0.6, -0.37, 0.65, 0); hb(0.08, 0.25, 0.6, 0.37, 0.65, 0);
-    const bun = at(new THREE.Mesh(new THREE.SphereGeometry(0.19, 16, 16), hairM), 0, 1.0, -0.12); bun.castShadow = true; H.add(bun);
+    const hm = mat('#2c4182'); add(root, box(0.52, 0.2, 0.2, hm, 0.08), 0, 0.77, -0.1); add(root, box(0.12, 0.16, 0.22, hm, 0.05), -0.25, 0.76, 0.0); add(root, box(0.12, 0.16, 0.22, hm, 0.05), 0.25, 0.76, 0.0);
+    [-0.06, 0.06].forEach(x => { add(root, box(0.025, 0.2, 0.012, mat('#eee')), x, 0.58, 0.195); add(root, box(0.035, 0.03, 0.02, mat('#bbb')), x, 0.47, 0.195); });
+    add(root, box(0.4, 0.17, 0.03, topD, 0.03), 0, 0.2, 0.2);
   }
-  K.phones = new THREE.Group(); K.phones.visible = false; K.headP.add(K.phones);
-  { const pm = mat('#e5484d'); [-1, 1].forEach(s => K.phones.add(at(box(0.1, 0.24, 0.22, pm, 0.04), s * 0.4, 0.37, 0))); const band = at(box(0.76, 0.06, 0.06, mat('#2b2b3a')), 0, 0.84, 0); K.phones.add(band); }
-  K.cheeks = [];
-  // arms
-  K.arm = [-1, 1].map(s => {
-    const sh = at(new THREE.Group(), s * 0.41, 0.66, 0), up = at(box(0.18, 0.42, 0.18, top, 0.05), 0, -0.19, 0);
-    const el = at(new THREE.Group(), 0, -0.38, 0), fo = at(box(0.16, 0.36, 0.16, top, 0.05), 0, -0.17, 0), hand = at(box(0.17, 0.15, 0.17, skin, 0.05), 0, -0.4, 0);
-    const thumb = at(box(0.06, 0.16, 0.06, skin, 0.025), 0.0, -0.5, 0.05);
-    sh.add(up, el); el.add(fo, hand, thumb); root.add(sh); return { sh, el, hand, thumb };
+  if (kind === 'jason') { add(root, box(0.32, 0.075, 0.32, topD, 0.03), 0, 0.745, 0); add(root, box(0.69, 0.05, 0.39, mat('#f3e3b5'), 0.02), 0, 0.5, 0.0); add(root, box(0.69, 0.05, 0.39, mat('#f3e3b5'), 0.02), 0, 0.4, 0.0); }
+  if (kind === 'counselor') {
+    add(root, box(0.22, 0.38, 0.02, mat('#fff'), 0.01), 0, 0.56, 0.19); [-1, 1].forEach(s => { add(root, box(0.09, 0.16, 0.02, mat('#fff'), 0.01), s * 0.08, 0.72, 0.2, 0, 0, s * -0.5); add(root, box(0.1, 0.46, 0.025, mat(shade(S.top, -0.08)), 0.01), s * 0.19, 0.5, 0.2, 0, 0, s * 0.18); add(root, box(0.17, 0.15, 0.03, topD, 0.02), s * 0.22, 0.12, 0.2); });
+    [0.34, 0.2, 0.06].forEach(y => { const b = new THREE.Mesh(new THREE.SphereGeometry(0.018, 8, 8), dark); add(root, b, 0.0, y + 0.08, 0.215); });
+    [-1, 1].forEach(s => add(root, box(0.012, 0.52, 0.01, mat('#2b3a67')), s * 0.09, 0.45, 0.215, 0, 0, s * 0.12));
+    add(root, box(0.14, 0.18, 0.02, mat('#fff'), 0.02), 0, 0.15, 0.225); add(root, box(0.05, 0.05, 0.01, mat('#c98e68')), -0.03, 0.18, 0.238); add(root, box(0.06, 0.012, 0.01, mat('#888')), 0.03, 0.17, 0.238);
+  }
+  if (kind === 'grandma') {
+    [[-.2, .5], [.15, .3], [.22, .55], [-.1, .2], [.0, .6], [-.25, .3]].forEach(a => { const f = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.012, 8), mat('#fff6a8')); f.rotation.x = Math.PI / 2; add(root, f, a[0], a[1], 0.195); });
+    add(root, box(0.3, 0.07, 0.34, mat('#fff'), 0.03), 0, 0.745, 0); const br = new THREE.Mesh(new THREE.SphereGeometry(0.03, 8, 8), mat('#e5484d')); add(root, br, 0.0, 0.7, 0.2);
+  }
+  if (o.apron) { add(root, box(0.5, 0.62, 0.03, mat('#f7f4ea'), 0.03), 0, 0.33, 0.2); add(root, box(0.3, 0.14, 0.02, mat('#f4b942'), 0.02), 0, 0.2, 0.225); [-1, 1].forEach(s => add(root, box(0.03, 0.4, 0.02, mat('#f7f4ea')), s * 0.2, 0.62, 0.1, 0.5, 0, s * 0.4)); }
+  // ---- neck + head (rounder: upper skull + narrower jaw) ----
+  add(root, box(0.22, 0.14, 0.22, skin, 0.05), 0, 0.77, 0);
+  K.headP = at(new THREE.Group(), 0, 0.8, 0); root.add(K.headP);
+  add(K.headP, box(0.7, 0.56, 0.64, skin, 0.14), 0, 0.44, 0); add(K.headP, box(0.62, 0.24, 0.58, skin, 0.1), 0, 0.12, 0.01);
+  [-1, 1].forEach(s => { add(K.headP, box(0.05, 0.16, 0.12, skin, 0.03), s * 0.37, 0.36, 0); add(K.headP, box(0.02, 0.09, 0.07, skinD, 0.01), s * 0.395, 0.36, 0.01); });
+  const face = new THREE.Group(); face.position.set(0, 0.37, 0.32); K.headP.add(face); K.face = face;
+  K.eye = []; K.pupil = []; K.lid = []; K.brow = []; K.bag = []; K.cheek = [];
+  const eyeW = mat('#ffffff', { roughness: 0.4 }), irisM = mat(IRIS[kind], { roughness: 0.3 });
+  [-1, 1].forEach((s) => {
+    K.eye.push(add(face, box(0.19, 0.2, 0.03, eyeW, 0.05), s * 0.16, 0.05, 0.0));
+    const pg = new THREE.Group(); face.add(pg); add(pg, box(0.12, 0.14, 0.02, irisM, 0.04), 0, 0, 0); add(pg, box(0.06, 0.08, 0.015, mat('#0c0806', { roughness: 0.3 }), 0.02), 0, 0, 0.012); add(pg, box(0.03, 0.03, 0.012, mat('#fff', { roughness: 0.2 })), 0.025, 0.03, 0.022); K.pupil.push(pg);
+    const lid = add(face, box(0.2, 0.21, 0.03, skin, 0.05), s * 0.16, 0.05, 0.045); add(lid, box(0.2, 0.022, 0.012, dark, 0.005), 0, -0.1, 0.018);
+    if (kind === 'counselor' || kind === 'grandma') add(lid, box(0.05, 0.02, 0.012, dark, 0.005), s * 0.1, -0.1, 0.018, 0, 0, s * -0.4);
+    K.lid.push(lid);
+    K.brow.push(add(face, box(0.2, 0.045, 0.03, mat(S.brow), 0.02), s * 0.16, 0.2, 0.02));
+    K.bag.push(add(face, box(0.16, 0.03, 0.02, mat('#4a2f4f'), 0.01), s * 0.16, -0.07, 0.015));
+    const ch = new THREE.Mesh(new THREE.CircleGeometry(0.06, 14), new THREE.MeshBasicMaterial({ color: '#ff7a8a', transparent: true, opacity: 0.28 })); add(face, ch, s * 0.25, -0.1, 0.033); K.cheek.push(ch);
   });
-  // legs
+  add(face, box(0.06, 0.1, 0.06, skin, 0.025), 0, -0.04, 0.035); add(face, box(0.1, 0.045, 0.05, skin, 0.02), 0, -0.1, 0.04);
+  [-1, 1].forEach(s => add(face, box(0.025, 0.02, 0.02, skinD, 0.008), s * 0.03, -0.115, 0.06));
+  K.mouth = add(face, box(0.2, 0.04, 0.03, mat('#3a1520', { roughness: 0.6 }), 0.015), 0, -0.2, 0.0); face.add(K.mouth);
+  K.teeth = add(face, box(0.17, 0.035, 0.008, mat('#fff'), 0.004), 0, -0.19, 0.016);
+  K.corner = [-1, 1].map(s => add(face, box(0.075, 0.04, 0.03, mat('#3a1520'), 0.015), s * 0.125, -0.2, 0.0));
+  K.tongue = add(face, box(0.13, 0.04, 0.005, mat('#e8737a'), 0.01), 0, -0.22, 0.017);
+  K.sweat = add(face, new THREE.Mesh(new THREE.SphereGeometry(0.05, 12, 12), mat('#9fd8ff', { roughness: 0.2 })), 0.26, 0.24, 0.02); K.sweat.scale.set(0.8, 1.3, 0.6);
+  // ---- hair ----
+  const H = new THREE.Group(); K.headP.add(H); K.spikes = [];
+  const hb = (w, h, d, x, y, z, rx = 0, ry = 0, rz = 0, m = hairM) => add(H, box(w, h, d, m, 0.04), x, y, z, rx, ry, rz);
+  if (kind === 'dylan') {
+    hb(0.76, 0.22, 0.7, 0, 0.78, -0.01); hb(0.76, 0.36, 0.12, 0, 0.55, -0.31); hb(0.1, 0.34, 0.62, -0.37, 0.62, 0); hb(0.1, 0.34, 0.62, 0.37, 0.62, 0);
+    hb(0.52, 0.1, 0.1, 0.05, 0.71, 0.33, 0.1, 0, 0.1); hb(0.2, 0.12, 0.1, -0.22, 0.68, 0.33, 0, 0, -0.3); hb(0.18, 0.1, 0.08, 0.25, 0.67, 0.32, 0, 0, 0.5);
+    hb(0.08, 0.2, 0.1, -0.37, 0.4, 0.2); hb(0.08, 0.2, 0.1, 0.37, 0.4, 0.2);
+    [[-0.25, 0.97, 0.1, 0.3], [0.0, 1.03, 0.05, -0.1], [0.24, 0.98, 0.0, -0.35], [-0.1, 0.97, -0.2, 0.15], [0.3, 0.92, 0.2, -0.5], [-0.3, 0.9, -0.15, 0.6]].forEach((a, i) => hb(0.13, 0.22, 0.13, a[0], a[1], a[2], 0, 0, a[3], i % 2 ? hairL : hairM));
+    [[-0.34, 0.95, -0.1, 0.9], [0.12, 1.06, 0.2, -0.3], [0.34, 0.88, -0.1, -1.0]].forEach(a => K.spikes.push(hb(0.12, 0.24, 0.12, a[0], a[1], a[2], 0, 0, a[3])));
+  } else if (kind === 'jason') {
+    hb(0.76, 0.2, 0.7, 0, 0.78, -0.01); hb(0.76, 0.36, 0.1, 0, 0.55, -0.31); hb(0.09, 0.32, 0.62, -0.37, 0.6, 0); hb(0.09, 0.32, 0.62, 0.37, 0.6, 0);
+    hb(0.62, 0.1, 0.09, -0.06, 0.71, 0.33, 0, 0, 0.06); hb(0.3, 0.09, 0.09, 0.2, 0.74, 0.33, 0, 0, -0.18, hairL); hb(0.46, 0.05, 0.3, -0.05, 0.9, 0.05, 0, 0, 0.05, hairL);
+    hb(0.07, 0.14, 0.08, -0.37, 0.4, 0.2); hb(0.07, 0.14, 0.08, 0.37, 0.4, 0.2);
+  } else if (kind === 'counselor') {
+    hb(0.8, 0.22, 0.74, 0, 0.79, -0.01); hb(0.82, 0.74, 0.14, 0, 0.36, -0.35); hb(0.1, 0.66, 0.68, -0.4, 0.4, -0.02); hb(0.1, 0.66, 0.68, 0.4, 0.4, -0.02);
+    hb(0.5, 0.1, 0.1, 0.1, 0.71, 0.33, 0, 0, -0.1); hb(0.3, 0.1, 0.09, -0.2, 0.7, 0.33, 0, 0, 0.12, hairL); [-1, 1].forEach(s => hb(0.14, 0.14, 0.3, s * 0.4, 0.04, 0.05, 0, 0, s * -0.4));
+    add(H, box(0.04, 0.12, 0.05, mat('#e5484d'), 0.01), -0.36, 0.72, 0.28);
+    const gm = mat('#262626', { roughness: 0.4 }); [-1, 1].forEach(s => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.115, 0.014, 8, 22), gm); r.position.set(s * 0.16, 0.42, 0.335); K.headP.add(r); });
+    add(K.headP, box(0.08, 0.015, 0.015, gm), 0, 0.46, 0.335); [-1, 1].forEach(s => add(K.headP, box(0.012, 0.012, 0.3, gm), s * 0.275, 0.45, 0.19));
+  } else if (kind === 'grandma') {
+    hb(0.76, 0.22, 0.7, 0, 0.78, -0.01); hb(0.76, 0.32, 0.1, 0, 0.58, -0.31); hb(0.09, 0.28, 0.62, -0.37, 0.64, 0); hb(0.09, 0.28, 0.62, 0.37, 0.64, 0);
+    [[-0.3, 0.74, 0.3], [-0.1, 0.78, 0.33], [0.1, 0.78, 0.33], [0.3, 0.74, 0.3], [-0.4, 0.5, 0.2], [0.4, 0.5, 0.2]].forEach(a => { const c = new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 10), hairL); c.castShadow = true; add(H, c, a[0], a[1], a[2]); });
+    const bun = new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 14), hairL); bun.castShadow = true; add(H, bun, 0, 1.0, -0.12); add(H, box(0.34, 0.05, 0.34, mat('#e88aa0'), 0.02), 0, 0.88, -0.12);
+    const gm = mat('#8a6a3a', { roughness: 0.4 }); [-1, 1].forEach(s => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.012, 8, 20), gm); r.position.set(s * 0.16, 0.42, 0.335); K.headP.add(r); }); add(K.headP, box(0.08, 0.014, 0.014, gm), 0, 0.46, 0.335);
+  }
+  // headphones around the neck (Dylan at 3 am)
+  K.phones = new THREE.Group(); K.phones.visible = false; root.add(K.phones);
+  { const pm = mat('#e5484d'), band = new THREE.Mesh(new THREE.TorusGeometry(0.27, 0.035, 8, 26), mat('#2b2b3a')); band.rotation.x = Math.PI / 2; band.position.set(0, 0.8, 0); band.scale.set(1, 1.1, 1); K.phones.add(band); [-1, 1].forEach(s => { add(K.phones, box(0.1, 0.22, 0.2, pm, 0.05), s * 0.27, 0.66, 0.14); add(K.phones, box(0.04, 0.16, 0.16, mat('#2b2b3a'), 0.02), s * 0.33, 0.66, 0.14); }); }
+  // ---- arms with cuffs and hands with fingers ----
+  const cuffM = kind === 'dylan' ? topD : kind === 'jason' ? topD : kind === 'counselor' ? mat('#fff') : mat('#fff');
+  K.arm = [-1, 1].map(s => {
+    const sh = at(new THREE.Group(), s * 0.41, 0.66, 0), up = at(box(0.19, 0.44, 0.19, top, 0.06), 0, -0.2, 0);
+    const el = at(new THREE.Group(), 0, -0.38, 0), fo = at(box(0.17, 0.38, 0.17, top, 0.06), 0, -0.17, 0);
+    const cuff = at(box(0.19, 0.07, 0.19, cuffM, 0.025), 0, -0.34, 0);
+    const hand = at(new THREE.Group(), 0, -0.4, 0);
+    add(hand, box(0.16, 0.12, 0.08, skin, 0.035), 0, -0.04, 0);
+    const fingers = new THREE.Group(); hand.add(fingers); for (let i = 0; i < 4; i++) add(fingers, box(0.034, 0.1, 0.05, skin, 0.014), -0.055 + i * 0.037, -0.13, 0);
+    const fist = add(hand, box(0.17, 0.15, 0.17, skin, 0.06), 0, -0.07, 0); add(fist, box(0.14, 0.012, 0.02, skinD), 0, 0.0, 0.085); fist.visible = false;
+    const thumbOpen = add(hand, box(0.04, 0.09, 0.045, skin, 0.016), s * -0.1, -0.06, 0.03, 0, 0, s * 0.4);
+    const thumb = at(box(0.06, 0.16, 0.06, skin, 0.025), 0, -0.5, 0.05); thumb.visible = false;
+    if (kind === 'jason' && s < 0) add(el, box(0.18, 0.03, 0.18, mat('#2b2b33'), 0.01), 0, -0.3, 0), add(el, box(0.09, 0.02, 0.02, mat('#8fd6ff')), 0, -0.3, 0.095);
+    sh.add(up, el); el.add(fo, cuff, hand, thumb); root.add(sh); return { sh, el, hand, thumb, fingers, fist, thumbOpen };
+  });
+  // ---- legs with cuffs, shoes and soles ----
+  const pantsM = mat(S.pants), shoeM = mat('#2a2a33', { roughness: 0.6 }), soleM = mat('#f2f2f2');
   K.leg = [-1, 1].map(s => {
     const g = at(new THREE.Group(), s * 0.17, 0.0, 0); root.add(g);
-    if (o.stand) { g.add(at(box(0.24, 0.5, 0.26, mat(S.pants), 0.05), 0, -0.28, 0), at(box(0.22, 0.44, 0.24, mat(S.pants), 0.05), 0, -0.72, 0), at(box(0.24, 0.1, 0.34, mat('#222'), 0.04), 0, -0.98, 0.05)); }
-    else { g.add(at(box(0.24, 0.22, 0.56, mat(S.pants), 0.05), 0, -0.02, 0.28), at(box(0.22, 0.5, 0.24, mat(S.pants), 0.05), 0, -0.3, 0.52), at(box(0.24, 0.1, 0.34, mat('#222'), 0.04), 0, -0.58, 0.58)); }
+    if (o.stand) { add(g, box(0.25, 0.52, 0.27, pantsM, 0.06), 0, -0.28, 0); add(g, box(0.23, 0.44, 0.25, pantsM, 0.06), 0, -0.72, 0); add(g, box(0.25, 0.05, 0.27, mat(shade(S.pants, -0.06))), 0, -0.93, 0); add(g, box(0.25, 0.1, 0.36, shoeM, 0.05), 0, -0.99, 0.05); add(g, box(0.26, 0.03, 0.37, soleM, 0.01), 0, -1.04, 0.05); }
+    else { add(g, box(0.25, 0.23, 0.56, pantsM, 0.06), 0, -0.02, 0.28); add(g, box(0.23, 0.5, 0.25, pantsM, 0.06), 0, -0.3, 0.52); add(g, box(0.25, 0.05, 0.27, mat(shade(S.pants, -0.06))), 0, -0.52, 0.52); add(g, box(0.25, 0.1, 0.36, shoeM, 0.05), 0, -0.58, 0.58); add(g, box(0.26, 0.03, 0.37, soleM, 0.01), 0, -0.63, 0.58); }
     return g;
   });
   root.traverse(m => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
@@ -158,7 +200,7 @@ export function makeChar(kind, o = {}) {
       root.children.forEach(c => { });
       [0, 1].forEach(i => {
         const s = i ? 1 : -1, lidF = Math.max(p.blink, p.lid), h = 0.19 * lidF;
-        K.lid[i].visible = lidF > 0.02; K.lid[i].scale.y = Math.max(0.01, lidF); K.lid[i].position.y = 0.05 + 0.095 - (0.19 * lidF) / 2; K.lid[i].position.z = 0.045;
+        K.lid[i].visible = lidF > 0.02; K.lid[i].scale.y = Math.max(0.01, lidF); K.lid[i].position.y = 0.05 + 0.105 - (0.21 * lidF) / 2; K.lid[i].position.z = 0.045;
         K.pupil[i].position.set(s * 0.16 + p.lx * 0.035, 0.05 + p.ly * 0.035, 0.026);
         K.eye[i].material.color.set(p.red > 0.05 ? '#ffd9d6' : '#ffffff');
         const r = i ? p.browR : p.browL; K.brow[i].position.y = 0.2 + r * 0.05 + (p.lid * -0.02); const tl = r < 0 ? r * 0.55 : r * 0.28; K.brow[i].rotation.z = i ? -tl : tl;
@@ -166,16 +208,16 @@ export function makeChar(kind, o = {}) {
       });
       const o2 = p.mouth, sm = p.smile;
       K.mouth.scale.y = 1 + o2 * 3.6; K.mouth.position.y = -0.2 - o2 * 0.05; K.mouth.scale.x = 1 + Math.max(sm, 0) * 0.15;
-      K.tongue.visible = o2 > 0.4; K.tongue.position.y = -0.2 - o2 * 0.08;
+      K.teeth.visible = o2 > 0.12; K.teeth.position.y = -0.18 - o2 * 0.004; K.tongue.visible = o2 > 0.4; K.tongue.position.y = -0.2 - o2 * 0.08;
       K.corner.forEach((c, i) => { const s = i ? 1 : -1; c.position.set(s * (0.125 + Math.max(sm, 0) * 0.02), -0.2 + sm * 0.04 - o2 * 0.0, 0); c.rotation.z = s * sm * 0.7; c.position.y = -0.2 + sm * 0.04 - o2 * 0.025; });
-      K.sweat.visible = p.sweat > 0.02; K.sweat.position.y = 0.26 - p.sweat * 0.08; K.sweat.scale.setScalar(0.5 + p.sweat * 0.5);
+      K.cheek.forEach(c => c.material.opacity = 0.18 + Math.max(sm, 0) * 0.3); K.sweat.visible = p.sweat > 0.02; K.sweat.position.y = 0.26 - p.sweat * 0.08; K.sweat.scale.setScalar(0.5 + p.sweat * 0.5);
       K.spikes.forEach((s, i) => s.visible = i < p.spikes); K.phones.visible = p.phones > 0.5;
       [['armL', 0], ['armR', 1]].forEach(([k, i]) => {
         const sd = i ? 1 : -1, A = K.arm[i], av = p[k]; let a;
         if (typeof av === 'string') a = ARM[av](sd, p.phase);
         else { const x = ARM[av.from](sd, p.phase), y = ARM[av.to](sd, p.phase), kk = av.k; a = { s: x.s.map((v, j) => v + (y.s[j] - v) * kk), e: x.e.map((v, j) => v + (y.e[j] - v) * kk) }; }
         A.sh.rotation.set(a.s[0], a.s[1], a.s[2]); A.sh.position.y = 0.66 + p.shrug * 0.08; A.el.rotation.set(a.e[0], a.e[1] || 0, a.e[2] || 0);
-        A.thumb.visible = (i === 1 && av === 'thumb'); if (A.thumb.visible) { A.thumb.position.set(0, -0.52, 0.0); }
+        const nm = typeof av === 'string' ? av : av.to; const fistPose = ['thumb', 'chin', 'fists', 'towel', 'point'].includes(nm) && !(nm === 'point' && false); A.fist.visible = fistPose; A.fingers.visible = !fistPose; A.thumbOpen.visible = !fistPose; A.thumb.visible = (i === 1 && av === 'thumb'); if (A.thumb.visible) { A.thumb.position.set(0, -0.52, 0.0); }
       });
       root.rotation.x = p.lean;
       return api;
