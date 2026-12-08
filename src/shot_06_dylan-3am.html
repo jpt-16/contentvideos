@@ -1,0 +1,65 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, desk, deskSet, backdrop, fovZoom, makeChar, idle, canMesh, textPlane } from './shared/shared3d.js';
+// shot_06_dylan-3am — 6.0 s / 180 frames. 0-4.4 Dylan's dark room; 4.4-6.0 Jason's bright bedroom (pan up to the window).
+function seg7(c, ch, x, y, s, col) {
+  const m = { '0': 'abcdef', '3': 'abcdg' }[ch] || '', P = { a: [8, 0, 44, 10], b: [52, 8, 10, 44], c: [52, 62, 10, 44], d: [8, 106, 44, 10], e: [0, 62, 10, 44], f: [0, 8, 10, 44], g: [8, 53, 44, 10] };
+  for (const k in P) { c.fillStyle = m.includes(k) ? col : '#3a0d12'; c.fillRect(x + P[k][0] * s, y + P[k][1] * s, P[k][2] * s, P[k][3] * s); }
+}
+createStage(180, (ctx) => {
+  const { scene, camera, flash } = ctx;
+  // ----- Dylan's night room (x=0) -----
+  const hemi = new THREE.HemisphereLight('#3a4a8a', '#10142a', 0.55); scene.add(hemi);
+  const moon = new THREE.DirectionalLight('#6f86d6', 0.5); moon.position.set(-3, 5, 4); scene.add(moon);
+  const glow = new THREE.PointLight('#9fd8ff', 9, 7, 1.6); glow.position.set(0, 1.55, 1.3); glow.castShadow = false; scene.add(glow);
+  backdrop(scene, 0, '#1c2550', '#2a2f55', 16); scene.background = new THREE.Color('#0c1030');
+  const scr = canvasTex(1280, 800);
+  const D = deskSet(scene, { who: 'dylan', x: 0, dw: 3.2, deskCol: '#1f2a55', scr, ls: 1.25, charOpts: {} });
+  const clk = canvasTex(512, 256), clkM = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.31), new THREE.MeshBasicMaterial({ map: clk.tex })); clkM.position.set(-1.2, 1.0, 0.75); clkM.rotation.x = -0.45; clkM.scale.setScalar(1.5); scene.add(clkM);
+  { const c = clk.ctx; c.fillStyle = '#1a1018'; c.fillRect(0, 0, 512, 256); seg7(c, '3', 30, 40, 1.35, '#ff3b3b'); c.fillStyle = '#ff3b3b'; c.fillRect(165, 90, 14, 14); c.fillRect(165, 150, 14, 14); seg7(c, '0', 190, 40, 1.35, '#ff3b3b'); seg7(c, '0', 290, 40, 1.35, '#ff3b3b'); c.font = '800 70px Inter'; c.fillText('AM', 400, 200); clk.update(); }
+  const cans = [[-1.3, 0.2, '#31c48d'], [1.35, 0.5, '#e5484d'], [1.1, 0.2, '#f4b942']].map(a => { const m = canMesh(a[2]); m.position.set(a[0], 0.82, a[1]); m.scale.setScalar(1.8); scene.add(m); return m; });
+  // ----- Jason's morning bedroom (x=40) -----
+  const BX = 40, sun = new THREE.DirectionalLight('#ffe6a8', 2.4); sun.position.set(BX + 2, 6, 6); sun.target.position.set(BX, 0, 0); scene.add(sun, sun.target);
+  const warm = new THREE.HemisphereLight('#fff6df', '#e8c88a', 0.9); warm.position.set(BX, 5, 0); scene.add(warm);
+  backdrop(scene, BX, '#fff0cc', '#c98a4b', 16, -3);
+  const winF = box(2.6, 2.8, 0.15, mat('#ffffff'), 0.03); winF.position.set(BX, 3.3, -2.8); scene.add(winF);
+  const sky = new THREE.Mesh(new THREE.PlaneGeometry(2.3, 2.5), new THREE.MeshBasicMaterial({ color: '#ffe7a8' })); sky.position.set(BX, 3.3, -2.7); scene.add(sky);
+  const sunD = new THREE.Mesh(new THREE.CircleGeometry(0.55, 32), new THREE.MeshBasicMaterial({ color: '#ffd34d' })); sunD.position.set(BX, 2.2, -2.68); scene.add(sunD);
+  const hill = new THREE.Mesh(new THREE.PlaneGeometry(2.3, 0.9), new THREE.MeshBasicMaterial({ color: '#7ac36a' })); hill.position.set(BX, 2.4, -2.66); scene.add(hill);
+  [-1, 1].forEach(s => scene.add(at(box(0.7, 3.2, 0.15, mat('#f08a8a'), 0.05), BX + s * 1.6, 3.3, -2.6)));
+  scene.add(at(box(0.08, 2.5, 0.05, mat('#fff')), BX, 3.3, -2.6), at(box(2.3, 0.08, 0.05, mat('#fff')), BX, 3.3, -2.6));
+  scene.add(at(box(2.4, 0.5, 3.4, mat('#8a5a2b'), 0.04), BX, 0.25, -0.6)); scene.add(at(box(2.2, 0.35, 3.2, mat('#fff'), 0.08), BX, 0.65, -0.6));
+  scene.add(at(box(1.2, 0.22, 0.7, mat('#ffffff'), 0.1), BX, 0.93, -1.5));
+  const jas = makeChar('jason', { stand: true }); jas.root.position.set(BX, 1.0, -0.2); jas.root.rotation.x = -Math.PI / 2; jas.root.rotation.z = 0; scene.add(jas.root);
+  scene.add(at(box(2.3, 0.4, 2.0, mat('#3b6fd8'), 0.1), BX, 1.05, 0.85));
+  const zs = ['Z', 'z', 'Z'].map(l => { const m = textPlane(0.5, 0.5, (c, w, h) => { c.fillStyle = '#2b3a67'; c.font = '800 300px Inter'; c.textAlign = 'center'; c.fillText(l, w / 2, h * 0.85); }, 256); scene.add(m); return m; });
+  const cd = [0, 1].map(() => 0);
+  return (t, f) => {
+    const night = t < 4.4;
+    hemi.visible = glow.visible = moon.visible = night; sun.visible = warm.visible = !night; scene.background.set(night ? '#0c1030' : '#fff0cc');
+    if (night) {
+      const sit = E.seg(t, 1.6, 2.0, E.outCubic), slump = 1 - sit, collapse = E.seg(t, 3.6, 3.9, E.outCubic);
+      const cdn = Math.max(0, 9 - Math.floor(Math.max(0, t - 1.0) / (2.0 / 9.0))), pulse = 1 + 0.06 * Math.sin(t * 14), press = t >= 3.3 && t < 3.6 ? E.lerp(0.9, 1, E.outCubic(E.rm(t, 3.3, 3.6))) : 1, done = t >= 3.6, check = E.pop(t, 3.6, 0.25);
+      const c = scr.ctx, F = '"Inter",sans-serif'; c.fillStyle = '#101a33'; c.fillRect(0, 0, 1280, 800);
+      c.fillStyle = '#e5484d'; c.beginPath(); c.roundRect(40, 40, 380, 80, 14); c.fill(); c.fillStyle = '#fff'; c.font = `800 42px ${F}`; c.fillText('Due: 3:00 AM', 70, 96);
+      c.fillStyle = cdn <= 3 ? '#ff6b6b' : '#fff'; c.font = `800 80px ${F}`; c.textAlign = 'right'; c.fillText('0:0' + cdn, 1240, 112); c.textAlign = 'center';
+      if (!done) { c.save(); c.translate(640, 460); c.scale(pulse * press, pulse * press); c.fillStyle = '#2f6bd8'; c.beginPath(); c.roundRect(-250, -80, 500, 160, 36); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 8; c.stroke(); c.fillStyle = '#fff'; c.font = `800 84px ${F}`; c.fillText('SUBMIT', 0, 30); c.restore(); }
+      else { c.save(); c.translate(640, 400); c.scale(check, check); c.fillStyle = '#31c48d'; c.beginPath(); c.arc(0, 0, 130, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 28; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(-60, 0); c.lineTo(-15, 50); c.lineTo(70, -50); c.stroke(); c.restore(); c.fillStyle = '#31c48d'; c.font = `800 80px ${F}`; c.fillText('Submitted!', 640, 650); }
+      c.textAlign = 'left'; scr.update();
+      D.char.set(idle(t, 3, { bags: 1, red: 0.9, spikes: 3, phones: 1, armL: 'type', armR: t >= 3.0 && t < 3.6 ? 'point' : 'type', phase: t * 5, browL: 0.8 * sit, browR: sit, mouth: sit * 0.5, smile: -0.7, lid: slump * 0.5, ly: -0.5, nod: slump * 0.3 + collapse * 0.7, lean: collapse * 0.25 - slump * 0.1, tilt: slump * 0.12 }));
+      D.char.root.position.y = 0.55 - collapse * 0.15; D.char.root.position.z = -0.55 + collapse * 0.25;
+      const zin = E.seg(t, 3.0, 3.3, E.outCubic), zout = E.seg(t, 3.9, 4.3, E.outCubic), zz = E.lerp(1, 1.6, zin) - 0.6 * zout * (zin > 0 ? 1 : 0);
+      setCam(camera, { pos: [0.3, 1.8, 5.0], look: [0, E.lerp(1.4, 1.2, zin - zout), 0.3], fov: fovZoom(35, 1 + 0.6 * (zin - zout) + 0.08 * E.rm(t, 1, 3)), shake: E.shake(t, 3.3, 3) });
+      flash.style.opacity = f === 99 ? '0.6' : '0';
+    } else {
+      const k = E.inOut(E.rm(t, 4.4, 6.0));
+      jas.set(idle(t, 8, { lean: -Math.PI / 2, closed: 1, blink: 1, smile: 1, breath: 0.02 + Math.sin(t * 3) * 0.02 }));
+      sunD.position.y = E.lerp(1.9, 2.9, E.rm(t, 4.4, 6.0));
+      zs.forEach((m, i) => { const ph = ((t - 4.4) * 0.7 + i / 3) % 1; m.position.set(BX + 0.2 + i * 0.12 + ph * 0.15, 1.5 + ph * 1.1, -1.0); m.scale.setScalar(0.6 + i * 0.25); m.material.opacity = 1 - ph; });
+      setCam(camera, { pos: [BX + E.lerp(1.8, 0.2, k), E.lerp(2.6, 2.9, k), E.lerp(4.8, 4.4, k)], look: [BX, E.lerp(0.9, 2.1, k), E.lerp(-1.0, -2.0, k)], fov: 38 });
+      flash.style.opacity = '0';
+    }
+  };
+});
+</script></body></html>

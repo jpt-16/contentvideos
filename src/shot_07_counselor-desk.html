@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, desk, backdrop, fovZoom, makeChar, idle, mugMesh, paperMesh, textPlane, pagePlane, plantMesh, chair } from './shared/shared3d.js';
+// shot_07_counselor-desk — 5.0 s / 150 frames. Freeze everything for the last 10 frames (hold on her look).
+createStage(150, (ctx) => {
+  const { scene, camera } = ctx; lights(scene, { sky: '#f2fff6', ground: '#b9c9b0' });
+  backdrop(scene, 0, '#a9d3bd', '#8a6a4a', 16, -2.4);
+  const win = box(1.6, 1.8, 0.1, mat('#cfe9ff'), 0.02); win.position.set(-2.2, 3.1, -2.2); scene.add(win);
+  const D = desk(3.8, 1.5, '#7a5a3a', 0.8); D.position.set(0, 0, 0.5); scene.add(D);
+  const C = makeChar('counselor'); C.root.position.set(0, 0.55, -0.45); scene.add(C.root); const ch = chair('#2f6b4e'); ch.position.set(0, 0, -0.8); scene.add(ch);
+  const paperTex = canvasTex(512, 640); { const c = paperTex.ctx; c.fillStyle = '#fff'; c.fillRect(0, 0, 512, 640); c.fillStyle = '#222'; c.font = '700 34px Inter'; c.fillText('Soccer taught me', 40, 80); c.fillText('resilience.', 40, 122); c.fillStyle = '#bbb'; for (let i = 0; i < 9; i++) c.fillRect(40, 170 + i * 44, 400 - (i % 3) * 60, 12); paperTex.update(); }
+  const stack = new THREE.Group(); scene.add(stack);
+  for (let i = 0; i < 6; i++) { const p = paperMesh(0.42, 0.56, paperTex); p.position.set(-1.0 + (i % 2 ? 0.02 : -0.02), 0.85 + i * 0.012, 0.3 + i * 0.1); p.rotation.y = (i % 2 ? 1 : -1) * 0.04; stack.add(p); }
+  const held = pagePlane(0.55, 0.7, paperTex); scene.add(held);
+  const plate = textPlane(0.7, 0.18, (c, w, h) => { c.fillStyle = '#d9b36a'; c.fillRect(0, 0, w, h); c.fillStyle = '#3a2a10'; c.font = '800 52px Inter'; c.textAlign = 'center'; c.fillText('COUNSELOR', w / 2, h * 0.7); }, 512); plate.position.set(0, 0.9, 1.15); plate.rotation.x = -1.1; scene.add(plate);
+  const note = textPlane(0.5, 0.5, () => {}, 512); note.position.set(0.95, 0.95, 0.75); note.rotation.x = -0.95; note.rotation.z = 0.08; scene.add(note);
+  const mg = mugMesh('#fff'); mg.position.set(1.45, 0.84, 0.35); scene.add(mg);
+  const puffs = [0, 1, 2].map(() => { const m = new THREE.Mesh(new THREE.SphereGeometry(0.05, 10, 10), new THREE.MeshBasicMaterial({ color: '#fff', transparent: true })); scene.add(m); return m; });
+  return (t0, f) => {
+    const frz = Math.min(f, 140), t = frz / 30;
+    const slide = E.seg(t, 0, 0.3, E.outCubic); stack.position.x = -4 * (1 - slide); const thud = E.shake(t, 0.3, 3);
+    // note redraw
+    const c = note.userData.ct.ctx; c.fillStyle = '#ffe66b'; c.fillRect(0, 0, 512, 512); c.fillStyle = '#222'; c.font = '800 66px Inter'; c.textAlign = 'center'; c.fillText('ESSAY #6', 256, 120);
+    const nT = Math.min(6, Math.max(0, Math.floor((t - 1.2) / 0.2) + 1)); c.strokeStyle = '#c0392b'; c.lineWidth = 12; c.lineCap = 'round';
+    for (let i = 0; i < nT; i++) { if (i < 5) { c.beginPath(); c.moveTo(70 + i * 70, 220); c.lineTo(70 + i * 70, 400); c.stroke(); } else { c.beginPath(); c.moveTo(50, 390); c.lineTo(440, 230); c.stroke(); } }
+    note.userData.ct.update();
+    // picks up the top page at 1.2, reads, lowers it at 2.6
+    const up = E.seg(t, 1.0, 1.4, E.outCubic) - E.seg(t, 2.6, 2.9, E.inOut);
+    held.visible = up > 0.01; held.position.set(E.lerp(-1.0, 0, up), E.lerp(0.95, 1.2, up), E.lerp(0.9, 0.45, up)); held.rotation.x = -0.25 * up; held.scale.setScalar(0.5 + 0.5 * up);
+    const sweep = t >= 1.4 && t < 2.6 ? Math.sin((t - 1.4) / 1.2 * Math.PI * 6) : 0;
+    const deadpan = E.seg(t, 2.6, 3.4, E.inOut), look = E.seg(t, 4.0, 4.0 + 20 / 30, E.inOut), sigh = E.rm(t, 3.2, 3.9);
+    const reading = up > 0.3;
+    C.set(idle(t, 21, { lid: E.lerp(0.35, 0.5, deadpan), smile: E.lerp(-0.1, -0.45, deadpan), browL: E.lerp(0, 0.9, deadpan) * (1 - look * 0.3), browR: E.lerp(0, -0.35, deadpan), lx: reading ? sweep * 0.9 : 0, ly: E.lerp(-0.9, 0, look), nod: E.lerp(0.35, 0, look), bags: 0.6, armL: reading ? 'hold' : 'down', armR: reading ? 'hold' : 'down', mouth: sigh > 0 && sigh < 1 ? 0.35 : 0 }));
+    puffs.forEach((m, i) => { const k = sigh; m.visible = k > 0 && k < 1; const kk = E.clamp(k * 1.2 - i * 0.12); m.position.set(0.15 + kk * 0.5 + i * 0.05, 1.2 - kk * 0.1 + i * 0.03, 0.4 + kk * 0.2); m.material.opacity = 1 - kk; m.scale.setScalar(0.7 + kk * 2); });
+    const push = E.seg(t, 2.6, 4.0, E.inOut);
+    setCam(camera, { pos: [0, E.lerp(1.9, 1.75, push), E.lerp(5.4, 3.7, push)], look: [0, E.lerp(1.2, 1.55, push), 0], fov: 35, shake: thud });
+  };
+});
+</script></body></html>

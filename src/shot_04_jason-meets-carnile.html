@@ -1,0 +1,30 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, room, desk, chair, laptop, makeChar, idle, plantMesh, makeInset } from './shared/shared3d.js';
+import { drawCarnile, CW, CH } from './shared/carnile_chat_mock.js';
+// shot_04_jason-meets-carnile — 5.0 s / 150 frames
+createStage(150, (ctx) => {
+  const { scene, camera } = ctx; lights(scene, { sky: '#fff6df', ground: '#d8b878' });
+  room(scene, { wall: '#f7e3a8', floor: '#c98a4b', wallZ: -2.2 });
+  const d = desk(3.2, 1.4, '#f4b942'); d.position.set(0, 0, 0.2); scene.add(d);
+  const jason = makeChar('jason'); jason.root.position.set(0, 0.55, -0.55); scene.add(jason.root); const ch = chair(); ch.position.set(0, 0, -0.9); scene.add(ch);
+  const scr = canvasTex(CW, CH), lap = laptop({ screen: scr, open: 1 }); lap.position.set(0, 0.82, 0.35); lap.scale.setScalar(1.25); scene.add(lap);
+  const pl = plantMesh(); pl.position.set(-1.2, 0.82, 0); pl.scale.setScalar(1.1); scene.add(pl);
+  const inset = makeInset(ctx, jason);
+  return (t, f) => {
+    const jp = { smile: t < 2.4 ? 0.5 : (t < 3.4 ? 1 : 0.35), browL: E.keys(t, [[2.4, 0], [2.6, 1], [3.3, 0.7], [3.8, 0.2]]), browR: E.keys(t, [[2.4, 0], [2.6, 1], [3.3, 0.2], [3.8, 0.8]]),
+      armL: 'type', armR: t > 3.4 ? 'chin' : 'type', phase: t * 2, ly: t > 3.4 ? 0.6 : -0.6, lx: 0, nod: 0.1, tilt: E.rm(t, 3.4, 3.8) * 0.15 };
+    jason.set(idle(t, 8, jp));
+    const items = t >= 2.0 ? [{ label: 'Carnile asked', text: 'What’s a story you keep telling your friends?', vis: E.pop(t, 2.0, 0.22) }] : [];
+    const popK = t < 0.7 ? 0 : E.lerp(0.85, 1, E.outBack(E.rm(t, 0.7, 0.7 + 8 / 30)));
+    const insetCv = inset.render(null);
+    drawCarnile(scr.ctx, { pop: popK, items, dots: t >= 1.2 && t < 2.0 ? 1 : 0, dotsT: t, inset: insetCv, insetVis: t > 2.4 ? E.outCubic(E.rm(t, 2.4, 2.7)) : 0 });
+    scr.update();
+    const punch = E.seg(t, 0.4, 0.65, E.outCubic), push = E.seg(t, 2.4, 5.0, E.inOut);
+    const sh = E.shake(t, 0.7, 3);
+    const z = E.lerp(5.6, 4.3, punch) - 0.45 * push;
+    setCam(camera, { pos: [E.lerp(0.6, 0.1, punch) - 0.05 * push, E.lerp(1.9, 1.75, punch), z], look: [E.lerp(0, 0.05, punch) - 0.1 * push, E.lerp(1.45, 1.4, punch) + 0.28 * push, 0.2], fov: 35, shake: sh });
+  };
+});
+</script></body></html>

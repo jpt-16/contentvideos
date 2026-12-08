@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, desk, deskSet, backdrop, fovZoom, makeChar, idle, canMesh, paperMesh, wallClock } from './shared/shared3d.js';
+// shot_03_dylan-spirals — 6.0 s / 180 frames. Dylan desk (x=0) and can pile (x=7); whip pans between them.
+const TXT = 'Soccer taught me resilience.';
+const typedChars = t => t < 1.4 ? E.typed(t, 0, 20, 28) : t < 2.52 ? 28 - E.typed(t, 1.4, 25, 28) : E.typed(t, 2.52, 20, 28);
+createStage(180, (ctx) => {
+  const { scene, camera, renderer } = ctx; lights(scene, { sky: '#fff', ground: '#c9b99a' });
+  backdrop(scene, 3.5, '#cdd6f0', '#b8814a', 24);
+  const scr = canvasTex(1280, 800);
+  const D = deskSet(scene, { who: 'dylan', x: 0, dw: 3.2, deskCol: '#2b3a67', scr, ls: 1.25 });
+  const clock = wallClock(11, 59, 0.5); clock.position.set(1.7, 3.0, -2.1); scene.add(clock);
+  const pd = desk(3.2, 1.4, '#2b3a67'); pd.position.set(7, 0, 0.2); scene.add(pd);
+  const cols = ['#31c48d', '#e5484d', '#f4b942', '#3b82f6', '#a855f7'], cans = cols.map((c, i) => { const m = canMesh(c); m.position.set(6.1 + i * 0.4, 0.82, 0.3 + (i % 2) * 0.25); m.scale.setScalar(1.8); m.visible = false; scene.add(m); return m; });
+  [[6.4, 0.5, 0.2], [7.9, 0.5, -0.1]].forEach(a => { const p = paperMesh(0.5, 0.65); p.position.set(a[0], 0.83, a[1] + 0.2); p.rotation.y = a[2]; scene.add(p); });
+  return (t, f) => {
+    const n = typedChars(t), wc = Math.round(12 * n / 28), text = TXT.slice(0, n);
+    const c = scr.ctx, F = '"Inter",sans-serif'; c.fillStyle = '#fff'; c.fillRect(0, 0, 1280, 800); c.fillStyle = '#e6ebf5'; c.fillRect(0, 0, 1280, 76); c.fillStyle = '#667'; c.font = `600 30px ${F}`; c.fillText('Essay.docx', 40, 50);
+    c.fillStyle = '#222'; c.font = `700 70px ${F}`; c.fillText(text + (Math.floor(t * 4) % 2 ? '|' : ''), 70, 280); c.fillStyle = '#ddd'; c.fillRect(70, 330, 640, 14);
+    c.fillStyle = '#999'; c.font = `600 34px ${F}`; c.textAlign = 'right'; c.fillText('word count: ' + wc, 1230, 760); c.textAlign = 'left'; scr.update();
+    const lean = E.seg(t, 5.0, 5.4, E.outCubic), smug = t >= 5.0;
+    D.char.set(idle(t, 3, { bags: 0.75, armL: smug ? 'type' : 'type', armR: smug ? 'thumb' : 'type', phase: t * 5, browL: smug ? 0.3 : 0.5, browR: smug ? -0.4 : 0.8, smile: smug ? 1 : -0.3, ly: smug ? 0 : -0.6, nod: smug ? -0.15 : 0.12, lean: -lean * 0.25, tilt: lean * 0.12 }));
+    cans.forEach((m, i) => { const s = E.pop(t, 1.7 + i * 0.4, 0.22); m.visible = s > 0; m.scale.setScalar(1.8 * s); });
+    const pan = E.seg(t, 1.5, 1.7, E.inOut) - E.seg(t, 3.3, 3.5, E.inOut), camX = 7 * pan;
+    const vel = Math.abs((E.seg(t + 1 / 60, 1.5, 1.7, E.inOut) - E.seg(t - 1 / 60, 1.5, 1.7, E.inOut)) - (E.seg(t + 1 / 60, 3.3, 3.5, E.inOut) - E.seg(t - 1 / 60, 3.3, 3.5, E.inOut))) * 60;
+    renderer.domElement.style.filter = vel > 0.5 ? `blur(${Math.min(30, vel * 6).toFixed(1)}px)` : ''; ctx.blurRef = 0;
+    const pz = E.seg(t, 3.5, 3.6, E.outCubic) - E.seg(t, 5.0, 5.2, E.outCubic), sh = E.shake(t, 3.5, 3);
+    setCam(camera, { pos: [camX + 0.3 * (1 - pan * 0), 1.9, 5.2], look: [camX, E.lerp(1.4, 1.2, pz), 0.3], fov: fovZoom(35, E.lerp(1, 1.5, pz)), shake: sh });
+    // blur must be applied after createStage resets the filter -> re-apply after render
+    ctx._blur = renderer.domElement.style.filter;
+  };
+});
+// createStage clears the filter before update() and we set it inside update(), so nothing more to do.
+</script></body></html>

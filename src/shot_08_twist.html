@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, desk, backdrop, fovZoom, makeChar, idle, mugMesh, paperMesh, textPlane, pagePlane, chair } from './shared/shared3d.js';
+// shot_08_twist — 5.0 s / 150 frames. Everything freezes from t=4.4 (frame 132); only the vignette keeps closing in.
+createStage(150, (ctx) => {
+  const { scene, camera, vig } = ctx; lights(scene, { sky: '#f2fff6', ground: '#b9c9b0' });
+  backdrop(scene, 0, '#a9d3bd', '#8a6a4a', 16, -2.4);
+  const D = desk(3.8, 1.3, '#7a5a3a', 0.8); D.position.set(0, 0, 0.0); scene.add(D);
+  const C = makeChar('counselor'); C.root.position.set(0, 0.55, -0.75); scene.add(C.root); const ch = chair('#2f6b4e'); ch.position.set(0, 0, -1.1); scene.add(ch);
+  const dy = makeChar('dylan', { stand: true }), ja = makeChar('jason', { stand: true });
+  dy.root.position.set(-0.95, 1.0, 1.6); dy.root.rotation.y = 0.55; ja.root.position.set(0.95, 1.0, 1.6); ja.root.rotation.y = -0.55; scene.add(dy.root, ja.root);
+  const tex1 = canvasTex(512, 640); { const c = tex1.ctx; c.fillStyle = '#fff'; c.fillRect(0, 0, 512, 640); c.fillStyle = '#222'; c.font = '700 34px Inter'; c.fillText('Soccer taught me', 40, 80); c.fillText('resilience.', 40, 122); c.fillStyle = '#bbb'; for (let i = 0; i < 9; i++) c.fillRect(40, 170 + i * 44, 400 - (i % 3) * 60, 12); tex1.update(); }
+  const tex2 = canvasTex(512, 640); { const c = tex2.ctx; c.fillStyle = '#fffdf5'; c.fillRect(0, 0, 512, 640); c.strokeStyle = '#7b8aa8'; c.lineCap = 'round'; c.lineWidth = 9;
+    for (let i = 0; i < 9; i++) { c.beginPath(); c.moveTo(40, 80 + i * 46); const L = 330 - (i % 4) * 50; for (let x = 0; x < L; x += 30) c.quadraticCurveTo(40 + x + 8, 70 + i * 46 + (i % 2 ? 12 : -12), 40 + x + 30, 80 + i * 46); c.stroke(); }
+    // tiny doodle: smoking soup pot in the corner
+    c.fillStyle = '#555'; c.beginPath(); c.roundRect(360, 520, 100, 66, 12); c.fill(); c.fillRect(350, 516, 120, 12); c.strokeStyle = '#999'; c.lineWidth = 7; [380, 410, 440].forEach((x, i) => { c.beginPath(); c.moveTo(x, 505); c.quadraticCurveTo(x + 14, 480 - i * 6, x, 455); c.stroke(); }); tex2.update(); }
+  const dyEss = paperMesh(0.42, 0.56, tex1); dyEss.position.set(-0.5, 0.835, 0.35); scene.add(dyEss);
+  const held = pagePlane(0.62, 0.78, tex2); scene.add(held);
+  const hold1 = pagePlane(0.5, 0.64, tex1); scene.add(hold1);
+  const mg = mugMesh('#fff'); mg.position.set(1.3, 0.84, 0.2); scene.add(mg);
+  return (t0, f) => {
+    const frz = Math.min(f, 132), t = frz / 30;
+    vig.style.opacity = String(0.15 * 1 + 0 * 0); vig.style.opacity = String(E.lerp(0, 0.15, E.rm(t0, 4.4, 5.0)));
+    // counselor: put Dylan's essay down (0-0.5), pick up Jason's (0.5-1.4)
+    const down = E.seg(t, 0.2, 0.5, E.outCubic), pick = E.seg(t, 0.5, 1.4, E.outCubic), tap = E.shake(t, 0.5, 3);
+    hold1.visible = t < 0.5; hold1.position.set(0, E.lerp(1.2, 0.95, down), E.lerp(0.2, 0.35, down)); hold1.rotation.x = 0;
+    dyEss.visible = t >= 0.5;
+    held.visible = t >= 0.5; held.position.set(0.0, E.lerp(0.9, 1.02, pick), E.lerp(0.4, 0.55, pick)); held.rotation.x = 0; held.scale.setScalar(E.lerp(0.6, 1, pick));
+    C.set(idle(t, 21, { armL: 'hold', armR: 'hold', lid: 0.25, bags: 0.4, smile: 0.1, ly: 0.3, lx: 0 }));
+    // Dylan: confused -> turns toward Jason (1.4-2.0), sweat, leans in and talks
+    const turn = E.seg(t, 1.4, 1.4 + 18 / 30, E.inOut), lean = E.seg(t, 3.0, 3.4, E.outCubic);
+    dy.set(idle(t, 3, { bags: 0.5, browL: 0.7 - turn * 1.2, browR: 0.9 - turn * 1.2, smile: -0.3, mouth: E.talk(t, 3.2, 3.9), yaw: -0.5 * turn - 0.3, lx: 0.3 * turn, sweat: E.rm(t, 1.6, 2.2) }));
+    dy.root.position.x = -0.95 + lean * 0.35; dy.root.rotation.y = 0.55 - lean * 0.15;
+    const shrug = E.seg(t, 3.6, 3.9, E.outCubic) * (t < 4.4 ? 1 : 1);
+    ja.set(idle(t, 8, { smile: 0.9, browL: 0.3, browR: 0.3, mouth: E.talk(t, 4.0, 4.4), yaw: 0.3 * (1 - E.seg(t, 3.0, 3.4)) + 0.2, shrug: shrug, armL: shrug > 0.1 ? 'shrug' : 'down', armR: shrug > 0.1 ? 'shrug' : 'down' }));
+    const push = E.seg(t, 1.4, 3.0, E.inOut);
+    setCam(camera, { pos: [0, E.lerp(2.3, 2.0, push), E.lerp(8.2, 7.4, push)], look: [0, E.lerp(1.55, 1.6, push), 0.3], fov: 48, shake: tap });
+  };
+});
+</script></body></html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, room, desk, deskSet, fovZoom, makeChar, idle, plantMesh, mugMesh, canMesh, wallClock, paperMesh } from './shared/shared3d.js';
+// shot_01_hook — 3.0 s / 90 frames. Split screen: Dylan (left, messy) | Jason (right, tidy). Clock 11:58, calendar "2 WEEKS LEFT".
+createStage(90, (ctx) => {
+  const { scene, camera } = ctx; lights(scene, { sky: '#ffffff', ground: '#b9a98f' });
+  room(scene, { wall: '#f6efe6', floor: '#b8814a', wallZ: -2.3 });
+  // left / right wall tint
+  const wl = box(7, 9, 0.1, mat('#cdd6f0'), 0.01); wl.position.set(-3.5, 4.5, -2.1); scene.add(wl);
+  const wr = box(7, 9, 0.1, mat('#fbe3a0'), 0.01); wr.position.set(3.5, 4.5, -2.1); scene.add(wr);
+  const div = box(0.09, 9, 0.2, mat('#ffffff'), 0.01); div.position.set(0, 4.5, -1.9); scene.add(div);
+  const L = deskSet(scene, { who: 'dylan', x: -1.75, dw: 2.9, deskCol: '#2b3a67', lapYaw: Math.PI, lx: 0, ls: 1.1 });
+  const R = deskSet(scene, { who: 'jason', x: 1.75, dw: 2.9, deskCol: '#f4b942', lapYaw: Math.PI, ls: 1.1 });
+  // messy vs tidy props
+  [[-2.8, 0.82, 0.3, '#e5484d'], [-0.8, 0.82, 0.6, '#31c48d'], [-2.5, 0.82, 0.7, '#f4b942']].forEach(a => { const c = canMesh(a[3]); c.position.set(a[0], a[1], a[2]); c.rotation.z = a[0] > -2.6 ? 0 : 1.4; scene.add(c); });
+  [[-2.9, 0.83, 0.55, 0.3], [-1.2, 0.83, 0.8, -0.5]].forEach(a => { const p = paperMesh(0.4, 0.5); p.position.set(a[0], a[1], a[2]); p.rotation.y = a[3]; scene.add(p); });
+  const pl = plantMesh(); pl.position.set(2.95, 0.82, 0.2); scene.add(pl);
+  const mug = mugMesh('#fff'); R.char.K.arm[1].el.add(mug); mug.position.set(0, -0.52, 0.06); mug.rotation.x = 0.2; mug.scale.setScalar(0.9);
+  // clock + calendar
+  const clock = wallClock(11, 58, 0.62); clock.position.set(0, 3.4, -1.7); scene.add(clock);
+  const cal = canvasTex(256, 320), c2 = cal.ctx; c2.fillStyle = '#fff'; c2.fillRect(0, 0, 256, 320); c2.fillStyle = '#e5484d'; c2.fillRect(0, 0, 256, 110);
+  c2.fillStyle = '#fff'; c2.font = '800 54px Inter'; c2.textAlign = 'center'; c2.fillText('2 WEEKS', 128, 76); c2.fillStyle = '#1d1d2b'; c2.font = '800 96px Inter'; c2.fillText('LEFT', 128, 240); cal.update();
+  const calm = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.78), new THREE.MeshBasicMaterial({ map: cal.tex })); calm.position.set(1.25, 3.4, -1.65); calm.rotation.z = -0.08; scene.add(calm);
+  scene.add(at(box(0.68, 0.84, 0.05, mat('#1d1d2b')), 1.25, 3.4, -1.7).rotateZ(-0.08));
+  return (t, f) => {
+    const dy = t >= 0.5 && t < 2.2 ? Math.abs(Math.sin(t * Math.PI * 4)) * 0.03 : 0;
+    L.char.root.position.y = 0.55 + dy; L.char.K.leg[0].rotation.x = t >= 0.5 ? Math.sin(t * Math.PI * 8) * 0.25 : 0;
+    L.char.set(idle(t, 3, { bags: 0.3, armL: 'type', armR: 'type', phase: t * 4, browL: 0.4, browR: 0.7, smile: -0.4, lx: Math.sin(t * 5) * 0.5, ly: 0.3, nod: 0.05 }));
+    const m = E.keys(t, [[0.5, 0], [1.1, 1], [1.7, 1], [2.2, 0]]);
+    R.char.set(idle(t, 8, { armL: 'type', armR: { from: 'hold2', to: 'sip', k: m }, phase: 0, smile: 0.5, ly: 0.2, nod: 0.05 + m * -0.1 }));
+    const tick = Math.floor(t / 0.5) + E.outBack(E.clamp((t % 0.5) / 0.09)) - 1 + 1; clock.userData.set(11, 58, tick);
+    // camera (zoom via fov)
+    let z = 1, fy = 2.5;
+    if (t < 0.5) { const k = E.outCubic(E.rm(t, 0.2, 0.5)); z = E.lerp(1.35, 1, k); fy = E.lerp(3.4, 2.5, k); }
+    else if (t >= 2.0) { const k = E.outCubic(E.rm(t, 2.0, 2.6)); z = E.lerp(1, 1.25, k); fy = E.lerp(2.5, 3.0, k); if (t >= 82 / 30) { const k2 = E.outCubic(E.rm(t, 82 / 30, 89 / 30)); z = E.lerp(1.25, 1.5, k2); fy = E.lerp(3.0, 3.4, k2); } }
+    const sh = t >= 82 / 30 ? E.shake(t, 82 / 30, 3) : [0, 0];
+    setCam(camera, { pos: [0, 2.7, 13.5], look: [0, fy, 0], fov: fovZoom(40, z), shake: sh });
+  };
+});
+</script></body></html>

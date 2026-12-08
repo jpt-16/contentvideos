@@ -1,0 +1,13 @@
+{
+  "note": "Captions for Sam to place in the editor. NOT burned into the clips. Times are seconds in the FINAL 40 s video.",
+  "captions": [
+    {"text": "2 WEEKS LEFT", "start": 0.0, "end": 3.0, "shot": 1, "animation_hint": "slam in with a zoom, red text"},
+    {"text": "DYLAN: PANIC / JASON: ???", "start": 3.0, "end": 8.0, "shot": 2, "animation_hint": "Dylan's word shakes, Jason's word is a question mark pulsing"},
+    {"text": "SOCCER TAUGHT ME RESILIENCE", "start": 8.0, "end": 14.0, "shot": 3, "animation_hint": "text types in quickly then glitches (jitter) at the end"},
+    {"text": "CARNILE: What's a story you keep telling your friends?", "start": 14.0, "end": 19.0, "shot": 4, "animation_hint": "pop in like a chat bubble"},
+    {"text": "CARNILE: What did that moment change for you?", "start": 19.0, "end": 24.0, "shot": 5, "animation_hint": "pop in like a chat bubble"},
+    {"text": "3:00 AM", "start": 24.0, "end": 30.0, "shot": 6, "animation_hint": "flicker in like a digital clock"},
+    {"text": "ESSAY #6: SOCCER", "start": 30.0, "end": 35.0, "shot": 7, "animation_hint": "stamp-in with a thud"}
+  ],
+  "shot_8": "No caption on shot 8 except the spoken line (no CTA, link in bio)."
+}

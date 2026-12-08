@@ -1,0 +1,47 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, desk, deskSet, backdrop, fovZoom, makeChar, idle, plantMesh, mugMesh } from './shared/shared3d.js';
+// shot_02_setup — 5.0 s / 150 frames. 0-2.4 Dylan (14 tabs, search typing, knuckles). 2.4-5.0 Jason (blank doc).
+const TABS = ['college essay topics', 'how to write essay', 'essay examples', 'college essay help', 'WHY is this so hard', 'essay tips', 'common app', 'prompts??', 'reddit essays', 'help me', 'how to start', 'due when', 'panic', 'why am i here'];
+function drawBrowser(c, t) {
+  const W = 1280, H = 800, F = '"Inter",sans-serif'; c.fillStyle = '#fff'; c.fillRect(0, 0, W, H); c.fillStyle = '#d5dae6'; c.fillRect(0, 0, W, 110);
+  for (let i = 0; i < 14; i++) {
+    const s = E.pop(t, 0.2 + i * 0.12, 0.2); if (s <= 0) continue; const w = 88, x = 14 + i * 90;
+    c.save(); c.translate(x + w / 2, 110); c.scale(s, s); c.translate(-w / 2, 0); c.fillStyle = i === 4 ? '#ffd9d6' : (i % 2 ? '#e9edf7' : '#f7f8fc'); c.beginPath(); c.roundRect(0, -78, w - 4, 78, [12, 12, 0, 0]); c.fill();
+    c.fillStyle = '#222'; c.font = `700 15px ${F}`; c.save(); c.beginPath(); c.rect(6, -70, w - 16, 66); c.clip(); const a = TABS[i].split(' '); let l1 = '', l2 = '', l3 = ''; a.forEach(w2 => { if ((l1 + w2).length < 8) l1 += w2 + ' '; else if ((l2 + w2).length < 8) l2 += w2 + ' '; else l3 += w2 + ' '; }); [l1, l2, l3].forEach((l, k) => c.fillText(l.trim(), 8, -48 + k * 18)); c.restore(); c.restore();
+  }
+  c.fillStyle = '#eef0f6'; c.beginPath(); c.roundRect(40, 150, W - 80, 80, 40); c.fill();
+  const q = 'college essay topics', n = E.typed(t, 0.7, 14, q.length);
+  c.fillStyle = '#222'; c.font = `600 38px ${F}`; c.fillText(q.slice(0, n) + (Math.floor(t * 3) % 2 ? '|' : ''), 76, 202);
+  c.fillStyle = '#e8eaf2'; [[40, 290, 700], [40, 340, 560], [40, 390, 820], [40, 470, 640], [40, 520, 760]].forEach(a => { c.beginPath(); c.roundRect(a[0], a[1], a[2], 26, 13); c.fill(); });
+  c.fillStyle = '#99a'; c.font = `500 30px ${F}`; c.fillText('About 8,000,000 results', 40, 640);
+}
+createStage(150, (ctx) => {
+  const { scene, camera } = ctx; lights(scene, { sky: '#fff', ground: '#c9b99a' });
+  backdrop(scene, 0, '#cdd6f0', '#b8814a'); backdrop(scene, 30, '#fbe3a0', '#c98a4b');
+  const scrA = canvasTex(1280, 800), scrB = canvasTex(1280, 800);
+  const D = deskSet(scene, { who: 'dylan', x: 0, dw: 3.2, deskCol: '#2b3a67', scr: scrA, ls: 1.25, charOpts: {} });
+  const J = deskSet(scene, { who: 'jason', x: 30, dw: 3.2, deskCol: '#f4b942', scr: scrB, ls: 1.25, open: 0 });
+  const pl = plantMesh(); pl.position.set(28.8, 0.82, 0); scene.add(pl); const mg = mugMesh(); mg.position.set(31.3, 0.82, 0.3); scene.add(mg);
+  { const c = scrB.ctx; c.fillStyle = '#fff'; c.fillRect(0, 0, 1280, 800); c.fillStyle = '#e6ebf5'; c.fillRect(0, 0, 1280, 70); c.fillStyle = '#667'; c.font = '600 28px Inter'; c.fillText('Untitled document', 40, 46); scrB.update(); }
+  const crack = [0, 1].map(i => { const m = at(box(0.02, 0.14, 0.01, mat('#ffffff')), -0.18 + i * 0.36, 1.62, 0.9); m.rotation.z = i ? -0.5 : 0.5; m.visible = false; scene.add(m); return m; });
+  return (t, f) => {
+    if (t < 2.4) {
+      drawBrowser(scrA.ctx, t); scrA.update();
+      const kn = t >= 2.0;
+      D.char.set(idle(t, 3, { bags: 0.5, armL: kn ? 'fists' : 'type', armR: kn ? 'fists' : 'type', phase: t * 6, browL: 0.8, browR: 0.9, smile: -0.5, lx: Math.sin(t * 6) * 0.6, ly: -0.5, sweat: t > 1 ? 0.4 : 0, nod: 0.12 }));
+      crack.forEach((m, i) => m.visible = t >= 2.05 && t < 2.4 && Math.floor((t - 2.05) * 24) % 2 === 0);
+      const k = E.inOut(E.rm(t, 0, 2.4));
+      setCam(camera, { pos: [E.lerp(0.5, 0.2, k), E.lerp(1.9, 1.75, k), E.lerp(5.2, 4.2, k)], look: [0, E.lerp(1.4, 1.35, k), 0.3], fov: 35, shake: E.shake(t, 2.0, 3) });
+    } else {
+      crack.forEach(m => m.visible = false);
+      const u = t - 2.4, open = E.seg(t, 2.4, 2.4 + 18 / 30, E.outCubic); J.lap.userData.setOpen(open);
+      const look = t >= 3.6 && t < 4.6, eb = E.seg(t, 3.6, 3.6 + 10 / 30, E.outCubic);
+      J.char.set(idle(t, 8, { armL: 'type', armR: 'type', phase: 0, smile: look ? 0.9 : 0.5, browL: look ? eb : 0, browR: look ? 0.1 * eb : 0, ly: look ? 0 : -0.6, lx: look ? 0.0 : 0, yaw: look ? -0.25 : 0, nod: look ? 0 : 0.12 }));
+      const push = E.rm(t, 2.4, 5.0);
+      setCam(camera, { pos: [30 + 1.2 - 0.5 * push, 1.9, 5.6 - 1.0 * push], look: [30, 1.35, 0.3], fov: 35 });
+    }
+  };
+});
+</script></body></html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script>
+<script type="module">
+import { THREE, createStage, setCam, lights, mat, box, at, canvasTex, room, desk, chair, laptop, deskSet, makeChar, idle, plantMesh, makeInset, fovZoom } from './shared/shared3d.js';
+import { drawCarnile, CW, CH } from './shared/carnile_chat_mock.js';
+// shot_05_jason-answers — 5.0 s / 150 frames. Flashback is a second 3D scene on a second canvas, revealed by a CSS circle wipe.
+const REPLY = "the time I burned my grandma's soup lol";
+function kitchenScene(r2) {
+  const sc = new THREE.Scene(); sc.background = new THREE.Color('#fde7c3');
+  sc.add(new THREE.HemisphereLight('#fff', '#d8b878', 1.3)); const d = new THREE.DirectionalLight('#fff4e0', 1.8); d.position.set(3, 6, 5); d.castShadow = true; d.shadow.mapSize.set(1024, 1024); sc.add(d);
+  const fl = box(20, 0.2, 14, mat('#c98a4b'), 0.01); fl.position.set(0, -0.1, 3); sc.add(fl); const wall = box(20, 10, 0.3, mat('#fbe8c8'), 0.01); wall.position.set(0, 5, -2); sc.add(wall);
+  const win = box(1.6, 1.4, 0.1, mat('#cfe9ff'), 0.02); win.position.set(1.8, 2.6, -1.8); sc.add(win);
+  const counter = box(4.6, 0.9, 1.2, mat('#d9b98a'), 0.03); counter.position.set(0, 0.45, -1.2); sc.add(counter);
+  const stove = box(1.3, 0.95, 1.1, mat('#cfd5e0'), 0.04); stove.position.set(0, 0.48, -0.9); sc.add(stove);
+  const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.3, 0.38, 20), mat('#555a66', { metalness: 0.3 })); pot.position.set(0, 1.15, -0.9); pot.castShadow = true; sc.add(pot);
+  const alarm = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 0.08, 20), mat('#f4f4f4')); alarm.rotation.x = Math.PI / 2; alarm.position.set(-1.2, 3.3, -1.8); sc.add(alarm);
+  const led = new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 12), new THREE.MeshBasicMaterial({ color: '#e5484d' })); led.position.set(-1.2, 3.3, -1.72); sc.add(led);
+  const smoke = [...Array(9)].map((_, i) => { const m = new THREE.Mesh(new THREE.SphereGeometry(0.2, 12, 12), new THREE.MeshBasicMaterial({ color: '#8a8a96', transparent: true })); sc.add(m); return m; });
+  const jy = makeChar('jason', { stand: true, apron: true }), gm = makeChar('grandma', { stand: true }); jy.root.scale.setScalar(0.8); gm.root.scale.setScalar(0.85);
+  jy.root.position.set(-0.85, 0.8, 0.4); jy.root.rotation.y = 0.5; gm.root.position.set(0.9, 0.85, 0.4); gm.root.rotation.y = -0.5; sc.add(jy.root, gm.root);
+  const cam = new THREE.PerspectiveCamera(48, 1080 / 1920, 0.1, 50); cam.setViewOffset(1080, 1920, 0, 115, 1080, 1920);
+  return { sc, cam, update(t) {
+    const p = (t - 1.65) / 0.9; smoke.forEach((m, i) => { const ph = (p * 1.3 + i / 9) % 1; m.position.set(Math.sin(i * 2.1 + ph * 5) * 0.25, 1.4 + ph * 2.2, -0.9); m.scale.setScalar(0.6 + ph * 1.6); m.material.opacity = 0.9 - ph * 0.8; });
+    led.visible = Math.floor(t * 8) % 2 === 0; led.scale.setScalar(led.visible ? 1.4 : 1);
+    jy.set(idle(t, 8, { armR: 'towel', armL: 'down', phase: t, mouth: 0.8, smile: -0.3, browL: 1, browR: 1, lx: -0.4, tilt: Math.sin(t * 12) * 0.08 }));
+    gm.set(idle(t, 21, { armL: 'cheeks', armR: 'cheeks', mouth: 0.9, smile: -0.6, browL: 1, browR: 1 }));
+    cam.position.set(0, 1.9, 6.4 - (t - 1.65) * 0.3); cam.lookAt(0, 1.5, 0); cam.updateProjectionMatrix(); r2.render(sc, cam);
+  } };
+}
+createStage(150, (ctx) => {
+  const { scene, camera } = ctx; lights(scene, { sky: '#fff6df', ground: '#d8b878' });
+  room(scene, { wall: '#f7e3a8', floor: '#c98a4b', wallZ: -2.2 });
+  const S = deskSet(scene, { who: 'jason', x: 0, dw: 3.2, deskCol: '#f4b942', scr: canvasTex(CW, CH), ls: 1.25 }); const scr = S.lap.userData.screen.material.map.image ? null : null;
+  const scrTex = canvasTex(CW, CH); S.lap.userData.screen.material.map = scrTex.tex; const jason = S.char;
+  const pl = plantMesh(); pl.position.set(-1.2, 0.82, 0); pl.scale.setScalar(1.1); scene.add(pl);
+  const inset = makeInset(ctx, jason);
+  const r2 = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r2.setPixelRatio(1); r2.setSize(1080, 1920); r2.shadowMap.enabled = true;
+  r2.domElement.style.cssText = 'position:absolute;left:0;top:0;clip-path:circle(0px at 540px 845px)'; document.getElementById('stage').insertBefore(r2.domElement, ctx.vig);
+  const K = kitchenScene(r2);
+  return (t, f) => {
+    const laugh = t < 1.4 ? Math.sin(t * 20) : 0, think = E.rm(t, 3.0, 3.5);
+    const jp = { smile: t < 2.8 ? 1 : (t < 4.2 ? 0.1 : 1), mouth: t < 1.4 ? 0.4 + 0.4 * Math.abs(laugh) : 0, closed: 0, blink: t < 1.4 && Math.sin(t * 7) > 0.3 ? 1 : 0, browL: t < 1.4 ? 0.5 : 0.6 * think, browR: t < 1.4 ? 0.5 : 0.1, tilt: t < 4.2 ? think * 0.18 : 0,
+      shrug: t < 1.4 ? Math.abs(laugh) : 0, armL: 'type', armR: t > 3.0 && t < 4.2 ? 'chin' : 'type', phase: t * (t > 4.2 ? 3 : 1), ly: t > 3 ? 0.5 : -0.6, lx: t > 3 ? 0.4 : 0, nod: 0.1 };
+    const i2 = idle(t, 8, jp); if (jp.blink) i2.blink = 1; jason.set(i2);
+    const nchars = Math.min(REPLY.length, Math.floor(8 + 22 * t));
+    const items = [{ label: 'Carnile asked', text: 'What’s a story you keep telling your friends?' }];
+    let typed = ''; let sendOn = false;
+    if (t < 1.4) { typed = REPLY.slice(0, nchars); sendOn = true; }
+    else { items.length = 0; items.push({ label: 'You answered', text: REPLY, mine: true }); }
+    if (t >= 3.3) items.push({ label: 'Carnile asked', text: 'What did that moment change for you?', vis: E.pop(t, 3.3, 0.22) });
+    const dots = (t >= 2.8 && t < 3.3) || t >= 4.2 ? 1 : 0;
+    drawCarnile(scrTex.ctx, { items, typed, sendOn, dots, dotsT: t, inset: inset.render(null), insetVis: 1 }); scrTex.update();
+    const end = E.seg(t, 4.2, 5.0, E.inOut);
+    setCam(camera, { pos: [E.lerp(0.1, 0.3, end), E.lerp(1.8, 1.75, end), E.lerp(4.4, 3.7, end)], look: [E.lerp(0, 0.1, end), E.lerp(1.4, 1.5, end), 0.3], fov: 35, shake: E.shake(t, 1.4, 3) });
+    const r = t < 1.4 ? 0 : t < 1.65 ? E.lerp(0, 1300, E.outCubic(E.rm(t, 1.4, 1.65))) : t < 2.55 ? 1300 : t < 2.8 ? E.lerp(1300, 0, E.inOut(E.rm(t, 2.55, 2.8))) : 0;
+    r2.domElement.style.clipPath = `circle(${r.toFixed(1)}px at 540px 845px)`; if (r > 1) K.update(t);
+  };
+});
+</script></body></html>
