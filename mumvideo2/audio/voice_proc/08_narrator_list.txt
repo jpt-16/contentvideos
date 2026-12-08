@@ -1,0 +1,5 @@
+file '/home/user/contentvideos/mumvideo2/audio/voice_proc/08_narrator_g0.wav'
+file '/home/user/contentvideos/mumvideo2/audio/voice_proc/sil.wav'
+file '/home/user/contentvideos/mumvideo2/audio/voice_proc/08_narrator_g1.wav'
+file '/home/user/contentvideos/mumvideo2/audio/voice_proc/sil.wav'
+file '/home/user/contentvideos/mumvideo2/audio/voice_proc/08_narrator_g2.wav'

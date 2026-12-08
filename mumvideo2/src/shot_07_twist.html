@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script><script src="shared/props_v2.js"></script>
+<script>
+const OFF=30,FPS=30;let B,r,R,L,Mu,lapProp;
+function setup(){B=initBase();r=B.r;R=B.R;L=B.L;Mu=B.Mu;Mu.root.vis=true;
+ R.bed=Grp([-.55,0,-.35]);R.root.add(R.bed);R.bed.add(N3(G3.rbox(1.7,.38,1.0,.05),Mat('#6d7bd6',{ow:4}),[0,.3,0]));R.bed.add(N3(G3.rbox(1.7,.18,1.0,.05),Mat('#8b6b4c',{ow:4}),[0,.09,0]));R.bed.add(N3(G3.rbox(.55,.14,.38,.06),Mat('#f48fb1',{ow:4}),[-.55,.55,-.25]));R.bed.add(N3(G3.rbox(1.7,.5,.1,.04),Mat('#8b6b4c',{ow:4}),[0,.5,-.5]));
+ lapProp=Grp();lapProp.add(N3(G3.rbox(.6,.42,.03,.015),Mat('#3b3f55',{ow:4}),[0,0,0]));lapProp.add(N3(G3.rbox(.6,.03,.4,.015),Mat('#8d92a8',{ow:4}),[0,-.2,.2]));R.root.add(lapProp)}
+window.renderFrame=async function(n){
+ if(!r)setup();const T=n/FPS,t=Math.min(T,4.6),tf=OFF+T,id=E.idle(t,7);
+ dayLight(r,.95);R.sec.r=[0,0,0];R.lap.root.vis=false;R.deskG.vis=false;
+ const read=E.kf(t,[[0,-.25],[.2,.3],[.4,-.3],[.6,.1],[3,.1]]);
+ const wipe=E.seg(t,.9,1.3,E.inOut)*(1-E.seg(t,1.9,2.3,E.inOut));
+ const smile=E.seg(t,3.9,4.5)*.7;
+ poseMum(Mu,{x:-.55,y:.18,z:0,seated:true,scale:1.0,brow:E.lerp(1.0,-.3,E.seg(t,.1,.5)),turn:read,pitch:.18+E.seg(t,3.2,3.6)*-.1,mouth:E.mouth('mum',tf),bob:id.bob,breath:id.breath,blink:id.blink,glint:1,sweat:E.seg(t,.1,.5)*.9,sw:E.seg(t,.1,.5)*.9,smile,
+  armL:[-.1,.78,.4],armR:[E.lerp(.15,.02,wipe),E.lerp(.78,1.02,wipe),E.lerp(.4,.3,wipe)],ly:.4});
+ lapProp.p=[-.55,.85,.42];lapProp.r=[-.15,0,0];
+ const sh=E.seg(t,3.35,3.5,E.out3);
+ poseLeo(L,{x:.55,y:0,z:-.05,seated:false,ry:-.35,turn:E.kf(t,[[0,-.5],[3.3,-.5],[3.6,-.2],[4.6,0]]),blink:id.blink,bob:id.bob,breath:id.breath,brow:E.lerp(.2,1.1,sh),smile:E.lerp(.8,0,sh)+E.seg(t,3.9,4.4)*.3,mouth:E.mouth('leo',tf),eyesWide:E.lerp(1,1.4,sh),
+  armL:[-.1,.65,-.15],armR:E.seg(t,3.3,3.6)>0?[E.lerp(.12,-.05,sh),E.lerp(.65,.85,sh),E.lerp(-.15,.25,sh)]:[.12,.65,-.15]});
+ const z=E.seg(t,3.2,3.8,E.inOut);
+ let cam=camKF(t,[[0,[0,1.3,4.4],[0,1.0,-.2],40],[3.2,[0,1.28,3.5],[0,1.12,-.2],37],[3.8,[.2,1.3,3.2],[.2,1.15,-.1],34]],E.inOut);
+ shakeCam(cam,t,[3.35],.004);
+ r.draw(R.root,cam);
+ E.fxEnd('',T>4.4?E.seg(T,4.4,5.0)*.15:0)};
+</script></body></html>

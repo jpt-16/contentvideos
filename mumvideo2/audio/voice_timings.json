@@ -1,0 +1,449 @@
+{
+ "lines": [
+  {
+   "id": 1,
+   "speaker": "narrator",
+   "text": "One bad grade. Mum had a conversation.",
+   "file": "voice_proc/01_narrator.wav",
+   "window": [
+    0.2,
+    3.0
+   ],
+   "start": 0.2,
+   "end": 2.941,
+   "tempo": 1.15,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "One",
+     "start": 0.2,
+     "end": 0.478
+    },
+    {
+     "w": "bad",
+     "start": 0.617,
+     "end": 0.826
+    },
+    {
+     "w": "grade.",
+     "start": 0.965,
+     "end": 1.383
+    },
+    {
+     "w": "Mum",
+     "start": 1.565,
+     "end": 1.774
+    },
+    {
+     "w": "had",
+     "start": 1.843,
+     "end": 1.913
+    },
+    {
+     "w": "a",
+     "start": 1.983,
+     "end": 2.017
+    },
+    {
+     "w": "conversation.",
+     "start": 2.052,
+     "end": 3.026
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "speaker": "mum",
+   "text": "We need to talk about your future.",
+   "file": "voice_proc/02_mum.wav",
+   "window": [
+    3.3,
+    6.0
+   ],
+   "start": 3.4,
+   "end": 5.376,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "We",
+     "start": 3.43,
+     "end": 3.59
+    },
+    {
+     "w": "need",
+     "start": 3.67,
+     "end": 3.75
+    },
+    {
+     "w": "to",
+     "start": 3.83,
+     "end": 3.91
+    },
+    {
+     "w": "talk",
+     "start": 4.03,
+     "end": 4.15
+    },
+    {
+     "w": "about",
+     "start": 4.23,
+     "end": 4.39
+    },
+    {
+     "w": "your",
+     "start": 4.51,
+     "end": 4.63
+    },
+    {
+     "w": "future.",
+     "start": 4.84,
+     "end": 5.32
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "speaker": "narrator",
+   "text": "Phone confiscated. Cousin's perfect grades, framed. One very long sigh.",
+   "file": "voice_proc/03_narrator.wav",
+   "window": [
+    8.2,
+    13.95
+   ],
+   "start": 8.2,
+   "end": 13.936,
+   "tempo": 1.22,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Phone",
+     "start": 8.2,
+     "end": 8.462
+    },
+    {
+     "w": "confiscated.",
+     "start": 8.593,
+     "end": 9.479
+    },
+    {
+     "w": "Cousin's",
+     "start": 9.651,
+     "end": 10.044
+    },
+    {
+     "w": "perfect",
+     "start": 10.216,
+     "end": 10.413
+    },
+    {
+     "w": "grades,",
+     "start": 10.479,
+     "end": 11.102
+    },
+    {
+     "w": "framed.",
+     "start": 11.266,
+     "end": 12.118
+    },
+    {
+     "w": "One",
+     "start": 12.184,
+     "end": 12.38
+    },
+    {
+     "w": "very",
+     "start": 12.552,
+     "end": 12.815
+    },
+    {
+     "w": "long",
+     "start": 12.946,
+     "end": 13.208
+    },
+    {
+     "w": "sigh.",
+     "start": 13.339,
+     "end": 13.995
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "speaker": "narrator",
+   "text": "Another essay. Another bad grade. What would happen?",
+   "file": "voice_proc/04_narrator.wav",
+   "window": [
+    14.2,
+    18.6
+   ],
+   "start": 14.2,
+   "end": 18.417,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Another",
+     "start": 14.2,
+     "end": 14.68
+    },
+    {
+     "w": "essay.",
+     "start": 14.76,
+     "end": 15.52
+    },
+    {
+     "w": "Another",
+     "start": 15.73,
+     "end": 16.13
+    },
+    {
+     "w": "bad",
+     "start": 16.29,
+     "end": 16.53
+    },
+    {
+     "w": "grade.",
+     "start": 16.69,
+     "end": 17.17
+    },
+    {
+     "w": "What",
+     "start": 17.38,
+     "end": 17.54
+    },
+    {
+     "w": "would",
+     "start": 17.62,
+     "end": 17.7
+    },
+    {
+     "w": "happen?",
+     "start": 17.78,
+     "end": 18.5
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "speaker": "leo",
+   "text": "It's about my dog.",
+   "file": "voice_proc/05_leo.wav",
+   "window": [
+    19.7,
+    21.9
+   ],
+   "start": 19.8,
+   "end": 21.343,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "It's",
+     "start": 19.83,
+     "end": 20.07
+    },
+    {
+     "w": "about",
+     "start": 20.23,
+     "end": 20.39
+    },
+    {
+     "w": "my",
+     "start": 20.47,
+     "end": 20.63
+    },
+    {
+     "w": "dog.",
+     "start": 20.71,
+     "end": 21.35
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "speaker": "narrator",
+   "text": "He wrote every word himself.",
+   "file": "voice_proc/06_narrator.wav",
+   "window": [
+    22.3,
+    24.9
+   ],
+   "start": 22.4,
+   "end": 24.715,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "He",
+     "start": 22.4,
+     "end": 22.56
+    },
+    {
+     "w": "wrote",
+     "start": 22.64,
+     "end": 22.96
+    },
+    {
+     "w": "every",
+     "start": 23.04,
+     "end": 23.28
+    },
+    {
+     "w": "word",
+     "start": 23.44,
+     "end": 23.76
+    },
+    {
+     "w": "himself.",
+     "start": 23.88,
+     "end": 24.8
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "speaker": "mum",
+   "text": "Hand it over.",
+   "file": "voice_proc/07_mum.wav",
+   "window": [
+    25.2,
+    26.6
+   ],
+   "start": 25.3,
+   "end": 26.556,
+   "tempo": 1.05,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Hand",
+     "start": 25.329,
+     "end": 25.557
+    },
+    {
+     "w": "it",
+     "start": 25.671,
+     "end": 25.786
+    },
+    {
+     "w": "over.",
+     "start": 25.862,
+     "end": 26.548
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "speaker": "narrator",
+   "text": "Mum reads. Every. Single. Word.",
+   "file": "voice_proc/08_narrator.wav",
+   "window": [
+    27.0,
+    30.0
+   ],
+   "start": 27.0,
+   "end": 30.218,
+   "tempo": 1.1,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Mum",
+     "start": 27.0,
+     "end": 27.364
+    },
+    {
+     "w": "reads.",
+     "start": 27.436,
+     "end": 28.091
+    },
+    {
+     "w": "Every.",
+     "start": 28.282,
+     "end": 28.864
+    },
+    {
+     "w": "Single.",
+     "start": 28.936,
+     "end": 29.591
+    },
+    {
+     "w": "Word.",
+     "start": 29.782,
+     "end": 30.291
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "speaker": "mum",
+   "text": "Who taught you to write like this?",
+   "file": "voice_proc/09_mum.wav",
+   "window": [
+    30.4,
+    33.2
+   ],
+   "start": 30.5,
+   "end": 32.604,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Who",
+     "start": 30.53,
+     "end": 30.77
+    },
+    {
+     "w": "taught",
+     "start": 30.85,
+     "end": 31.09
+    },
+    {
+     "w": "you",
+     "start": 31.17,
+     "end": 31.25
+    },
+    {
+     "w": "to",
+     "start": 31.33,
+     "end": 31.41
+    },
+    {
+     "w": "write",
+     "start": 31.49,
+     "end": 31.73
+    },
+    {
+     "w": "like",
+     "start": 31.81,
+     "end": 31.97
+    },
+    {
+     "w": "this?",
+     "start": 32.05,
+     "end": 32.61
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "speaker": "leo",
+   "text": "Me?",
+   "file": "voice_proc/10_leo.wav",
+   "window": [
+    33.3,
+    34.7
+   ],
+   "start": 33.4,
+   "end": 34.15,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Me?",
+     "start": 33.43,
+     "end": 34.15
+    }
+   ]
+  }
+ ]
+}

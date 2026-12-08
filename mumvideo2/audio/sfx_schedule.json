@@ -1,0 +1,298 @@
+[
+ {
+  "file": "clock",
+  "time": 0.0,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "wall clock ticking"
+ },
+ {
+  "file": "thud",
+  "time": 0.3,
+  "gain_db": -8,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "paper slap on desk"
+ },
+ {
+  "file": "riser",
+  "time": 1.6,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "ominous rumble"
+ },
+ {
+  "file": "stinger",
+  "time": 3.1,
+  "gain_db": -9,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "flashback sting"
+ },
+ {
+  "file": "chair_creak",
+  "time": 4.2,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "chair creak"
+ },
+ {
+  "file": "gulp",
+  "time": 5.9,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "Leo gulp"
+ },
+ {
+  "file": "creak",
+  "time": 6.9,
+  "gain_db": -12,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "floorboard creak"
+ },
+ {
+  "file": "clock",
+  "time": 7.2,
+  "gain_db": -12,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "clock tick"
+ },
+ {
+  "file": "riser",
+  "time": 7.5,
+  "gain_db": -10,
+  "max_dur": 0.7,
+  "tempo": 1,
+  "note": "tension riser into montage"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 8.3,
+  "gain_db": -9,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "Mum hand grabs phone"
+ },
+ {
+  "file": "thud",
+  "time": 9.5,
+  "gain_db": -8,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "CONFISCATED stamp"
+ },
+ {
+  "file": "thud",
+  "time": 9.85,
+  "gain_db": -9,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "frame hits wall"
+ },
+ {
+  "file": "ding",
+  "time": 11.6,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "frame shine"
+ },
+ {
+  "file": "vent",
+  "time": 13.0,
+  "gain_db": -9,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "long inhale"
+ },
+ {
+  "file": "riser",
+  "time": 13.2,
+  "gain_db": -11,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "sigh gust builds"
+ },
+ {
+  "file": "vent",
+  "time": 13.85,
+  "gain_db": -8,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "sigh exhale"
+ },
+ {
+  "file": "click",
+  "time": 14.4,
+  "gain_db": -9,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "laptop click"
+ },
+ {
+  "file": "bubble_pop",
+  "time": 15.2,
+  "gain_db": -9,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "chat panel pop"
+ },
+ {
+  "file": "typing_dots",
+  "time": 16.45,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "typing dots"
+ },
+ {
+  "file": "notif",
+  "time": 17.4,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "Carnile question ping"
+ },
+ {
+  "file": "stinger",
+  "time": 17.75,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "imagination flash"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 17.72,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "flash whoosh"
+ },
+ {
+  "file": "keyboard",
+  "time": 19.5,
+  "gain_db": -11,
+  "max_dur": 1.5,
+  "tempo": 1,
+  "note": "typing"
+ },
+ {
+  "file": "dog_bark",
+  "time": 21.2,
+  "gain_db": -11,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "flashback dog bark"
+ },
+ {
+  "file": "dog_whine",
+  "time": 21.7,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "dog whine"
+ },
+ {
+  "file": "notif",
+  "time": 22.0,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "second Carnile question"
+ },
+ {
+  "file": "keyboard",
+  "time": 23.0,
+  "gain_db": -11,
+  "max_dur": 1.5,
+  "tempo": 1.35,
+  "note": "faster typing"
+ },
+ {
+  "file": "radar",
+  "time": 24.2,
+  "gain_db": -15,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "faint radar"
+ },
+ {
+  "file": "radar",
+  "time": 24.6,
+  "gain_db": -15,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "faint radar"
+ },
+ {
+  "file": "door_slam",
+  "time": 25.0,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "door slam"
+ },
+ {
+  "file": "mag_swoosh",
+  "time": 27.3,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "magnifier swoosh"
+ },
+ {
+  "file": "gear_beeps",
+  "time": 28.3,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "gear beeps"
+ },
+ {
+  "file": "ding",
+  "time": 29.3,
+  "gain_db": -8,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "success ding"
+ },
+ {
+  "file": "bass_drop",
+  "time": 29.75,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "bass drop"
+ },
+ {
+  "file": "chair_creak",
+  "time": 30.1,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "chair creak"
+ },
+ {
+  "file": "gulp",
+  "time": 33.7,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "Leo gulp"
+ },
+ {
+  "file": "ding",
+  "time": 34.0,
+  "gain_db": -12,
+  "max_dur": 0.6,
+  "tempo": 1,
+  "note": "soft ding"
+ }
+]

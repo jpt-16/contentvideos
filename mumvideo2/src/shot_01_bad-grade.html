@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script><script src="shared/props_v2.js"></script>
+<script>
+const OFF=0,FPS=30;let R,L,r,paper;
+window.renderFrame=async function(n){
+ if(!r){r=new R3(E.$('gl'));R=makeRoom3(r);L=makeLeo(r);R.root.add(L.root);lapSetup(R);paper=texPlane(.5,.7);R.root.add(paper);paper.sm.tex=await uiTex(r,paperSvg(),300,420,'paper')}
+ const t=n/FPS,tf=OFF+t,id=E.idle(t,1);
+ r.clear=[.1,.08,.2];Object.assign(r.light,{dir:[-.3,.6,.7],key:[.3,.32,.5],sky:[.34,.32,.5],gnd:[.2,.18,.3],pl:[.55,1.25,.15],pc:[.5,.7,.9],pr:2.4});
+ poseLeo(L,{x:-.25,y:-.05,z:-.3,turn:E.lerp(.1,.7,E.seg(t,.35,.9,E.inOut)),lx:.4,ly:-.1,blink:id.blink,bob:id.bob,breath:id.breath,brow:-.9,mouth:E.mouth('leo',tf),sweat:E.seg(t,.8,1.8,E.lin)*.7,eyesWide:1,pitch:E.seg(t,.6,1.6)*.2,armL:[-.1,.82,.2],armR:[.1,.78,.15]});
+ // paper slaps down on the desk beside Leo at 0.3 s
+ const sl=E.seg(t,.2,.32,E.out3),pp=E.pop(t,.3,.2);
+ paper.vis=t>=.2;paper.p=[.3,E.lerp(1.6,.98,sl),.3];paper.r=[-.08,0,.03];const k=.95*(sl>=1?1+.06*Math.sin(Math.min(1,(t-.32)*8)*Math.PI):1);paper.s=[k,k,k];
+ R.lap.setScreen(await svgToCanvas(docScreen({t}),440,300),'scr');
+ R.sec.r=[0,0,-t*6*Math.PI/180];
+ let cam=camKF(t,[[0,[.05,1.25,3.9],[.1,1.1,-.2],38],[.3,[.05,1.25,3.8],[.1,1.1,-.1],37],[3.0,[.12,1.18,3.0],[.1,1.05,.1],33]],E.inOut);
+ shakeCam(cam,t,[.3],.006);
+ r.draw(R.root,cam);E.fxEnd('',0)};
+</script></body></html>

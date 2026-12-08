@@ -1,0 +1,8 @@
+shot,filename,start_time_in_final,duration_s,frames,fps,resolution,description,audio_lines
+1,shot_01_bad-grade.mp4,0,3,90,30,1080x1920,Leo at his desk at night; the D+ essay slaps down beside him,narrator: One bad grade. Mum had a conversation.
+2,shot_02_the-talk.mp4,3,5,150,30,1080x1920,"Mum stalks in from the hallway light, arms crossed, glasses glinting: 'We need to talk about your future.'",mum: We need to talk about your future.
+3,shot_03_punishments.mp4,8,6,180,30,1080x1920,Punishment montage: Mum snatches the phone and stamps CONFISCATED; cousin's A+ certificate framed on the wall; Mum's very long sigh blows the sticky notes off the wall,"narrator: Phone confiscated. Cousin's perfect grades, framed. One very long sigh."
+4,shot_04_leo-opens-carnile.mp4,14,5,150,30,1080x1920,Another essay due; Leo opens Carnile; imagination flash of Mum; Carnile asks its first question,narrator: Another essay. Another bad grade. What would happen?
+5,shot_05_leo-answers.mp4,19,5,150,30,1080x1920,Leo answers in his own words (his dog); dog flashback wipe; Carnile asks its second question,leo: It's about my dog. | narrator: He wrote every word himself.
+6,shot_06_midnight-check.mp4,24,6,180,30,1080x1920,"Midnight: Mum bursts in, reads the essay with a magnifying glass; checker says 100% ORIGINAL",mum: Hand it over. | narrator: Mum reads. Every. Single. Word.
+7,shot_07_twist.mp4,30,5,150,30,1080x1920,"Twist: Mum, tearful, asks who taught him to write like this; Leo: 'Me?'",mum: Who taught you to write like this? | leo: Me?
