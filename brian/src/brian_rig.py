@@ -39,7 +39,7 @@ def cyl(loc, r, d, m, rot=(0, 0, 0), parent=None, v=6):
 def build_brian(origin=(0, 0, 0), pose=0):
     root = bpy.data.objects.new('Brian', None); bpy.context.collection.objects.link(root); root.location = origin
     skin = mat('skin', '#f1c9a5'); skin2 = mat('skin2', '#e3b48e')
-    tee = mat('tee', '#5fae7a'); khaki = mat('khaki', '#c9b58a'); hair = mat('hair', '#e8c35c'); hair2 = mat('hair2', '#d1a93f')
+    tee = mat('tee', '#5fae7a'); khaki = mat('khaki', '#c9b58a'); hair = mat('hair', '#6b4a2f'); hair2 = mat('hair2', '#4a3220')
     red = mat('red', '#e5484d'); blue = mat('blue', '#3d6fd1'); shoe = mat('shoe', '#f2f2f2'); sole = mat('sole', '#8a8f9c')
     dark = mat('dark', '#1a1a22', .5); white = mat('white', '#ffffff', .4); mustard = mat('mustard', '#d9a21b')
     pack = mat('pack', '#2f3e6b'); pencil = mat('pencil', '#f2c230'); wood = mat('wood', '#e8c9a0')
@@ -63,7 +63,8 @@ def build_brian(origin=(0, 0, 0), pose=0):
         arm_rot = (0, 0, 0)
         box(sl, (0.115, 0.125, 0.22), tee, rot=arm_rot, parent=P)
         box((s*0.255, 0, 0.93), (0.07, 0.075, 0.26), skin, rot=arm_rot, parent=P)
-        blob((s*0.255, 0, 0.79), (0.095, 0.085, 0.10), skin, sub=1, parent=P)
+        blob((s*0.255, 0, 0.78), (0.14, 0.12, 0.14), skin, sub=1, parent=P)
+    _h0 = len(bpy.data.objects)
     # neck + head (faceted ico-sphere = the low-poly look)
     box((0, 0, 1.31), (0.10, 0.10, 0.09), skin2, parent=P)
     head = blob((0, 0, 1.50), (0.30, 0.30, 0.34), skin, sub=2, parent=P)
@@ -76,9 +77,12 @@ def build_brian(origin=(0, 0, 0), pose=0):
         blob((s*0.065, -0.135, 1.53), (0.07, 0.03, 0.075), white, sub=1, parent=P)
         blob((s*0.065, -0.150, 1.53), (0.034, 0.02, 0.04), dark, sub=1, parent=P)
         box((s*0.068, -0.140, 1.595), (0.085, 0.02, 0.018), hair2, rot=(0, 0, s*-6), parent=P)
-    # permanent small confident smile
-    box((0, -0.147, 1.388), (0.075, 0.015, 0.014), dark, parent=P)
-    for s in (-1, 1): box((s*0.045, -0.146, 1.402), (0.026, 0.015, 0.016), dark, rot=(0, 0, s*35), parent=P)
+    # permanent small confident smile: 7 connected segments along a parabola (corners up)
+    xs = [-0.066 + i*0.022 for i in range(7)]
+    for i in range(6):
+        x0, x1 = xs[i], xs[i+1]; z0 = 1.372 + 7*x0*x0; z1 = 1.372 + 7*x1*x1
+        ang = math.degrees(math.atan2(z1 - z0, x1 - x0))
+        box(((x0+x1)/2, -0.1475, (z0+z1)/2), (0.026, 0.015, 0.014), dark, rot=(0, -ang, 0), parent=P)
     # blond bowl cut: dome (lower half removed) + neat fringe blocks + cowlick
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, location=(0, 0.012, 1.59)); h = bpy.context.object
     h.scale = (0.164, 0.168, 0.125); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
@@ -92,6 +96,11 @@ def build_brian(origin=(0, 0, 0), pose=0):
     box((0.04, -0.01, 1.72), (0.035, 0.05, 0.06), hair, rot=(0, 0, 28), parent=P)  # cowlick
     # pencil behind (his right = +x) ear, no eraser
     cyl((0.158, -0.03, 1.575), 0.009, 0.15, pencil, rot=(80, 0, 12), parent=P)
+    # bigger head: scale every head part about the neck pivot
+    piv = Vector((0, 0, 1.36)); k = 1.28
+    for o in list(bpy.data.objects)[_h0:]:
+        if o.type == 'MESH' and o.parent == P and o.location.z > 1.35:
+            o.location = piv + (o.location - piv) * k; o.scale = tuple(x*k for x in o.scale)
     # half-open backpack
     box((0, 0.20, 1.07), (0.30, 0.13, 0.36), pack, parent=P)
     box((0, 0.215, 1.27), (0.30, 0.13, 0.04), pack, rot=(-18, 0, 0), parent=P)
