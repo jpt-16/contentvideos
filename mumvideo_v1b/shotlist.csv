@@ -1,0 +1,8 @@
+shot,start_time_in_final,duration_s,frames,fps,resolution,description,audio_lines
+shot_01_hook,0,3,90,30,1080x1920,"Hook: Leo mid-essay, Mum's phone buzzes",01
+shot_02_cutout,3,5,150,30,1080x1920,Cardboard cutout of Leo; Mum checks under bed,02;03;04
+shot_03_aisle6-box,8,6,180,30,1080x1920,"Aisle 6 split screen, Leo in box, Mum at doorway",05;06;07;08;09
+shot_04_leo-opens-carnile,14,6,180,30,1080x1920,"Leo opens Carnile, asks for essay, gets question back",09;10
+shot_05_leo-answers,20,5,150,30,1080x1920,"Leo types answer, flashback, second question",11;12
+shot_06_midnight-check,25,6,180,30,1080x1920,"Midnight check: Mum with magnifier, 100% ORIGINAL",13;14
+shot_07_twist,31,4,120,30,1080x1920,"Twist: Mum on bed with laptop, phone call",14;15;16;17
