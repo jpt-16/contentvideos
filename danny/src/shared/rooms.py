@@ -1,0 +1,45 @@
+"""Room shells. living_room = shots 1-2 (day). bedroom = shots 3-7 (night / lamp-lit)."""
+from . import core as C, props as P, lights as L, ui_textures as U
+
+def M(n, h, r=0.8): return C.mat(n, h, r)
+
+def living_room(build, table_y=0.7):
+    L.day_rig()
+    C.box('floor', (14, 16, 0.1), (0, -2, -0.05), M('floor', '#d9b48a', .6), 0)
+    C.box('backwall', (14, 0.1, 3.0), (0, 3.05, 1.5), M('wall', '#b9c6ee', .95), 0)
+    C.box('leftwall', (0.1, 16, 3.0), (-4.0, -2, 1.5), M('wall2', '#aebbe6', .95), 0)
+    C.box('rightwall', (0.1, 16, 3.0), (4.0, -2, 1.5), M('wall3', '#aebbe6', .95), 0)
+    C.box('trim', (14, 0.06, 0.12), (0, 2.99, 0.06), M('trim', '#f4f1ea', .6), .01)
+    C.box('ceiling', (14, 16, 0.1), (0, -2, 3.05), M('ceil', '#efe9df', .95), 0)
+    P.window((-1.9, 3.0, 1.75))
+    P.couch((0, 2.3, 0))
+    P.coffee_table((0, table_y, 0))
+    P.rug((0, 1.2, 0), 3.4, 2.6)
+    P.poster((-0.6, 2.99, 2.0), (0.45, 0.6), ('#f4b942', '#e5484d', '#14b8a6'))
+    P.shelf((-3.1, 2.8, 1.5), 1.0)
+    P.lamp((3.0, 2.5, 0.5), strength=45)
+    C.box('sidetable', (0.5, 0.5, 0.5), (3.0, 2.5, 0.25), M('wood', '#c99b6d', .55), .02)
+    cal = U.calendar_png()
+    p = U.write_still(build, 'calendar', cal)
+    P.decal('calendar', p, 0.5, 0.58, (1.2, 2.985, 1.85), 1.0)
+    P.poster((2.3, 2.99, 1.7), (0.5, 0.35), ('#14b8a6', '#f4f1ea', '#f4b942'))
+
+def bedroom(build, night=True):
+    if night: L.night_rig()
+    else: L.day_rig()
+    wallc = '#1d2340' if night else '#b9c6ee'
+    C.box('floor', (14, 16, 0.1), (0, -2, -0.05), M('floor', '#6b5a50' if night else '#d9b48a', .6), 0)
+    C.box('backwall', (14, 0.1, 3.0), (0, 3.05, 1.5), M('wall', wallc, .95), 0)
+    C.box('leftwall', (0.1, 16, 3.0), (-3.0, -2, 1.5), M('wall2', '#232b52' if night else '#aebbe6', .95), 0)
+    C.box('rightwall', (0.1, 16, 3.0), (3.0, -2, 1.5), M('wall3', '#232b52' if night else '#aebbe6', .95), 0)
+    C.box('trim', (14, 0.06, 0.12), (0, 2.99, 0.06), M('trim', '#3a4270' if night else '#f4f1ea', .6), .01)
+    C.box('ceiling', (14, 16, 0.1), (0, -2, 3.05), M('ceil', '#2a3260' if night else '#efe9df', .95), 0)
+    P.desk((0.3, 1.75, 0), 1.8)
+    P.window((-1.6, 3.0, 1.9), day=not night)
+    P.bed((-2.1, 1.9, 0), 1.2, 1.8)
+    P.poster((1.6, 2.99, 2.1), (0.5, 0.65), ('#14b8a6', '#f4b942', '#e5484d'))
+    P.poster((2.3, 2.99, 1.7), (0.4, 0.5), ('#8b7bd8', '#f4f1ea', '#f4b942'))
+    P.shelf((1.9, 2.82, 1.2), 0.9)
+    P.rug((0.2, 0.9, 0), 2.6, 2.0, '#3a4270' if night else '#e9dcc3')
+    P.lamp((1.05, 1.85, 0.77), True, '#f6c667', 30 if night else 20)
+    P.chair((0.3, 2.4, 0), 0)

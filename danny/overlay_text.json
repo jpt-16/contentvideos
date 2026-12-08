@@ -1,0 +1,63 @@
+[
+ {
+  "text": "HE DOESN'T CARE",
+  "start": 0,
+  "end": 6,
+  "shot": 1,
+  "animation_hint": "slide-up pop",
+  "highlight_words": [
+   "CARE"
+  ]
+ },
+ {
+  "text": "650 WORDS",
+  "start": 6,
+  "end": 11,
+  "shot": 2,
+  "animation_hint": "slide-up pop",
+  "highlight_words": [
+   "650"
+  ]
+ },
+ {
+  "text": "DAY 3, 2 AM",
+  "start": 11,
+  "end": 16,
+  "shot": 3,
+  "animation_hint": "slide-up pop",
+  "highlight_words": [
+   "2",
+   "AM"
+  ]
+ },
+ {
+  "text": "4,000 SENIORS",
+  "start": 16,
+  "end": 21,
+  "shot": 4,
+  "animation_hint": "slide-up pop, small scale pop on 4,000 at 19.2s",
+  "highlight_words": [
+   "4,000"
+  ]
+ },
+ {
+  "text": "CARNILE: What's something you did this week that nobody asked you to do?",
+  "start": 21,
+  "end": 30,
+  "shot": 5,
+  "animation_hint": "fade in with the question bubble",
+  "highlight_words": [
+   "nobody"
+  ]
+ },
+ {
+  "text": "650 / 650",
+  "start": 30,
+  "end": 35,
+  "shot": 6,
+  "animation_hint": "check-pop on 650 / 650 at 34.0s",
+  "highlight_words": [
+   "650"
+  ]
+ }
+]
