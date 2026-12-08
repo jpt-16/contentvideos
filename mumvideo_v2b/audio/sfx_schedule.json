@@ -1,0 +1,370 @@
+[
+ {
+  "file": "clock",
+  "time": 0.0,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "wall clock ticking"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 0.1,
+  "gain_db": -10,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "zoom snap whoosh"
+ },
+ {
+  "file": "shh",
+  "time": 0.7,
+  "gain_db": -13,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "whispered shh (glances)"
+ },
+ {
+  "file": "riser",
+  "time": 2.5,
+  "gain_db": -10,
+  "max_dur": 0.55,
+  "tempo": 1,
+  "note": "riser into the window glint"
+ },
+ {
+  "file": "cutout_scrape",
+  "time": 3.0,
+  "gain_db": -9,
+  "max_dur": 1.2,
+  "tempo": 1,
+  "note": "cutout scrape"
+ },
+ {
+  "file": "creak",
+  "time": 3.25,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "door creak (Mama legs at doorway)"
+ },
+ {
+  "file": "radar",
+  "time": 5.45,
+  "gain_db": -14,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "radar ping (Mama notices)"
+ },
+ {
+  "file": "record_scratch",
+  "time": 7.6,
+  "gain_db": -8,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "record scratch"
+ },
+ {
+  "file": "phone_ring",
+  "time": 8.0,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "phone ring"
+ },
+ {
+  "file": "pa_ding",
+  "time": 8.1,
+  "gain_db": -12,
+  "max_dur": 1.3,
+  "tempo": 1,
+  "note": "store PA ding"
+ },
+ {
+  "file": "swish",
+  "time": 8.4,
+  "gain_db": -11,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "whip pan to aisle 6"
+ },
+ {
+  "file": "swish",
+  "time": 9.3,
+  "gain_db": -11,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "whip pan back"
+ },
+ {
+  "file": "swish",
+  "time": 10.0,
+  "gain_db": -11,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "whip pan to aisle 6"
+ },
+ {
+  "file": "rustle",
+  "time": 11.3,
+  "gain_db": -13,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "cardboard rustle"
+ },
+ {
+  "file": "swish",
+  "time": 11.5,
+  "gain_db": -11,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "whip pan to the room"
+ },
+ {
+  "file": "thud",
+  "time": 11.55,
+  "gain_db": -8,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud (Dima becomes a box)"
+ },
+ {
+  "file": "door_swing",
+  "time": 12.5,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "door swing (Mama enters)"
+ },
+ {
+  "file": "box_wheeze",
+  "time": 13.1,
+  "gain_db": -13,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "wheezy breathing in a box"
+ },
+ {
+  "file": "trombone",
+  "time": 13.8,
+  "gain_db": -12,
+  "max_dur": 1.2,
+  "tempo": 1,
+  "note": "sad trombone"
+ },
+ {
+  "file": "click",
+  "time": 14.8,
+  "gain_db": -10,
+  "max_dur": 0.3,
+  "tempo": 1,
+  "note": "bookmark click"
+ },
+ {
+  "file": "bubble_pop",
+  "time": 14.85,
+  "gain_db": -12,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "Carnile panel pop"
+ },
+ {
+  "file": "keyboard",
+  "time": 15.2,
+  "gain_db": -11,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "typing the request"
+ },
+ {
+  "file": "bubble_pop",
+  "time": 16.0,
+  "gain_db": -9,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "request bubble"
+ },
+ {
+  "file": "typing_dots",
+  "time": 16.2,
+  "gain_db": -12,
+  "max_dur": 0.35,
+  "tempo": 1,
+  "note": "typing dots"
+ },
+ {
+  "file": "notif",
+  "time": 17.0,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "reply ping"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 19.6,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "whoosh to next scene"
+ },
+ {
+  "file": "keyboard",
+  "time": 20.8,
+  "gain_db": -11,
+  "max_dur": 1.3,
+  "tempo": 1,
+  "note": "typing the answer"
+ },
+ {
+  "file": "send_whoosh",
+  "time": 22.15,
+  "gain_db": -12,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "send"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 22.3,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "iris close"
+ },
+ {
+  "file": "dog_bark",
+  "time": 22.6,
+  "gain_db": -11,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "flashback dog bark"
+ },
+ {
+  "file": "dog_whine",
+  "time": 22.9,
+  "gain_db": -11,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "dog whine"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 23.4,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "iris close"
+ },
+ {
+  "file": "notif",
+  "time": 23.9,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "second question ping"
+ },
+ {
+  "file": "keyboard",
+  "time": 23.95,
+  "gain_db": -12,
+  "max_dur": 1.0,
+  "tempo": 1.35,
+  "note": "faster keyboard"
+ },
+ {
+  "file": "radar",
+  "time": 24.5,
+  "gain_db": -15,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "faint radar"
+ },
+ {
+  "file": "door_slam",
+  "time": 25.4,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "door slam"
+ },
+ {
+  "file": "mag_swoosh",
+  "time": 26.5,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "magnifier swoosh"
+ },
+ {
+  "file": "mag_swoosh",
+  "time": 27.3,
+  "gain_db": -11,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "second sweep"
+ },
+ {
+  "file": "gear_beeps",
+  "time": 27.7,
+  "gain_db": -10,
+  "max_dur": 1.2,
+  "tempo": 1,
+  "note": "scanner gears and beeps"
+ },
+ {
+  "file": "ding",
+  "time": 29.0,
+  "gain_db": -8,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "success ding"
+ },
+ {
+  "file": "bass_drop",
+  "time": 29.05,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "bass drop (100% ORIGINAL)"
+ },
+ {
+  "file": "chair_creak",
+  "time": 31.0,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "chair creak"
+ },
+ {
+  "file": "swish",
+  "time": 31.25,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "head swish"
+ },
+ {
+  "file": "squelch",
+  "time": 31.4,
+  "gain_db": -13,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "bun slips"
+ },
+ {
+  "file": "phone_swish",
+  "time": 32.85,
+  "gain_db": -10,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "phone swish (phone raised)"
+ },
+ {
+  "file": "phone_buzz",
+  "time": 34.6,
+  "gain_db": -10,
+  "max_dur": 0.1,
+  "tempo": 1,
+  "note": "phone buzz"
+ }
+]

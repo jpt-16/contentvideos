@@ -1,0 +1,3 @@
+file '/home/user/contentvideos/mumvideo_v2b/audio/voice_proc/16_dima_g0.wav'
+file '/home/user/contentvideos/mumvideo_v2b/audio/voice_proc/sil.wav'
+file '/home/user/contentvideos/mumvideo_v2b/audio/voice_proc/16_dima_g1.wav'

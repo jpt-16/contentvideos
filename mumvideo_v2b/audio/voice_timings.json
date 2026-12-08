@@ -1,0 +1,631 @@
+{
+ "lines": [
+  {
+   "id": 1,
+   "speaker": "narrator",
+   "text": "This is Dima. He believes this is a secret.",
+   "file": "voice_proc/01_narrator.wav",
+   "window": [
+    0.2,
+    3.0
+   ],
+   "start": 0.2,
+   "end": 2.895,
+   "tempo": 1.25,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "This",
+     "start": 0.2,
+     "end": 0.392
+    },
+    {
+     "w": "is",
+     "start": 0.456,
+     "end": 0.584
+    },
+    {
+     "w": "Dima.",
+     "start": 0.648,
+     "end": 1.16
+    },
+    {
+     "w": "He",
+     "start": 1.272,
+     "end": 1.4
+    },
+    {
+     "w": "believes",
+     "start": 1.464,
+     "end": 1.848
+    },
+    {
+     "w": "this",
+     "start": 1.976,
+     "end": 2.104
+    },
+    {
+     "w": "is",
+     "start": 2.136,
+     "end": 2.168
+    },
+    {
+     "w": "a",
+     "start": 2.232,
+     "end": 2.36
+    },
+    {
+     "w": "secret.",
+     "start": 2.472,
+     "end": 2.952
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "speaker": "mama",
+   "text": "How's the essay?",
+   "file": "voice_proc/02_mum.wav",
+   "window": [
+    3.2,
+    4.2
+   ],
+   "start": 3.2,
+   "end": 4.177,
+   "tempo": 1.18,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "How's",
+     "start": 3.2,
+     "end": 3.436
+    },
+    {
+     "w": "the",
+     "start": 3.495,
+     "end": 3.564
+    },
+    {
+     "w": "essay?",
+     "start": 3.633,
+     "end": 4.158
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "speaker": "dima",
+   "text": "Done.",
+   "file": "voice_proc/03_dima.wav",
+   "window": [
+    4.4,
+    5.1
+   ],
+   "start": 4.4,
+   "end": 5.054,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Done.",
+     "start": 4.43,
+     "end": 5.05
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "speaker": "mama",
+   "text": "The cutout doesn't have a mouth, Dima.",
+   "file": "voice_proc/04_mum.wav",
+   "window": [
+    5.5,
+    7.7
+   ],
+   "start": 5.5,
+   "end": 7.707,
+   "tempo": 1.06,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "The",
+     "start": 5.5,
+     "end": 5.654
+    },
+    {
+     "w": "cutout",
+     "start": 5.708,
+     "end": 6.113
+    },
+    {
+     "w": "doesn't",
+     "start": 6.158,
+     "end": 6.431
+    },
+    {
+     "w": "have",
+     "start": 6.464,
+     "end": 6.617
+    },
+    {
+     "w": "a",
+     "start": 6.65,
+     "end": 6.683
+    },
+    {
+     "w": "mouth,",
+     "start": 6.749,
+     "end": 7.044
+    },
+    {
+     "w": "Dima.",
+     "start": 7.077,
+     "end": 7.662
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "speaker": "mama",
+   "text": "Put the controller down.",
+   "file": "voice_proc/05_mum.wav",
+   "window": [
+    8.2,
+    9.3
+   ],
+   "start": 8.2,
+   "end": 9.271,
+   "tempo": 1.31,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Put",
+     "start": 8.2,
+     "end": 8.369
+    },
+    {
+     "w": "the",
+     "start": 8.395,
+     "end": 8.448
+    },
+    {
+     "w": "controller",
+     "start": 8.492,
+     "end": 8.882
+    },
+    {
+     "w": "down.",
+     "start": 8.936,
+     "end": 9.263
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "speaker": "dima",
+   "text": "How?!",
+   "file": "voice_proc/06_dima.wav",
+   "window": [
+    9.4,
+    9.9
+   ],
+   "start": 9.4,
+   "end": 9.905,
+   "tempo": 1.07,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "How?!",
+     "start": 9.428,
+     "end": 9.851
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "speaker": "mama",
+   "text": "I'm in aisle 6. I can feel it.",
+   "file": "voice_proc/07_mum.wav",
+   "window": [
+    10.0,
+    11.4
+   ],
+   "start": 9.955,
+   "end": 11.373,
+   "tempo": 1.6,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 9.955,
+     "end": 10.057
+    },
+    {
+     "w": "in",
+     "start": 10.093,
+     "end": 10.136
+    },
+    {
+     "w": "aisle",
+     "start": 10.194,
+     "end": 10.339
+    },
+    {
+     "w": "6.",
+     "start": 10.369,
+     "end": 10.652
+    },
+    {
+     "w": "I",
+     "start": 10.739,
+     "end": 10.776
+    },
+    {
+     "w": "can",
+     "start": 10.834,
+     "end": 10.921
+    },
+    {
+     "w": "feel",
+     "start": 10.957,
+     "end": 11.095
+    },
+    {
+     "w": "it.",
+     "start": 11.124,
+     "end": 11.371
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "speaker": "narrator",
+   "text": "Dima had become a box.",
+   "file": "voice_proc/08_narrator.wav",
+   "window": [
+    11.6,
+    12.8
+   ],
+   "start": 11.6,
+   "end": 12.79,
+   "tempo": 1.61,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Dima",
+     "start": 11.6,
+     "end": 11.898
+    },
+    {
+     "w": "had",
+     "start": 11.985,
+     "end": 12.084
+    },
+    {
+     "w": "become",
+     "start": 12.134,
+     "end": 12.283
+    },
+    {
+     "w": "a",
+     "start": 12.308,
+     "end": 12.333
+    },
+    {
+     "w": "box.",
+     "start": 12.383,
+     "end": 12.768
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "speaker": "mama",
+   "text": "The box is breathing.",
+   "file": "voice_proc/09_mum.wav",
+   "window": [
+    13.0,
+    14.0
+   ],
+   "start": 13.0,
+   "end": 14.007,
+   "tempo": 1.41,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "The",
+     "start": 13.0,
+     "end": 13.123
+    },
+    {
+     "w": "box",
+     "start": 13.173,
+     "end": 13.362
+    },
+    {
+     "w": "is",
+     "start": 13.411,
+     "end": 13.477
+    },
+    {
+     "w": "breathing.",
+     "start": 13.527,
+     "end": 13.967
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "speaker": "dima",
+   "text": "...It's asking me questions.",
+   "file": "voice_proc/10_dima.wav",
+   "window": [
+    17.0,
+    19.2
+   ],
+   "start": 17.0,
+   "end": 18.657,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "It's",
+     "start": 17.03,
+     "end": 17.27
+    },
+    {
+     "w": "asking",
+     "start": 17.35,
+     "end": 17.67
+    },
+    {
+     "w": "me",
+     "start": 17.75,
+     "end": 17.91
+    },
+    {
+     "w": "questions.",
+     "start": 17.99,
+     "end": 18.61
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "speaker": "dima",
+   "text": "Fine.",
+   "file": "voice_proc/11_dima.wav",
+   "window": [
+    20.2,
+    20.7
+   ],
+   "start": 20.2,
+   "end": 20.706,
+   "tempo": 1.28,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Fine.",
+     "start": 20.223,
+     "end": 20.661
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "speaker": "narrator",
+   "text": "For once, he forgot to hide.",
+   "file": "voice_proc/12_narrator.wav",
+   "window": [
+    23.0,
+    24.8
+   ],
+   "start": 23.0,
+   "end": 24.811,
+   "tempo": 1.29,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "For",
+     "start": 23.023,
+     "end": 23.147
+    },
+    {
+     "w": "once,",
+     "start": 23.209,
+     "end": 23.643
+    },
+    {
+     "w": "he",
+     "start": 23.752,
+     "end": 23.876
+    },
+    {
+     "w": "forgot",
+     "start": 23.984,
+     "end": 24.14
+    },
+    {
+     "w": "to",
+     "start": 24.202,
+     "end": 24.264
+    },
+    {
+     "w": "hide.",
+     "start": 24.372,
+     "end": 24.766
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "speaker": "mama",
+   "text": "Where's the lie?",
+   "file": "voice_proc/13_mum.wav",
+   "window": [
+    29.4,
+    30.2
+   ],
+   "start": 29.3,
+   "end": 30.163,
+   "tempo": 1.29,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Where's",
+     "start": 29.3,
+     "end": 29.552
+    },
+    {
+     "w": "the",
+     "start": 29.588,
+     "end": 29.66
+    },
+    {
+     "w": "lie?",
+     "start": 29.714,
+     "end": 30.164
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "speaker": "dima",
+   "text": "There isn't one.",
+   "file": "voice_proc/14_dima.wav",
+   "window": [
+    30.3,
+    31.0
+   ],
+   "start": 30.213,
+   "end": 31.004,
+   "tempo": 1.61,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "There",
+     "start": 30.232,
+     "end": 30.331
+    },
+    {
+     "w": "isn't",
+     "start": 30.381,
+     "end": 30.579
+    },
+    {
+     "w": "one.",
+     "start": 30.629,
+     "end": 30.971
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "speaker": "mama",
+   "text": "...Who are you?",
+   "file": "voice_proc/15_mum.wav",
+   "window": [
+    31.4,
+    32.2
+   ],
+   "start": 31.2,
+   "end": 32.166,
+   "tempo": 1.35,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Who",
+     "start": 31.2,
+     "end": 31.621
+    },
+    {
+     "w": "are",
+     "start": 31.673,
+     "end": 31.767
+    },
+    {
+     "w": "you?",
+     "start": 31.81,
+     "end": 32.163
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "speaker": "dima",
+   "text": "Your son.",
+   "file": "voice_proc/16_dima.wav",
+   "window": [
+    32.4,
+    32.9
+   ],
+   "start": 32.216,
+   "end": 32.897,
+   "tempo": 1.5,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Your",
+     "start": 32.236,
+     "end": 32.396
+    },
+    {
+     "w": "son.",
+     "start": 32.489,
+     "end": 32.863
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "speaker": "mama",
+   "text": "Tamara. He's being honest. Call the police.",
+   "file": "voice_proc/17_mum.wav",
+   "window": [
+    33.2,
+    34.9
+   ],
+   "start": 32.947,
+   "end": 34.907,
+   "tempo": 1.36,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Tamara.",
+     "start": 32.947,
+     "end": 33.399
+    },
+    {
+     "w": "He's",
+     "start": 33.502,
+     "end": 33.613
+    },
+    {
+     "w": "being",
+     "start": 33.656,
+     "end": 33.801
+    },
+    {
+     "w": "honest.",
+     "start": 33.844,
+     "end": 34.126
+    },
+    {
+     "w": "Call",
+     "start": 34.143,
+     "end": 34.271
+    },
+    {
+     "w": "the",
+     "start": 34.313,
+     "end": 34.365
+    },
+    {
+     "w": "police.",
+     "start": 34.407,
+     "end": 34.863
+    }
+   ]
+  }
+ ]
+}
