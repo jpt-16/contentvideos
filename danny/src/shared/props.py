@@ -36,21 +36,41 @@ def chair(loc=(0, 0.7, 0), yaw=0):
     return g
 
 def laptop(loc, open_deg=15, screen=None, yaw=0, glow=True):
-    """screen faces -Y. open_deg = how far the lid is tilted back from vertical (+15 ~ 105 deg open). 'closed' => lid flat"""
-    g = C.empty('Laptop', loc, rot=(0, 0, yaw)); sil = M('laptop', '#aab0c0', .35); dk = M('laptop_dark', '#2b2f3a', .5)
-    C.box('base', (0.6, 0.4, 0.03), (0, 0, 0.015), sil, .012, g)
-    C.box('keys', (0.5, 0.2, 0.004), (0, -0.04, 0.032), dk, .002, g)
-    C.box('pad', (0.16, 0.1, 0.003), (0, -0.14, 0.031), M('pad', '#9aa0b2', .4), .002, g)
-    lid = C.empty('lid', (0, 0.2, 0.03), g)
-    C.box('lid', (0.6, 0.022, 0.4), (0, 0, 0.2), sil, .012, lid)
-    C.box('bezel', (0.57, 0.004, 0.37), (0, -0.0115, 0.2), dk, .004, lid)
+    """Aluminium unibody laptop (no logo). screen faces -Y. open_deg = lid tilt back from vertical; None => closed."""
+    import bmesh, bpy
+    g = C.empty('Laptop', loc, rot=(0, 0, yaw))
+    al = C.mat('laptop_al', '#c7ccd6', .28); al.node_tree.nodes['Principled BSDF'].inputs['Metallic'].default_value = 0.85
+    dk = M('laptop_dark', '#15171d', .35); keyc = M('keycap', '#22252d', .45); gl = M('trackglass', '#a9afbc', .15)
+    C.box('base', (0.6, 0.4, 0.016), (0, 0, 0.008), al, .007, g, seg=3)
+    C.box('deck', (0.585, 0.385, 0.004), (0, 0, 0.018), al, .002, g)
+    # keyboard well + individual keys merged into one mesh
+    C.box('well', (0.5, 0.19, 0.003), (0, 0.04, 0.0205), dk, .001, g)
+    bm = bmesh.new(); rows = [(14, 0.026), (14, 0.035), (13, 0.035), (12, 0.035), (11, 0.035)]
+    y = 0.115
+    for n, kh in rows:
+        kw = 0.48 / n - 0.004
+        for i in range(n):
+            x = -0.24 + (i + 0.5) * (0.48 / n)
+            bmesh.ops.create_cube(bm, size=1.0, matrix=__import__('mathutils').Matrix.Translation((x, y, 0.0245)) @ __import__('mathutils').Matrix.Diagonal((kw, kh - 0.004, 0.006, 1)))
+        y -= kh
+    kmesh = bpy.data.meshes.new('keys'); bm.to_mesh(kmesh); bm.free()
+    ko = bpy.data.objects.new('keys', kmesh); ko.data.materials.append(keyc)
+    bv = ko.modifiers.new('b', 'BEVEL'); bv.width = 0.0012; bv.segments = 2
+    C._link(ko, g)
+    C.box('space', (0.19, 0.03, 0.006), (0, -0.045, 0.0245), keyc, .0012, g)
+    C.box('pad', (0.17, 0.11, 0.002), (0, -0.135, 0.0205), gl, .003, g)
+    C.box('padedge', (0.176, 0.116, 0.0015), (0, -0.135, 0.02), dk, .003, g)
+    for sx in (-1, 1):
+        C.box('foot', (0.04, 0.03, 0.006), (sx * 0.24, -0.15, -0.002), dk, .002, g)
+    lid = C.empty('lid', (0, 0.198, 0.016), g)
+    C.cylinder('hinge', 0.009, 0.5, (0, 0, 0.002), dk, lid, rot=(0, 90, 0), verts=16)
+    C.box('lid', (0.6, 0.012, 0.4), (0, 0, 0.206), al, .006, lid, seg=3)
+    C.box('bezel', (0.588, 0.003, 0.388), (0, -0.0075, 0.206), dk, .004, lid)
+    C.cylinder('cam', 0.0035, 0.002, (0, -0.0092, 0.392), M('cam', '#3a3f4f', .2), lid, rot=(90, 0, 0), verts=12)
     scr = None
     if screen is not None:
-        scr = C.plane('screen', 0.54, 0.338, (0, -0.0145, 0.2), screen, parent=lid)
-    if open_deg is None:                                   # closed
-        lid.rotation_euler = (math.radians(90), 0, 0)
-    else:
-        lid.rotation_euler = (math.radians(-open_deg), 0, 0)
+        scr = C.plane('screen', 0.564, 0.352, (0, -0.0098, 0.2), screen, parent=lid)
+    lid.rotation_euler = (math.radians(90), 0, 0) if open_deg is None else (math.radians(-open_deg), 0, 0)
     return dict(root=g, lid=lid, screen=scr)
 
 def lamp(loc, on=True, color='#f6c667', strength=60):
