@@ -66,7 +66,7 @@ class Danny:
         self.mouth = C.box('mouth', (0.12, 0.012, 0.03), (0, -0.228, 0.15), mouthm, 0.006, n)
         # headphones resting round the neck
         ph = C.mat('phones', PHONE, .5)
-        bpy.ops.mesh.primitive_torus_add(major_radius=0.2, minor_radius=0.028, major_segments=10, minor_segments=5, location=(0, 0, 0.6))
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.2, minor_radius=0.028, major_segments=10, minor_segments=5, location=(0, 0.02, 0.63))
         tor = bpy.context.object
         for c in tor.users_collection: c.objects.unlink(c) if False else None
         for c in list(tor.users_collection): c.objects.unlink(tor)
@@ -74,7 +74,7 @@ class Danny:
         for pl in tor.data.polygons: pl.use_smooth = False
         C._link(tor, t)
         for sx in (-1, 1):
-            facet('cup', (0.05, 0.07, 0.08), (sx * 0.185, -0.12, 0.54), ph, t, sub=1)
+            facet('cup', (0.05, 0.07, 0.08), (sx * 0.2, 0.0, 0.6), ph, t, sub=1)
         for sx, name in ((-1, 'L'), (1, 'R')):
             sh = C.empty('sh' + name, (sx * 0.36, 0, 0.52), t)
             self.p['sh' + name] = sh
