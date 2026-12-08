@@ -1,0 +1,3 @@
+file '/home/user/contentvideos/mumvideo/audio/voice_proc/12_mum_g0.wav'
+file '/home/user/contentvideos/mumvideo/audio/voice_proc/sil.wav'
+file '/home/user/contentvideos/mumvideo/audio/voice_proc/12_mum_g1.wav'

@@ -1,0 +1,12 @@
+{
+ "_note": "Burned into the FINAL video only (not into the separate shot clips). Times are final-video seconds. y=1250, white fill, 8 px black outline. Narrator-line captions are generated from audio/voice_timings.json and sit lower (y=1430) so they never collide with these.",
+ "captions": [
+  {"id":1,"text":"MUM CAN'T FIND OUT","start":0.0,"end":3.0,"shot":1,"animation_hint":"slam in with a zoom, red text, slight shake","fill":"#e5484d"},
+  {"id":2,"text":"LEO: \"DONE!\"","start":3.0,"end":8.0,"shot":2,"animation_hint":"the word DONE pops in big with a bouncy scale","note":"appears when Leo says it: DONE pops at 7.0"},
+  {"id":3,"text":"MUM FOUND OUT AGAIN","start":8.0,"end":14.0,"shot":3,"animation_hint":"each word stamps in with a thud on each mini-scene impact","word_times":[9.3,10.7,12.1,13.5]},
+  {"id":4,"text":"CARNILE: What is your essay actually about?","start":14.0,"end":19.0,"shot":4,"animation_hint":"pop in like a chat bubble","pop_at":17.4},
+  {"id":5,"text":"CARNILE: Why does that matter to you?","start":19.0,"end":24.0,"shot":5,"animation_hint":"pop in like a chat bubble","pop_at":22.0},
+  {"id":6,"text":"100% ORIGINAL","start":24.0,"end":30.0,"shot":6,"animation_hint":"flash in at the checker result moment, green, stamp-in","fill":"#22c55e","stamp_at":29.3},
+  {"id":7,"text":"","start":30.0,"end":35.0,"shot":7,"animation_hint":"no caption (spoken lines only, no CTA)"}
+ ]
+}

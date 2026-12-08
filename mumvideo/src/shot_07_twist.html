@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script>
+<script>
+const OFF=30,FPS=30;let B,r,R,L,Mu,ph;
+function setup(){B=initBase();r=B.r;R=B.R;L=B.L;Mu=B.Mu;Mu.root.vis=true;
+ // bed
+ R.bed=Grp([-.55,0,-.35]);R.root.add(R.bed);R.bed.add(N3(G3.rbox(1.7,.38,1.0,.05),Mat('#6d7bd6',{ow:4}),[0,.3,0]));R.bed.add(N3(G3.rbox(1.7,.18,1.0,.05),Mat('#8b6b4c',{ow:4}),[0,.09,0]));R.bed.add(N3(G3.rbox(.55,.14,.38,.06),Mat('#f48fb1',{ow:4}),[-.55,.55,-.25]));R.bed.add(N3(G3.rbox(1.7,.5,.1,.04),Mat('#8b6b4c',{ow:4}),[0,.5,-.5]));
+ ph=phone3();R.root.add(ph)}
+function msgUI(p,sent,u){ // messaging mock 320x660 (generic, no logos)
+ const w=320,h=660;let s=`<rect width="${w}" height="${h}" fill="#f4f6fb"/><rect width="${w}" height="110" fill="#ffffff"/><circle cx="54" cy="68" r="26" fill="#c9a0ff"/><text x="54" y="77" font-size="24" fill="#fff" text-anchor="middle" style="font-family:Inter,sans-serif;font-weight:800">K</text><text x="96" y="76" font-size="28" fill="#1d1d2b" style="font-family:Inter,sans-serif;font-weight:800">Karen</text><rect y="108" width="${w}" height="3" fill="#e1e5ef"/>`;
+ s+=`<rect x="20" y="140" width="150" height="34" rx="17" fill="#e3e7f2"/><rect x="150" y="190" width="150" height="34" rx="17" fill="#b9a3f5" opacity=".7"/><rect x="20" y="240" width="190" height="34" rx="17" fill="#e3e7f2"/>`;
+ const txt1='Karen. Does yours',txt2='ask questions too?',full=txt1+txt2.length*0;
+ const n=Math.min(36,Math.floor(p*36)),a=txt1.slice(0,Math.min(n,txt1.length)),b=n>txt1.length?txt2.slice(0,n-txt1.length):'';
+ const slide=E.seg(u,4.0,4.3,E.out3);
+ if(!sent){s+=`<rect x="14" y="560" width="${w-28}" height="56" rx="28" fill="#fff" stroke="#d3d8e6" stroke-width="3"/>`+(n>0?`<text x="34" y="584" font-size="17" fill="#1d1d2b" style="font-family:Inter,sans-serif;font-weight:800">${a}</text><text x="34" y="606" font-size="17" fill="#1d1d2b" style="font-family:Inter,sans-serif;font-weight:800">${b}</text>`:'')}
+ else{const y=E.lerp(560,300,slide);s+=`<rect x="60" y="${f2(y)}" width="240" height="68" rx="22" fill="#6d5df5"/><text x="78" y="${f2(y+28)}" font-size="17" fill="#fff" style="font-family:Inter,sans-serif;font-weight:800">${txt1}</text><text x="78" y="${f2(y+52)}" font-size="17" fill="#fff" style="font-family:Inter,sans-serif;font-weight:800">${txt2}</text>`+(u>4.3?`<text x="298" y="${f2(y+92)}" font-size="14" fill="#7a809a" text-anchor="end" style="font-family:Inter,sans-serif;font-weight:800">Sent</text>`:'')}
+ return s}
+window.renderFrame=async function(n){
+ if(!r)setup();const T=n/FPS,t=Math.min(T,4.4),tf=OFF+T,id=E.idle(t,7);
+ nightLight(r,1.2);r.light.pl=[0,0,0];r.light.pc=[0,0,0];dayLight(r,.95);R.sec.r=[0,0,0];R.lap.root.vis=false;R.deskG.vis=false;
+ // Mum on bed edge holding laptop, slipped bun, sweat
+ const sw=.5+.2*Math.sin(t*3);
+ const mh=E.kf(t,[[0,.9],[.35,.9],[.5,-.2],[.85,-.2],[1.0,.9],[1.3,.9],[1.4,0]]);
+ poseMum(Mu,{x:-.55,y:.18,z:.0,seated:true,scale:1.0,slip:1,sweat:sw,brow:1.3,turn:E.kf(t,[[0,.1],[.3,.1],[.45,.55],[.7,.55],[.85,-.2],[1.1,-.2],[1.25,.5],[1.4,.2],[3.0,.2]]),pitch:E.kf(t,[[0,.4],[.3,.4],[.45,.0],[.7,0],[.85,.4],[1.1,.4],[1.25,0],[1.4,.15]]),mouth:E.mouth('mum',tf),
+  bob:id.bob,breath:id.breath,blink:id.blink,glint:1,tilt:(t>1.4&&t<3.0)?-.5:0,lean:(t>1.4?.12:0),armL:[-.1,.78,.4],armR:[.15,.78,.4],ly:.4,sw:sw});
+ // laptop in her lap (back view)
+ const lp=Grp();
+ poseLeo(L,{x:.55,y:0,z:-.05,seated:false,ry:-.35,turn:E.kf(t,[[0,-.6],[1.3,-.6],[1.6,-.3],[3,.1]]),blink:id.blink,bob:id.bob,breath:id.breath,brow:.2,smile:.85,mouth:E.mouth('leo',tf),armL:[-.1,.65,-.15],armR:[.12,.65,-.15],eyesWide:1});
+ // phone scene
+ const phoneT=2.6;ph.vis=t>=phoneT-.1;
+ const typ=E.seg(t,2.8,4.0,E.lin),sent=t>=4.0;
+ ph.sm.tex=await uiTex(r,msgUI(typ,sent,t),320,660,'phone');
+ ph.p=[-.15,1.0,.9];ph.r=[0,.0,0];ph.s=[1.35,1.35,1.35];
+ // Mum's laptop (a gray box on her lap, back facing camera)
+ R.lapProp=R.lapProp||(()=>{const g=Grp();g.add(N3(G3.rbox(.6,.42,.03,.015),Mat('#3b3f55',{ow:4}),[0,0,0]));g.add(N3(G3.rbox(.6,.03,.4,.015),Mat('#8d92a8',{ow:4}),[0,-.2,.2]));R.root.add(g);return g})();
+ R.lapProp.p=[-.55,.85,.42];R.lapProp.r=[-.15,0,0];R.lapProp.vis=t<phoneT;
+ // camera
+ let cam;
+ if(t<phoneT-.15)cam=camKF(t,[[0,[0,1.3,4.4],[0,1.0,-.2],40],[1.4,[0,1.28,4.0],[0,1.05,-.2],39],[3.0,[0,1.3,3.7],[0,1.15,-.2],38]],E.inOut);
+ else cam=camKF(t,[[phoneT-.15,[0,1.3,3.7],[0,1.15,-.2],38],[phoneT+.35,[-.15,1.0,3.5],[-.15,1.0,.9],30]],E.out3);
+ if(t>=phoneT+.35)cam={pos:[-.15,1.0,3.5],target:[-.15,1.0,.9],fov:30};
+ whip(T,[phoneT]);
+ r.draw(R.root,cam);
+ E.fxEnd('',T>4.4?E.seg(T,4.4,5.0)*.15:0)};
+</script></body></html>

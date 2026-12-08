@@ -1,0 +1,8 @@
+shot,filename,start_time_in_final,duration_s,frames,fps,resolution,description,audio_lines
+1,shot_01_hook.mp4,0,3,90,30,1080x1920,"Leo at his desk at night, laptop beside him; hook caption MUM CAN'T FIND OUT",narrator: Leo has one rule: Mum cannot find out.
+2,shot_02_hiding.mp4,3,5,150,30,1080x1920,Leo fakes studying with decoy textbooks; Mum-radar rings; Mum's voice from the hall; door opens,narrator: Fake studying. Five decoy textbooks. | mum: How's the essay? | leo: Done!
+3,shot_03_mum-finds-out.mp4,8,6,180,30,1080x1920,Mum as detective with magnifier and footprints finds out everything (flashback/TV-lit montage),narrator: Mum has found out about everything. Every time.
+4,shot_04_leo-opens-carnile.mp4,14,5,150,30,1080x1920,"Leo at laptop opens the Carnile chat (mock UI, questions only)",narrator: Leo opens one chat.
+5,shot_05_leo-answers.mp4,19,5,150,30,1080x1920,"Hallway at night: Leo answers Mum at the door; Mum scans essay, 100% ORIGINAL check",narrator: He forgot to hide.
+6,shot_06_midnight-check.mp4,24,6,180,30,1080x1920,Midnight check: Mum scans Leo's laptop; Leo watches from the side,mum: Hand it over. | narrator: Mum scans it like a detective. Nothing.
+7,shot_07_twist.mp4,30,5,150,30,1080x1920,Twist: Mum and Leo with Karen's phone chat 'Does yours ask questions too?',mum: Who wrote this? | leo: I did. | mum: Nothing. What did you use? | leo: It just asked me questions.

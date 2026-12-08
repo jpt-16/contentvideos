@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script>
+<script>
+const OFF=0,FPS=30;let R,L,Mu,r;
+function setup(){r=new R3(E.$('gl'));R=makeRoom3(r);L=makeLeo(r);Mu=makeMum(r);R.root.add(L.root);R.winMum.add(Mu.root);silhouette(Mu)}
+window.renderFrame=async function(n){
+ if(!r)setup();const t=n/FPS,tf=OFF+t,id=E.idle(t,1);
+ r.clear=[.1,.08,.2];Object.assign(r.light,{dir:[-.3,.6,.7],key:[.3,.32,.5],sky:[.34,.32,.5],gnd:[.2,.18,.3],pl:[.55,1.25,.15],pc:[.5,.7,.9],pr:2.4});
+ const turn=E.kf(t,[[0,0.1],[.5,0.1],[.7,-1],[.8,-1],[1.0,1],[1.1,1],[1.3,-1],[1.45,-1],[1.75,.5]]);
+ const lx=E.kf(t,[[0,0],[.5,0],[.7,-1],[1.0,1],[1.3,-1],[1.75,.6]]);
+ poseLeo(L,{x:-.25,y:-.05,z:-.42,turn,lx,ly:.1,blink:id.blink,bob:id.bob,breath:id.breath,brow:-.7,mouth:E.mouth('leo',tf),sweat:E.seg(t,.9,1.6,E.lin)*.5,armL:[-.1,.82,.2],armR:[.1,.78,.15]});
+ const a=E.seg(t,1.8,2.4,E.inOut);Mu.silMat.alpha=a*.95;Mu.silMat.blend=1;R.winMum.vis=a>0.01;
+ poseMum(Mu,{x:.42,y:1.0,z:WALLZ+.05,scale:.55,seated:true,glint:a>.5?E.seg(t,2.1,2.4):0,bob:Math.sin(t*3)});
+ R.lap.setScreen(await svgToCanvas(docScreen({t}),440,300),'scr');
+ R.sec.r=[0,0,-t*6*Math.PI/180];
+ const A=[[.05,1.32,3.1],[-.15,1.2,-.4],36],B=[[.1,1.3,3.5],[-.05,1.2,-.4],38];
+ let cam;
+ if(t<.5)cam=camKF(t,[[0,[.0,1.3,2.7],[-.2,1.2,-.4],26],[.5,A[0],A[1],A[2]]],E.out3);
+ else if(t<2.733)cam=camKF(t,[[.5,A[0],A[1],A[2]],[2.733,B[0],B[1],B[2]]],E.inOut);
+ else cam=camKF(t,[[2.733,B[0],B[1],B[2]],[3.0,[.45,1.8,1.2],[.42,1.9,-1.25],24]],E.inOut);
+ shakeCam(cam,t,[.5,2.733]);
+ r.draw(R.root,cam);E.fxEnd('',0)};
+</script></body></html>

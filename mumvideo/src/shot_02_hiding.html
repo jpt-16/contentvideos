@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script>
+<script>
+const OFF=3,FPS=30;let B,r,R,L,Mu,pil,books,sil;
+function setup(){B=initBase();r=B.r;R=B.R;L=B.L;Mu=B.Mu;
+ sil=makeMum(r);silhouette(sil);sil.root.p=[1.47,0,WALLZ+.1];sil.root.s=[1.0,1,1];R.root.add(sil.root);
+ pil=pillow3();R.root.add(pil);books=[0,1,2,3,4].map(i=>{const b=book3(i);R.root.add(b);return b})}
+window.renderFrame=async function(n){
+ if(!r)setup();const T=n/FPS,t=Math.min(T,4.8),tf=OFF+T,id=E.idle(t,2);
+ dayLight(r,(t>1.8&&t<1.9)?.45:1);
+ const dp=E.seg(t,3.0,3.5,E.out3)*.55;R.doorPivot.r=[0,-dp*1.4,0];R.hallLight.mat.alpha=.5*E.seg(t,3.0,3.5);R.hallLight.mat.blend=1;
+ sil.root.vis=t>3.0;poseMum(sil,{x:1.47,y:0,z:WALLZ+.12,seated:false,glint:E.seg(t,3.5,3.8),brow:1});
+ // Leo
+ const shove=E.kf(t,[[0,0],[.15,0],[.4,1],[.7,.2]]),study=E.seg(t,1.2,1.6);
+ let aR=[E.lerp(.27,.55,shove),E.lerp(.7,.9,shove),E.lerp(.13,.22,shove)],aL=LEO_REST[0],brow=-.5,tilt=0;
+ if(study>0){aR=[E.lerp(aR[0],.05,study),E.lerp(aR[1],1.0,study),E.lerp(aR[2],.26,study)];aL=[E.lerp(-.27,-.12,study),E.lerp(.7,.8,study),E.lerp(.13,.22,study)];brow=E.lerp(-.5,-1,study);tilt=-study*2}
+ if(t>2.4){aR=LEO_REST[1];aL=LEO_REST[0]}
+ const smile=E.seg(t,4.2,4.5);
+ const twitch=(t>1.4&&t<2.4)?(Math.sin(t*40)>.6?.7:0):0;
+ poseLeo(L,Object.assign({},LEOP,{turn:E.seg(t,3.3,3.5)*.8,tilt,blink:Math.max(id.blink,twitch),bob:id.bob,breath:id.breath,brow:t>4.2?.3:brow,smile:smile*.9,mouth:E.mouth('leo',tf),sweat:t>4.2?E.seg(t,4.2,4.9,E.lin):0,sweat2:(t>1.2&&t<2.4)?.5:0,pencil:t>.9,armL:aL,armR:aR,eyesWide:t>4.2?1.1:1}));
+ // laptop, pillow, books
+ R.lap.root.vis=t<=.45;R.lap.setScreen(await svgToCanvas(docScreen({t}),440,300),'scr');
+ const pp=E.seg(t,.15,.5,E.outBack);pil.p=[E.lerp(-1.0,.5,pp),E.lerp(1.7,DESKY+.1,pp)+Math.sin(pp*Math.PI)*.3,E.lerp(.3,-.18,pp)];pil.r=[0,E.lerp(-.5,.1,pp),E.lerp(-.7,0,pp)];const ps=E.lerp(.5,1.35,pp);pil.s=[ps,ps,ps];
+ const bx=[-1.1,-.85,-.6,-.35,-.05];books.forEach((b,i)=>{const pop=E.pop(t,.6+.1*i,.25);b.vis=pop>0;b.p=[bx[i],DESKY,.02+(i%2)*.04];b.r=[0,-.2+i*.1,0];b.s=[pop,pop,pop]});
+ const rr=Math.sin(t*3)*0;R.sec.r=[0,0,-t*6*Math.PI/180];
+ const keys=[[0,[0,1.55,5.4],[0,1.15,-.4],40],[1.2,[0,1.4,4.1],[-.1,1.15,-.4],38],[2.4,[-.35,1.3,3.2],[-.25,1.1,-.4],36],[3.0,[-.35,1.3,3.2],[-.25,1.1,-.4],36],[3.3,[1.1,1.3,3.5],[1.1,1.15,-.6],36],[4.0,[1.15,1.3,3.5],[1.1,1.15,-.6],35],[4.2,[-.35,1.3,3.2],[-.25,1.1,-.4],36]];
+ let cam;if(t<4.2)cam=camKF(t,keys);else cam=camKF(t,[[4.2,[-.35,1.3,3.2],[-.25,1.1,-.4],36],[4.5,[-.2,1.26,1.7],[-.25,1.2,-.42],30]],E.out3);whip(t,[4.1]);
+ shakeCam(cam,t,[2.4,3.0]);
+ r.draw(R.root,cam);E.fxEnd(E.radar(t,2.4,.6),0)};
+</script></body></html>

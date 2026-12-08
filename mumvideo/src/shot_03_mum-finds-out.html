@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script>
+<script>
+const OFF=8,FPS=30;let B,r,R,L,Mu,W,SC2,SC3,SC4,vent,fp,mag,magfp,sneak,tv,lampG,tvMum,mirC,mirX;
+function setup(){B=initBase();r=B.r;R=B.R;L=B.L;Mu=B.Mu;W=Grp();W.add(R.root);
+ vent=ventGrate3();vent.p=[-.25,2.78,-.4];R.root.add(vent);
+ // SC2: hallway floor
+ SC2=Grp([20,0,0]);W.add(SC2);SC2.add(N3(G3.plane(),Mat('#ffffff',{outline:0,tex:canvasTex(r,'tiles',512,512,(x,w,h)=>{for(let i=0;i<8;i++)for(let j=0;j<8;j++){x.fillStyle=(i+j)%2?'#d8cdb8':'#efe5d2';x.fillRect(i*64,j*64,64,64)}})}),[0,0,0],[-Math.PI/2,0,0],[6,6,1]));
+ SC2.add(N3(G3.plane(),Mat('#e9dcc3',{outline:0}),[0,1.5,-1.6],null,[8,3,1]));
+ fp=[0,1,2,3].map(i=>{const f=footprint3(r);f.p=[.12*(i%2?1:-1),.003,.9-i*.62];f.r=[0,(i%2?-.12:.1),0];SC2.add(f);return f});
+ magfp=Grp();magfp.add(N3(G3.plane(),Mat('#ffffff',{outline:0,unlit:1,tex:canvasTex(r,'magfp',256,256,(x)=>{x.save();x.beginPath();x.arc(128,128,124,0,7);x.clip();x.fillStyle='#f4ead6';x.fillRect(0,0,256,256);x.fillStyle='#6b4a32';x.beginPath();x.ellipse(128,128,86,118,0,0,7);x.fill();x.fillStyle='#3d2a1a';x.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?26:58;x.lineTo(128+Math.cos(a)*rr,138+Math.sin(a)*rr)}x.fill();x.restore()}),texAlpha:1,alpha:.999,blend:1}),[0,0,0],null,[.4,.4,1]));
+ mag=magnifier3();mag.add(magfp);SC2.add(mag);
+ sneak=Grp();sneak.add(N3(G3.rbox(.2,.06,.42,.03),Mat('#f4f4f6',{ow:4}),[0,.03,0]));sneak.add(N3(G3.plane(),Mat('#ffffff',{outline:0,tex:canvasTex(r,'sole',128,200,(x)=>{x.fillStyle='#3d2a1a';x.fillRect(0,0,128,200);x.fillStyle='#f6d44a';x.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?20:44;x.lineTo(64+Math.cos(a)*rr,100+Math.sin(a)*rr)}x.fill()})}),[0,.062,0],[-Math.PI/2,0,0],[.18,.4,1]));sneak.p=[.85,.2,.1];sneak.r=[Math.PI,0,.2];SC2.add(sneak);
+ SC2.mum=makeMum(r);SC2.add(SC2.mum.root);
+ // SC3: tv room
+ SC3=Grp([40,0,0]);W.add(SC3);SC3.add(N3(G3.plane(),Mat('#2a2547',{outline:0}),[0,1.4,-1.0],null,[8,2.8,1]));SC3.add(N3(G3.plane(),Mat('#3a335c',{outline:0}),[0,0,0],[-Math.PI/2,0,0],[8,8,1]));
+ tv=tv3();tv.p=[0,1.15,-.9];SC3.add(tv);SC3.add(N3(G3.rbox(1.6,.5,.5,.03),Mat('#6b4a3a',{ow:4}),[0,.25,-.9]));
+ tvMum=makeMum(r);silhouette(tvMum,'#6a5aa8');SC3.add(tvMum.root);
+ // SC4: lamp
+ SC4=Grp([60,0,0]);W.add(SC4);SC4.add(N3(G3.plane(),Mat('#d9d2f0',{outline:0}),[0,1.4,-.8],null,[8,2.8,1]));SC4.add(N3(G3.plane(),Mat('#e9dcc3',{outline:0}),[0,0,0],[-Math.PI/2,0,0],[8,8,1]));
+ SC4.add(N3(G3.rbox(1.2,.7,.6,.03),Mat('#b98a62',{ow:4}),[0,.35,-.4]));lampG=lamp3();lampG.p=[0,.7,-.4];SC4.add(lampG);
+ mirX=document.createElement('canvas');mirX.width=640;mirX.height=800}
+function seen(k){R.root.vis=k===1||k===4;SC2.vis=k===2;SC3.vis=k===3;SC4.vis=k===4.5}
+window.renderFrame=async function(n){
+ if(!r)setup();const t=n/FPS,tf=OFF+t,id=E.idle(t,3);
+ const sc=t<1.4?1:t<2.8?2:t<4.2?3:4;
+ dayLight(r,1);
+ R.sec.r=[0,0,0];
+ // base: Leo at desk with laptop (scenes 1 and 4 mirror)
+ const flat=n=>0;
+ R.lap.setScreen(await svgToCanvas(docScreen({t,cursor:0}),440,300),'scr');
+ let cam,fx='';
+ // ---------- scene 1: ceiling vent ----------
+ if(sc===1){seen(1);
+  const op=E.seg(t,.2,.55);vent.eyes.forEach(e=>{e.vis=op>.05&&t<1.1;e.s=[op,op,op]});vent.slats.forEach((s,i)=>{s.r=[t<1.1?.9*op:0,0,0]});
+  poseLeo(L,Object.assign({},LEOP,{blink:id.blink,bob:id.bob,breath:id.breath,brow:-.5,pitch:-.4*E.seg(t,.6,1.0),ly:-1*E.seg(t,.6,.9),mouth:0,armL:[-.15,.82,.2],armR:[.12,.8,.2],sweat:E.seg(t,.8,1.3,E.lin)*.6,tilt:0}));
+  cam=camKF(t,[[0,[-.25,1.6,2.9],[-.25,1.9,-.4],52],[1.4,[-.25,1.5,2.3],[-.25,2.0,-.4],46]],E.inOut);shakeCam(cam,t,[1.3]);
+ }
+ // ---------- scene 2: footprint ----------
+ if(sc===2){seen(2);const u=t-1.4;
+  poseMum(SC2.mum,{x:.25,y:0,z:-.5,scale:1,turn:.1,lean:.35,glint:1,armR:[.55,.12,.5],armL:[-.3,.8,.1],brow:1});
+  const mp=E.seg(u,.5,.9,E.out3);mag.p=[E.lerp(1.4,.15,mp),E.lerp(.35,.38,mp),E.lerp(.7,.3,mp)];mag.r=[-1.1,0,.3];const ms=E.lerp(1,1.3,E.seg(u,.9,1.1,E.outBack));mag.s=[ms,ms,ms];magfp.vis=u>.9;
+  sneak.vis=u>1.0;const sp=E.seg(u,1.0,1.2,E.outBack);sneak.s=[sp,sp,sp];
+  cam=camKF(u,[[0,[.3,1.0,3.9],[.2,.85,0],52],[1.4,[.4,.75,2.6],[.3,.5,.1],50]],E.inOut);shakeCam(cam,u,[1.3]);
+ }
+ // ---------- scene 3: TV ----------
+ if(sc===3){seen(3);const u=t-2.8;
+  tv.sm.tex=await uiTex(r,tvUI(u),640,364,'tv');
+  const ma=E.seg(u,.5,.9);poseMum(tvMum,{x:0,y:.85,z:-.55,scale:.62,seated:true,glint:ma,armL:[-.3,.8,.1]});tvMum.root.vis=ma>.02;tvMum.silMat.alpha=.55*ma;tvMum.silMat.blend=1;
+  cam=camKF(u,[[0,[0,1.2,2.6],[0,1.15,-.9],40],[1.4,[0,1.2,1.9],[0,1.15,-.9],40]],E.inOut);shakeCam(cam,u,[1.3]);
+ }
+ // ---------- scene 4: lamp mirror ----------
+ if(sc===4){const u=t-4.2;
+  // room view (mirror): Mum behind Leo, arms crossed
+  seen(4);const mm=E.seg(u,.6,1.0,E.out3);
+  Mu.root.vis=true;poseMum(Mu,{x:.38,y:0,z:-1.0,scale:1.05,crossed:1,glint:1,turn:0,brow:1,opacity:1});Mu.root.vis=mm>.02;Mu.root.s=[1.05*mm+.001,1.05*mm+.001,1.05*mm+.001];
+  poseLeo(L,Object.assign({},LEOP,{ry:-.5*E.seg(u,1.0,1.6),turn:.9*E.seg(u,1.0,1.6),blink:id.blink,breath:id.breath,brow:-.6,armL:[-.2,.82,.2],armR:[.2,.82,.2],sweat:E.seg(u,1.2,1.7,E.lin)*.6}));
+  const mc={pos:[-.1,1.35,4.8],target:[-.25,1.2,-.7],fov:36};r.draw(W,mc);const cx=mirX.getContext('2d');cx.clearRect(0,0,640,800);cx.save();cx.beginPath();cx.ellipse(320,400,318,398,0,0,7);cx.clip();cx.drawImage(E.$('gl'),100,380,880,1078,0,0,640,800);cx.restore();
+  const mt=r.tex(mirX,'mir');lampG.mir.tex=mt;seen(4.5);Mu.root.vis=false;
+  cam=camKF(u,[[0,[.1,.95,2.2],[0,.85,-.4],40],[1.2,[0,1.0,1.8],[0,.95,-.4],38],[1.7,[0,1.0,1.8],[0,.95,-.4],38]],E.inOut);
+  const gp=project([.38,1.62,-1.0],mc);const lu=(gp[0]-100)/880,lv=(gp[1]-380)/1078;
+  const gw=[lampG.p[0]+(lu-.5)*.62,lampG.p[1]+.52-(lv-.5)*.76,lampG.p[2]+.43];
+  const sl=E.seg(t,5.7,6.0,E.inOut);cam.pos=lerp3(cam.pos,[gw[0],gw[1],gw[2]+.35],sl);cam.target=lerp3(cam.target,gw,sl);cam.fov=E.lerp(cam.fov,18,sl);
+  shakeCam(cam,t,[5.7]);
+ }
+ whip(t,[1.4,2.8,4.2]);
+ const off={2:20,3:40,4:60}[sc]||0;cam.pos=[cam.pos[0]+off,cam.pos[1],cam.pos[2]];cam.target=[cam.target[0]+off,cam.target[1],cam.target[2]];
+ r.draw(W,cam);E.fxEnd('',0)};
+function tvUI(u){const w=640,h=364;let s=`<rect width="${w}" height="${h}" fill="#10162b"/><rect width="${w}" height="52" fill="#1b2340"/><circle cx="34" cy="26" r="12" fill="#ff9f43"/><text x="58" y="34" font-size="22" fill="#fff" style="font-family:Inter,sans-serif;font-weight:800">Continue watching</text>`;
+ s+=`<rect x="36" y="86" width="330" height="190" rx="14" fill="#3a4a8c"/><circle cx="200" cy="170" r="34" fill="#ffffff55"/><polygon points="188,152 188,188 218,170" fill="#fff"/><rect x="36" y="262" width="330" height="14" rx="7" fill="#ffffff33"/><rect x="36" y="262" width="190" height="14" rx="7" fill="#ff9f43"/>`;
+ s+=`<text x="386" y="130" font-size="28" fill="#fff" style="font-family:Inter,sans-serif;font-weight:800">Cooking Show</text><text x="386" y="168" font-size="22" fill="#b8c2ff" style="font-family:Inter,sans-serif;font-weight:800">S2 E7</text>`;
+ s+=`<rect x="386" y="190" width="150" height="40" rx="20" fill="#ff9f43"/><text x="461" y="218" font-size="20" fill="#10162b" text-anchor="middle" style="font-family:Inter,sans-serif;font-weight:800">Resume</text>`;
+ for(let i=0;i<3;i++)s+=`<rect x="${36+i*200}" y="300" width="180" height="50" rx="10" fill="#222b52"/>`;return s}
+</script></body></html>

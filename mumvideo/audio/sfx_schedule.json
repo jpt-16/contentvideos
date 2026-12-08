@@ -1,0 +1,306 @@
+[
+ {
+  "file": "clock",
+  "time": 0.0,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "wall clock ticking"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 0.1,
+  "gain_db": -9,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "snap-out zoom"
+ },
+ {
+  "file": "riser",
+  "time": 2.4,
+  "gain_db": -9,
+  "max_dur": 0.6,
+  "tempo": 1,
+  "note": "low rumble riser"
+ },
+ {
+  "file": "books",
+  "time": 3.6,
+  "gain_db": -9,
+  "max_dur": 0.6,
+  "tempo": 1,
+  "note": "five book pops (matches pop-in at shot2 t=0.6)"
+ },
+ {
+  "file": "radar",
+  "time": 5.4,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "radar ping sting (radar rings at 5.4)"
+ },
+ {
+  "file": "creak",
+  "time": 6.0,
+  "gain_db": -9,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "door creak"
+ },
+ {
+  "file": "gulp",
+  "time": 7.6,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "nervous gulp"
+ },
+ {
+  "file": "vent",
+  "time": 9.1,
+  "gain_db": -9,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "vent slats clang shut"
+ },
+ {
+  "file": "squelch",
+  "time": 9.4,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "wet footstep squelch"
+ },
+ {
+  "file": "tvstatic",
+  "time": 10.8,
+  "gain_db": -11,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "tv static blip"
+ },
+ {
+  "file": "lamp",
+  "time": 12.2,
+  "gain_db": -9,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "glass lamp ting"
+ },
+ {
+  "file": "stinger",
+  "time": 13.7,
+  "gain_db": -8,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "stinger + whoosh (slam zoom)"
+ },
+ {
+  "file": "thud",
+  "time": 9.3,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud"
+ },
+ {
+  "file": "thud",
+  "time": 10.7,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud"
+ },
+ {
+  "file": "thud",
+  "time": 12.1,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud"
+ },
+ {
+  "file": "thud",
+  "time": 13.65,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud"
+ },
+ {
+  "file": "click",
+  "time": 14.4,
+  "gain_db": -9,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "laptop click"
+ },
+ {
+  "file": "bubble_pop",
+  "time": 15.2,
+  "gain_db": -9,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "chat bubble pop"
+ },
+ {
+  "file": "typing_dots",
+  "time": 16.45,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "three typing-dot blips"
+ },
+ {
+  "file": "notif",
+  "time": 17.4,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "notification ping"
+ },
+ {
+  "file": "keyboard",
+  "time": 19.5,
+  "gain_db": -11,
+  "max_dur": 1.5,
+  "tempo": 1,
+  "note": "keyboard typing burst"
+ },
+ {
+  "file": "dog_bark",
+  "time": 21.2,
+  "gain_db": -11,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "dog bark far away (flashback dog appears 21.2)"
+ },
+ {
+  "file": "dog_whine",
+  "time": 21.7,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "cartoon dog whine"
+ },
+ {
+  "file": "notif",
+  "time": 22.0,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "notification ping (second question)"
+ },
+ {
+  "file": "keyboard",
+  "time": 23.0,
+  "gain_db": -11,
+  "max_dur": 1.5,
+  "tempo": 1.35,
+  "note": "faster typing"
+ },
+ {
+  "file": "radar",
+  "time": 24.2,
+  "gain_db": -15,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "faint radar ping"
+ },
+ {
+  "file": "radar",
+  "time": 24.6,
+  "gain_db": -15,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "faint radar ping"
+ },
+ {
+  "file": "door_slam",
+  "time": 25.0,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "door slam"
+ },
+ {
+  "file": "mag_swoosh",
+  "time": 27.3,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "magnifier swoosh (sweep starts 27.3)"
+ },
+ {
+  "file": "gear_beeps",
+  "time": 28.3,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "gear + progress beeps (progress bar 28.3-29.3)"
+ },
+ {
+  "file": "ding",
+  "time": 29.3,
+  "gain_db": -8,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "success ding (result at 29.3)"
+ },
+ {
+  "file": "bass_drop",
+  "time": 29.75,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "bass drop impact"
+ },
+ {
+  "file": "chair_creak",
+  "time": 30.0,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "chair creak"
+ },
+ {
+  "file": "swish",
+  "time": 30.1,
+  "gain_db": -11,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "head-whip swish"
+ },
+ {
+  "file": "swish",
+  "time": 30.6,
+  "gain_db": -11,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "head-whip swish"
+ },
+ {
+  "file": "phone_taps",
+  "time": 32.8,
+  "gain_db": -10,
+  "max_dur": 1.2,
+  "tempo": 1,
+  "note": "phone typing taps (typing 32.8-34.0)"
+ },
+ {
+  "file": "send_whoosh",
+  "time": 34.0,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "send whoosh (message sent at 34.0)"
+ },
+ {
+  "file": "notif",
+  "time": 34.3,
+  "gain_db": -12,
+  "max_dur": 0.35,
+  "tempo": 1,
+  "note": "soft ping"
+ }
+]

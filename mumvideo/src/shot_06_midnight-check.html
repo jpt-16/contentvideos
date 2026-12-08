@@ -1,0 +1,68 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script>
+<script>
+const OFF=24,FPS=30;let B,r,R,L,Mu,ins,mag,sleeve,hand;
+function setup(){B=initBase();r=B.r;R=B.R;L=B.L;Mu=B.Mu;lapSetup(R);Mu.root.vis=true;R.root.remove=null;
+ ins=mkCanvas('inset',300,300,'left:690px;top:230px;width:300px;height:300px;border-radius:50%;border:10px solid #e5484d;box-sizing:border-box;box-shadow:0 8px 24px #0006;display:none');
+ mag=magnifier3();R.root.add(mag);sleeve=N3(Y3,Mat(COL.coral,{ow:4}),[0,0,0],null,[.14,.5,.14]);R.root.add(sleeve);hand=N3(S3,Mat(COL.mumSkin,{ow:4}),[0,0,0],null,[.085,.085,.085]);R.root.add(hand)}
+function chkUI(t,p,res,gr){ // 440x300 doc + plagiarism checker window (generic mock)
+ let s=docScreen({t,paras:3,cursor:0});
+ const pop=E.pop(t,4.2,.25);if(pop<=0)return s;
+ const x=60,y=46,w=320,h=210;
+ s+=`<g transform="translate(220,150) scale(${f2(pop)}) translate(-220,-150)"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="#fff" stroke="#1d1d2b" stroke-width="4"/><rect x="${x}" y="${y}" width="${w}" height="34" rx="12" fill="#f3b63f"/><text x="${x+16}" y="${y+23}" font-size="16" fill="#1d1d2b" style="font-family:Inter,sans-serif;font-weight:800">Originality check</text>`;
+ if(!res){s+=`<rect x="${x+30}" y="${y+120}" width="${w-60}" height="26" rx="13" fill="#e6e9f2"/><rect x="${x+30}" y="${y+120}" width="${f2((w-60)*p)}" height="26" rx="13" fill="#14b8a6"/><text x="${x+w/2}" y="${y+170}" font-size="22" fill="#1d1d2b" text-anchor="middle" style="font-family:Inter,sans-serif;font-weight:800">${Math.round(p*100)}%</text>`+gear(x+w/2,y+78,32,t*360*2,'#8d92a8')}
+ else{const q=E.pop(t,5.3,.25);s+=`<g transform="translate(${x+w/2},${y+86}) scale(${f2(q)})"><circle r="46" fill="#22c55e" stroke="#1d1d2b" stroke-width="4"/><polyline points="-22,2 -6,18 24,-16" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(${x+w/2},${y+176}) scale(${f2(q)})"><text text-anchor="middle" font-size="28" fill="#16a34a" stroke="#1d1d2b" stroke-width="1.5" style="font-family:Inter,sans-serif;font-weight:800">100% ORIGINAL</text></g>`}
+ return s+'</g>'}
+window.renderFrame=async function(n){
+ if(!r)setup();const t=n/FPS,tf=OFF+t,id=E.idle(t,6);
+ const lm=E.seg(t,1.0,1.1,E.lin);nightLight(r,1.15);
+ const night=1-lm*0;Object.assign(r.light,{pl:[LAPC[0],1.2,.4],pc:[.55,.75,.95],pr:2.4});
+ R.sec.r=[0,0,-t*6*Math.PI/180];
+ // door slam
+ const op=E.seg(t,1.0,1.13,E.out3);R.doorPivot.r=[0,-op*1.55,0];R.hallLight.mat.alpha=.55*op;R.hallLight.mat.blend=1;
+ if(op>0){r.light.pl=lerp3(r.light.pl,[1.2,1.4,.5],op);r.light.pc=lerp3(r.light.pc,[1.0,.85,.45],op)}
+ const closeUp=t>=3.3;
+ // Mum motion
+ const walk=E.seg(t,1.9,2.9,E.inOut);
+ let mx=1.45,mz=WALLZ+.12;
+ if(t>=1.9){const a=E.seg(t,1.9,2.5,E.inOut),b=E.seg(t,2.5,2.9,E.inOut);mx=E.lerp(1.45,1.35,a);mz=E.lerp(WALLZ+.12,.55,a);mx=E.lerp(mx,.8,b)}
+ const hold=E.seg(t,2.9,3.1);const arch=E.lerp(1,1.7,E.seg(t,2.7,3.1));
+ const lapW=E.seg(t,2.4,2.8,E.inOut),lapL=E.seg(t,2.8,3.1,E.inOut);
+ let mry=0;if(t>=2.5)mry=-1.0*E.seg(t,2.5,2.8);
+ const mumPose={x:mx,y:0,z:mz,ry:closeUp?-.25:mry,scale:1.05,crossed:t<2.7?1:0,glint:closeUp?(t>5.3?.12:1):1,brow:arch,mouth:E.mouth('mum',tf),bob:id.bob,breath:id.breath,blink:id.blink,turn:closeUp?0:E.seg(t,2.5,2.8)*.3};
+ if(t>=2.7&&!closeUp){mumPose.armL=[.0,1.0,.4];mumPose.armR=[.3,1.0,.45]}
+ poseMum(Mu,mumPose);
+ Mu.root.vis=t>=1.05;
+ // Leo
+ const hit=E.seg(t,2.2,2.6);
+ poseLeo(L,Object.assign({},LEOP2,{blink:id.blink,bob:id.bob,breath:id.breath,brow:-.1,smile:.5,turn:E.lerp(.25,.9,E.seg(t,1.9,2.4)),
+  armL:[.35+.02*Math.sin(t*28),.8,.24],armR:t<2.1?[.55-.02*Math.sin(t*23),.8,.24]:[E.lerp(.55,.9,hit),E.lerp(.8,.88,hit),E.lerp(.24,.3,hit)],pitch:t<1.9?.15:.0}));
+ // laptop placement
+ let lp=[.25,DESKY,-.05],lr=[0,-.1,0];
+ if(t>=2.4){lp=lerp3(lp,[.6,DESKY,.0],lapW);lr=[0,-.1,0]}
+ if(t>=2.8){lp=lerp3([.6,DESKY,.0],[.62,1.0,.45],lapL);lr=[0,E.lerp(-.1,Math.PI/2-.2,lapL),0]}
+ if(closeUp){lp=[.25,DESKY,-.05];lr=[0,-.1,0]}
+ R.lap.root.p=lp;R.lap.root.r=lr;
+ const sweepP=E.seg(t,3.3,4.3,E.inOut);
+ const prog=E.seg(t,4.3,5.3,E.lin);
+ const ui=t<3.3?docScreen({t,paras:3,cursor:0}):chkUI(t,prog,t>=5.3);
+ R.lap.setScreen(await svgToCanvas(ui,440,300),'scr');
+ // magnifier + hand (close-up only)
+ mag.vis=sleeve.vis=hand.vis=closeUp&&t<4.3;
+ if(closeUp){const mxp=LAPC[0]+E.lerp(-.2,.2,sweepP),myp=LAPC[1]+.0+Math.sin(sweepP*6)*.015;mag.p=[mxp,myp,.55];mag.r=[0,0,0];mag.s=[1.6,1.6,1.6];
+  const hp=[mxp+.22*1.6*.9,myp-.22,.55];hand.p=hp;seg(sleeve,[hp[0]+.5,hp[1]+.6,hp[2]+.1],hp,.07)}
+ // cameras
+ let cam;
+ if(t<1.0)cam=camKF(t,[[0,[.45,1.45,4.9],[.45,1.2,-.5],44],[1.0,[.45,1.45,4.6],[.45,1.25,-.5],44]]);
+ else if(t<3.2)cam=camKF(t,[[1.0,[.45,1.45,4.6],[.45,1.25,-.5],44],[2.0,[.65,1.4,4.2],[.65,1.3,-.2],42],[3.2,[.7,1.4,3.8],[.7,1.25,.1],38]],E.inOut);
+ else{const scr=[[LAPC[0]+.02,LAPC[1]+.02,2.05],[LAPC[0],LAPC[1]+.02,-.02],32];cam=camKF(t,[[3.3,scr[0],scr[1],scr[2]],[5.73,scr[0],scr[1],31]],E.inOut);
+  if(t>5.73){const k=E.seg(t,5.73,6.0,E.inOut);cam.target=lerp3(cam.target,[LAPC[0]-.0,LAPC[1]+.04,-.02],k);cam.fov=E.lerp(31,15,k);cam.pos=lerp3(cam.pos,[LAPC[0]+.02,LAPC[1]+.04,2.05],k)}}
+ shakeCam(cam,t,[1.0,5.73],.0066);
+ if(t>1.0&&t<1.3)shakeCam(cam,t,[1.0],.0033);
+ whip(t,[3.3]);
+ if(closeUp){ins.style.display='block';Mu.root.p=[.95,0,.15];poseMum(Mu,Object.assign({},mumPose,{x:.95,z:.15,ry:-.2,crossed:0,turn:0}));
+  L.root.vis=false;r.draw(R.root,{pos:[.95,1.55,2.0],target:[.95,1.5,.15],fov:30});grab(r,40,460,1000,1000,ins,false)}else ins.style.display='none';
+ if(closeUp)L.root.vis=false;r.draw(R.root,cam);L.root.vis=true;
+ E.fxEnd((t<1.0?E.radar(t,.2,.6)+E.radar(t,.6,.6):''),0)};
+</script></body></html>

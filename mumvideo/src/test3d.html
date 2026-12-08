@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><body style="margin:0"><canvas id="c" width="1080" height="1920"></canvas>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script>
+window.renderFrame=async function(n){const r=window.r||(window.r=new R3(document.getElementById('c')));
+ if(!window.L){window.L=makeLeo(r);window.Mu=makeMum(r);window.root=Grp();root.add(L.root);root.add(Mu.root);
+  const fl=N3(G3.plane(),Mat('#e9dcc3',{outline:0}),[0,0,0],[-Math.PI/2,0,0],[8,8,1]);root.add(fl)}
+ r.clear=[.85,.82,.94];
+ poseLeo(L,{x:-.55,seated:false,turn:-.2,mouth:n>5?.8:0,brow:-.6,smile:0,sweat:.5,pencil:1,armL:[-.3,.7,.1],armR:[.45,.85,.3]});
+ poseMum(Mu,{x:.55,turn:.2,crossed:1,slip:.5});
+ r.draw(root,{pos:[0,1.2,4.4],target:[0,.95,0]});};
+</script></body></html>
