@@ -1,0 +1,631 @@
+{
+ "lines": [
+  {
+   "id": 1,
+   "speaker": "narrator",
+   "text": "This is Leo. He believes this is a secret.",
+   "file": "voice_proc/01_narrator.wav",
+   "window": [
+    0.2,
+    3.0
+   ],
+   "start": 0.2,
+   "end": 2.974,
+   "tempo": 1.11,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "This",
+     "start": 0.227,
+     "end": 0.263
+    },
+    {
+     "w": "is",
+     "start": 0.335,
+     "end": 0.407
+    },
+    {
+     "w": "Leo.",
+     "start": 0.479,
+     "end": 1.272
+    },
+    {
+     "w": "He",
+     "start": 1.344,
+     "end": 1.488
+    },
+    {
+     "w": "believes",
+     "start": 1.596,
+     "end": 1.849
+    },
+    {
+     "w": "this",
+     "start": 1.921,
+     "end": 1.993
+    },
+    {
+     "w": "is",
+     "start": 2.065,
+     "end": 2.137
+    },
+    {
+     "w": "a",
+     "start": 2.263,
+     "end": 2.407
+    },
+    {
+     "w": "secret.",
+     "start": 2.533,
+     "end": 2.966
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "speaker": "mum",
+   "text": "How's the essay?",
+   "file": "voice_proc/02_mum.wav",
+   "window": [
+    3.2,
+    4.2
+   ],
+   "start": 3.2,
+   "end": 4.162,
+   "tempo": 1.12,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "How's",
+     "start": 3.227,
+     "end": 3.441
+    },
+    {
+     "w": "the",
+     "start": 3.477,
+     "end": 3.513
+    },
+    {
+     "w": "essay?",
+     "start": 3.584,
+     "end": 4.155
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "speaker": "leo",
+   "text": "Done.",
+   "file": "voice_proc/03_leo.wav",
+   "window": [
+    4.4,
+    5.1
+   ],
+   "start": 4.4,
+   "end": 5.051,
+   "tempo": 1.03,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "Done.",
+     "start": 4.429,
+     "end": 5.05
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "speaker": "mum",
+   "text": "The cutout doesn't have a mouth, Leo.",
+   "file": "voice_proc/04_mum.wav",
+   "window": [
+    5.5,
+    7.7
+   ],
+   "start": 5.5,
+   "end": 7.716,
+   "tempo": 1.06,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "The",
+     "start": 5.528,
+     "end": 5.679
+    },
+    {
+     "w": "cutout",
+     "start": 5.755,
+     "end": 6.132
+    },
+    {
+     "w": "doesn't",
+     "start": 6.245,
+     "end": 6.509
+    },
+    {
+     "w": "have",
+     "start": 6.585,
+     "end": 6.66
+    },
+    {
+     "w": "a",
+     "start": 6.736,
+     "end": 6.811
+    },
+    {
+     "w": "mouth,",
+     "start": 6.943,
+     "end": 7.17
+    },
+    {
+     "w": "Leo.",
+     "start": 7.208,
+     "end": 7.659
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "speaker": "mum",
+   "text": "Put the controller down.",
+   "file": "voice_proc/05_mum.wav",
+   "window": [
+    8.2,
+    9.3
+   ],
+   "start": 8.2,
+   "end": 9.305,
+   "tempo": 1.31,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Put",
+     "start": 8.223,
+     "end": 8.345
+    },
+    {
+     "w": "the",
+     "start": 8.406,
+     "end": 8.467
+    },
+    {
+     "w": "controller",
+     "start": 8.574,
+     "end": 8.818
+    },
+    {
+     "w": "down.",
+     "start": 8.925,
+     "end": 9.261
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "speaker": "leo",
+   "text": "How?!",
+   "file": "voice_proc/06_leo.wav",
+   "window": [
+    9.4,
+    9.9
+   ],
+   "start": 9.4,
+   "end": 9.905,
+   "tempo": 1.07,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "How?!",
+     "start": 9.428,
+     "end": 9.851
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "speaker": "mum",
+   "text": "I'm in aisle 6. I can feel it.",
+   "file": "voice_proc/07_mum.wav",
+   "window": [
+    10.0,
+    11.4
+   ],
+   "start": 9.955,
+   "end": 11.793,
+   "tempo": 1.5,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 9.975,
+     "end": 10.028
+    },
+    {
+     "w": "in",
+     "start": 10.082,
+     "end": 10.135
+    },
+    {
+     "w": "aisle",
+     "start": 10.188,
+     "end": 10.348
+    },
+    {
+     "w": "6.",
+     "start": 10.442,
+     "end": 10.948
+    },
+    {
+     "w": "I",
+     "start": 11.042,
+     "end": 11.095
+    },
+    {
+     "w": "can",
+     "start": 11.148,
+     "end": 11.308
+    },
+    {
+     "w": "feel",
+     "start": 11.362,
+     "end": 11.468
+    },
+    {
+     "w": "it.",
+     "start": 11.522,
+     "end": 11.762
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "speaker": "narrator",
+   "text": "Leo had become a box.",
+   "file": "voice_proc/08_narrator.wav",
+   "window": [
+    11.6,
+    12.8
+   ],
+   "start": 11.843,
+   "end": 12.949,
+   "tempo": 1.5,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Leo",
+     "start": 11.863,
+     "end": 11.927
+    },
+    {
+     "w": "had",
+     "start": 11.98,
+     "end": 12.087
+    },
+    {
+     "w": "become",
+     "start": 12.14,
+     "end": 12.3
+    },
+    {
+     "w": "a",
+     "start": 12.407,
+     "end": 12.514
+    },
+    {
+     "w": "box.",
+     "start": 12.62,
+     "end": 12.914
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "speaker": "mum",
+   "text": "The box is breathing.",
+   "file": "voice_proc/09_mum.wav",
+   "window": [
+    13.0,
+    14.0
+   ],
+   "start": 13.0,
+   "end": 14.155,
+   "tempo": 1.5,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "The",
+     "start": 13.02,
+     "end": 13.047
+    },
+    {
+     "w": "box",
+     "start": 13.073,
+     "end": 13.34
+    },
+    {
+     "w": "is",
+     "start": 13.433,
+     "end": 13.54
+    },
+    {
+     "w": "breathing.",
+     "start": 13.593,
+     "end": 14.113
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "speaker": "leo",
+   "text": "...It's asking me questions.",
+   "file": "voice_proc/10_leo.wav",
+   "window": [
+    17.0,
+    19.2
+   ],
+   "start": 17.0,
+   "end": 18.897,
+   "tempo": 1.0,
+   "inside_window": true,
+   "words": [
+    {
+     "w": "It's",
+     "start": 17.03,
+     "end": 17.27
+    },
+    {
+     "w": "asking",
+     "start": 17.35,
+     "end": 17.67
+    },
+    {
+     "w": "me",
+     "start": 17.75,
+     "end": 17.91
+    },
+    {
+     "w": "questions.",
+     "start": 17.99,
+     "end": 18.85
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "speaker": "leo",
+   "text": "Fine.",
+   "file": "voice_proc/11_leo.wav",
+   "window": [
+    20.2,
+    20.7
+   ],
+   "start": 20.2,
+   "end": 20.706,
+   "tempo": 1.28,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Fine.",
+     "start": 20.223,
+     "end": 20.661
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "speaker": "narrator",
+   "text": "For once, he forgot to hide.",
+   "file": "voice_proc/12_narrator.wav",
+   "window": [
+    23.0,
+    24.8
+   ],
+   "start": 23.0,
+   "end": 24.811,
+   "tempo": 1.29,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "For",
+     "start": 23.023,
+     "end": 23.147
+    },
+    {
+     "w": "once,",
+     "start": 23.209,
+     "end": 23.643
+    },
+    {
+     "w": "he",
+     "start": 23.752,
+     "end": 23.876
+    },
+    {
+     "w": "forgot",
+     "start": 23.984,
+     "end": 24.14
+    },
+    {
+     "w": "to",
+     "start": 24.202,
+     "end": 24.264
+    },
+    {
+     "w": "hide.",
+     "start": 24.372,
+     "end": 24.766
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "speaker": "mum",
+   "text": "Where's the lie?",
+   "file": "voice_proc/13_mum.wav",
+   "window": [
+    29.4,
+    30.2
+   ],
+   "start": 29.3,
+   "end": 30.161,
+   "tempo": 1.4,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Where's",
+     "start": 29.321,
+     "end": 29.493
+    },
+    {
+     "w": "the",
+     "start": 29.55,
+     "end": 29.607
+    },
+    {
+     "w": "lie?",
+     "start": 29.664,
+     "end": 30.114
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "speaker": "leo",
+   "text": "There isn't one.",
+   "file": "voice_proc/14_leo.wav",
+   "window": [
+    30.3,
+    31.0
+   ],
+   "start": 30.211,
+   "end": 31.06,
+   "tempo": 1.5,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "There",
+     "start": 30.231,
+     "end": 30.338
+    },
+    {
+     "w": "isn't",
+     "start": 30.391,
+     "end": 30.604
+    },
+    {
+     "w": "one.",
+     "start": 30.658,
+     "end": 31.024
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "speaker": "mum",
+   "text": "...Who are you?",
+   "file": "voice_proc/15_mum.wav",
+   "window": [
+    31.4,
+    32.2
+   ],
+   "start": 31.2,
+   "end": 32.024,
+   "tempo": 1.4,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Who",
+     "start": 31.221,
+     "end": 31.393
+    },
+    {
+     "w": "are",
+     "start": 31.45,
+     "end": 31.621
+    },
+    {
+     "w": "you?",
+     "start": 31.679,
+     "end": 31.993
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "speaker": "leo",
+   "text": "Your son.",
+   "file": "voice_proc/16_leo.wav",
+   "window": [
+    32.4,
+    32.9
+   ],
+   "start": 32.074,
+   "end": 32.755,
+   "tempo": 1.5,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Your",
+     "start": 32.094,
+     "end": 32.254
+    },
+    {
+     "w": "son.",
+     "start": 32.347,
+     "end": 32.721
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "speaker": "mum",
+   "text": "Karen. He's being honest. Call the police.",
+   "file": "voice_proc/17_mum.wav",
+   "window": [
+    33.2,
+    34.9
+   ],
+   "start": 32.805,
+   "end": 34.624,
+   "tempo": 1.5,
+   "inside_window": false,
+   "words": [
+    {
+     "w": "Karen.",
+     "start": 32.825,
+     "end": 33.003
+    },
+    {
+     "w": "He's",
+     "start": 33.096,
+     "end": 33.256
+    },
+    {
+     "w": "being",
+     "start": 33.336,
+     "end": 33.416
+    },
+    {
+     "w": "honest.",
+     "start": 33.47,
+     "end": 34.003
+    },
+    {
+     "w": "Call",
+     "start": 34.083,
+     "end": 34.163
+    },
+    {
+     "w": "the",
+     "start": 34.19,
+     "end": 34.216
+    },
+    {
+     "w": "police.",
+     "start": 34.27,
+     "end": 34.59
+    }
+   ]
+  }
+ ]
+}

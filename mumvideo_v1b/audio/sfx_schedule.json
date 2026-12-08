@@ -1,0 +1,322 @@
+[
+ {
+  "file": "clock",
+  "time": 0.0,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "wall clock ticking"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 0.1,
+  "gain_db": -10,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "slow push-in whoosh"
+ },
+ {
+  "file": "shh",
+  "time": 1.0,
+  "gain_db": -13,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "whispered shh"
+ },
+ {
+  "file": "riser",
+  "time": 2.5,
+  "gain_db": -10,
+  "max_dur": 0.55,
+  "tempo": 1,
+  "note": "rumble riser"
+ },
+ {
+  "file": "cutout_scrape",
+  "time": 3.0,
+  "gain_db": -9,
+  "max_dur": 1.2,
+  "tempo": 1,
+  "note": "cutout scrape"
+ },
+ {
+  "file": "creak",
+  "time": 3.2,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "door creak"
+ },
+ {
+  "file": "radar",
+  "time": 5.2,
+  "gain_db": -14,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "radar ping (Mum notices)"
+ },
+ {
+  "file": "record_scratch",
+  "time": 7.6,
+  "gain_db": -8,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "record scratch"
+ },
+ {
+  "file": "phone_ring",
+  "time": 8.0,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "phone ring"
+ },
+ {
+  "file": "pa_ding",
+  "time": 8.1,
+  "gain_db": -12,
+  "max_dur": 1.3,
+  "tempo": 1,
+  "note": "store PA ding"
+ },
+ {
+  "file": "thud",
+  "time": 10.1,
+  "gain_db": -8,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud (aisle 6 slam)"
+ },
+ {
+  "file": "rustle",
+  "time": 9.9,
+  "gain_db": -13,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "cardboard rustle"
+ },
+ {
+  "file": "rustle",
+  "time": 11.5,
+  "gain_db": -14,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "small rustle"
+ },
+ {
+  "file": "thud",
+  "time": 12.1,
+  "gain_db": -8,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud (box)"
+ },
+ {
+  "file": "door_swing",
+  "time": 12.8,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "door swing"
+ },
+ {
+  "file": "box_wheeze",
+  "time": 13.1,
+  "gain_db": -13,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "wheezy breathing in a box"
+ },
+ {
+  "file": "trombone",
+  "time": 13.8,
+  "gain_db": -12,
+  "max_dur": 1.2,
+  "tempo": 1,
+  "note": "sad trombone"
+ },
+ {
+  "file": "thud",
+  "time": 13.9,
+  "gain_db": -8,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "impact thud (glasses zoom)"
+ },
+ {
+  "file": "click",
+  "time": 14.2,
+  "gain_db": -10,
+  "max_dur": 0.3,
+  "tempo": 1,
+  "note": "laptop click"
+ },
+ {
+  "file": "bubble_pop",
+  "time": 14.4,
+  "gain_db": -12,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "Carnile panel pop"
+ },
+ {
+  "file": "keyboard",
+  "time": 14.5,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "keyboard burst"
+ },
+ {
+  "file": "bubble_pop",
+  "time": 15.6,
+  "gain_db": -9,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "request bubble"
+ },
+ {
+  "file": "typing_dots",
+  "time": 15.65,
+  "gain_db": -12,
+  "max_dur": 0.35,
+  "tempo": 1,
+  "note": "typing dots"
+ },
+ {
+  "file": "notif",
+  "time": 15.9,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "notification ping"
+ },
+ {
+  "file": "whoosh_zoom",
+  "time": 19.6,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "whoosh to next scene"
+ },
+ {
+  "file": "keyboard",
+  "time": 20.8,
+  "gain_db": -11,
+  "max_dur": 1.2,
+  "tempo": 1,
+  "note": "slow keyboard"
+ },
+ {
+  "file": "dog_bark",
+  "time": 22.0,
+  "gain_db": -11,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "flashback dog bark"
+ },
+ {
+  "file": "dog_whine",
+  "time": 22.3,
+  "gain_db": -11,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "dog whine"
+ },
+ {
+  "file": "notif",
+  "time": 22.8,
+  "gain_db": -10,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "second question ping"
+ },
+ {
+  "file": "keyboard",
+  "time": 23.0,
+  "gain_db": -12,
+  "max_dur": 1.5,
+  "tempo": 1.35,
+  "note": "faster keyboard"
+ },
+ {
+  "file": "radar",
+  "time": 24.5,
+  "gain_db": -15,
+  "max_dur": 0.9,
+  "tempo": 1,
+  "note": "faint radar"
+ },
+ {
+  "file": "door_slam",
+  "time": 25.0,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "door slam"
+ },
+ {
+  "file": "mag_swoosh",
+  "time": 26.5,
+  "gain_db": -9,
+  "max_dur": 0.8,
+  "tempo": 1,
+  "note": "magnifier swoosh"
+ },
+ {
+  "file": "gear_beeps",
+  "time": 28.0,
+  "gain_db": -10,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "gear and beeps"
+ },
+ {
+  "file": "ding",
+  "time": 29.0,
+  "gain_db": -8,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "success ding"
+ },
+ {
+  "file": "bass_drop",
+  "time": 29.1,
+  "gain_db": -7,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "bass drop"
+ },
+ {
+  "file": "chair_creak",
+  "time": 31.0,
+  "gain_db": -11,
+  "max_dur": 1.0,
+  "tempo": 1,
+  "note": "chair creak"
+ },
+ {
+  "file": "swish",
+  "time": 31.1,
+  "gain_db": -10,
+  "max_dur": 0.4,
+  "tempo": 1,
+  "note": "head swish"
+ },
+ {
+  "file": "phone_swish",
+  "time": 32.65,
+  "gain_db": -10,
+  "max_dur": 0.5,
+  "tempo": 1,
+  "note": "phone swish (phone raised)"
+ },
+ {
+  "file": "phone_buzz",
+  "time": 34.6,
+  "gain_db": -10,
+  "max_dur": 0.1,
+  "tempo": 1,
+  "note": "phone buzz"
+ }
+]

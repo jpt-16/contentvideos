@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script>
+<script>
+
+
+const OFF=31,FPS=30;let B,r,R,L,Mu,ph,call,cctx;
+function setup(){B=initBase();r=B.r;R=B.R;L=B.L;Mu=B.Mu;Mu.root.vis=true;
+ R.bed=Grp([-.55,0,-.35]);R.root.add(R.bed);R.bed.add(N3(G3.rbox(1.7,.38,1.0,.05),Mat('#6d7bd6',{ow:4}),[0,.3,0]));R.bed.add(N3(G3.rbox(1.7,.18,1.0,.05),Mat('#8b6b4c',{ow:4}),[0,.09,0]));R.bed.add(N3(G3.rbox(.55,.14,.38,.06),Mat('#f48fb1',{ow:4}),[-.55,.55,-.25]));R.bed.add(N3(G3.rbox(1.7,.5,.1,.04),Mat('#8b6b4c',{ow:4}),[0,.5,-.5]));
+ ph=phone3();R.root.add(ph);ph.vis=false;
+ R.lapProp=(()=>{const g=Grp();g.add(N3(G3.rbox(.6,.42,.03,.015),Mat('#3b3f55',{ow:4}),[0,0,0]));g.add(N3(G3.rbox(.6,.03,.4,.015),Mat('#8d92a8',{ow:4}),[0,-.2,.2]));R.root.add(g);return g})();
+ call=mkCanvas('call',300,520,'left:690px;top:230px;width:300px;height:520px;border-radius:40px;border:10px solid #14b8a6;box-sizing:border-box;box-shadow:0 8px 24px #0006;display:none;background:#fff');cctx=call.getContext('2d')}
+function callUI(u){ // incoming/active call mock, 300x520 (generic, no logos)
+ const FF="font-family:Inter,sans-serif;font-weight:800";const ring=E.clamp(u*1.2);
+ let s=`<rect width="300" height="520" fill="#1d1d2b"/><circle cx="150" cy="150" r="${68+Math.sin(u*14)*5}" fill="#c9a0ff" opacity=".28"/><circle cx="150" cy="150" r="52" fill="#c9a0ff"/><text x="150" y="168" font-size="52" fill="#fff" text-anchor="middle" style="${FF}">K</text>`;
+ s+=`<text x="150" y="262" font-size="40" fill="#fff" text-anchor="middle" style="${FF}">Karen</text><text x="150" y="300" font-size="22" fill="#9aa5c0" text-anchor="middle" style="${FF}">${u<.5?'calling…':'0:0'+Math.min(9,Math.floor(u*2))}</text>`;
+ s+=`<circle cx="150" cy="430" r="40" fill="#e5484d"/><path d="M130 436 q20 -18 40 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+ return s}
+window.renderFrame=async function(n){
+ if(!r)setup();const nf=Math.min(n,107),T=nf/FPS,t=T,tf=OFF+T,id=E.idle(t,7);
+ dayLight(r,.95);R.sec.r=[0,0,0];R.lap.root.vis=false;R.deskG.vis=false;
+ const sw=.5+.2*Math.sin(t*3);
+ const callT=1.65,onPhone=t>=callT;
+ poseMum(Mu,{x:-.55,y:.18,z:.0,seated:true,scale:1.0,slip:1,sweat:sw,brow:t<.2?.6:1.4,
+  turn:E.kf(t,[[0,-.2],[.08,-.2],[.22,.55],[1.5,.55],[1.8,.25],[4,.25]]),pitch:E.kf(t,[[0,.4],[.08,.4],[.22,0],[1.5,0],[1.8,.1]]),mouth:E.mouth('mum',tf),
+  bob:id.bob,breath:id.breath,blink:id.blink,glint:1,tilt:(t>1.8)?-.5:0,lean:(t>1.8?.1:0),armL:[-.1,.78,.4],armR:onPhone?[.3,1.47,.1]:[.15,.78,.4],ly:.4,sw:sw});
+ poseLeo(L,{x:.55,y:0,z:-.05,seated:false,ry:-.35,turn:E.kf(t,[[0,-.6],[.9,-.6],[1.2,-.3],[3,.1]]),blink:id.blink,bob:id.bob,breath:id.breath,brow:.2,smile:E.seg(t,.9,1.2)*.85+.1,mouth:E.mouth('leo',tf),armL:[-.1,.65,-.15],armR:[.12,.65,-.15],eyesWide:1});
+ R.lapProp.p=[-.55,.85,.42];R.lapProp.r=[-.15,0,0];R.lapProp.vis=true;
+ ph.vis=onPhone;if(onPhone){const up=E.seg(t,callT,callT+.2,E.out3);ph.p=[E.lerp(-.55,-.08,up),E.lerp(1.0,1.7,up),.38];ph.r=[0,-.6,.25];ph.s=[.75,.75,.75];ph.sm.tex=await uiTex(r,'<rect width="320" height="660" fill="#1d1d2b"/>',320,660,'phoneoff')}
+ // camera: slow push, then freeze (last 12 frames)
+ const cam=camKF(t,[[0,[0,1.3,4.2],[0,1.1,-.2],40],[1.8,[-.1,1.38,3.6],[-.3,1.35,-.1],36],[3.6,[-.25,1.45,3.1],[-.3,1.5,0],32]],E.inOut);
+ whip(t,[callT-.02]);r.draw(R.root,cam);
+ // call inset
+ if(onPhone){const u=t-callT;call.style.display='block';const pop=E.pop(t,callT,.25);call.style.transform=`scale(${E.clamp(pop,.001,1.2)})`;cctx.clearRect(0,0,300,520);cctx.drawImage(await svgToCanvas(callUI(u),300,520),0,0,300,520)}else call.style.display='none';
+ E.fxEnd('',n>=108?.62:E.seg(n,96,107,E.lin)*.55)};
+</script></body></html>

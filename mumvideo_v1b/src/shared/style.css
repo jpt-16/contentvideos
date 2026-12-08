@@ -1,0 +1,10 @@
+html,body{margin:0;padding:0;background:#000;overflow:hidden;width:1080px;height:1920px}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:#222}
+#world{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;will-change:transform}
+svg{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+svg text{font-family:'Inter','Inter Display','DejaVu Sans',sans-serif;font-weight:800}
+#fx{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#vig{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;
+ background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(10,6,30,1) 135%);opacity:.12}
+
+#gl{position:absolute;left:0;top:0;width:1080px;height:1920px}

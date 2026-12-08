@@ -1,0 +1,88 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body>
+<div id="stage"><canvas id="gl" width="1080" height="1920"></canvas><svg id="fx" viewBox="0 0 1080 1920"></svg><div id="vig"></div></div>
+<script src="shared/timings.js"></script><script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/carnile_chat_mock.js"></script><script src="shared/gl3d.js"></script><script src="shared/chars3d.js"></script><script src="shared/props3d.js"></script>
+<script>
+
+
+const OFF=8,FPS=30;let B,r,R,L,Mu,AIS,MA,PH,box,cont,bean,pL,pR,sign,basket,ph2;
+const FF="font-family:Inter,sans-serif;font-weight:800";
+function texPlane(w,h,col='#caa06b'){const g=Grp();g.add(N3(G3.rbox(w,h,.004,.01),Mat(col,{ow:3}),[0,0,0]));g.sm=Mat('#ffffff',{unlit:1,outline:0});g.add(N3(G3.plane(),g.sm,[0,0,.0165],null,[w,h,1]));return g}
+function signSvg(){return `<rect width="360" height="220" rx="26" fill="#f2c94c" stroke="#1d1d2b" stroke-width="10"/><text x="180" y="62" font-size="42" fill="#1d1d2b" text-anchor="middle" style="${FF}">AISLE</text><text x="180" y="190" font-size="150" fill="#e5484d" text-anchor="middle" style="${FF}">6</text>`}
+function tvGlow(t){return[.22+.18*Math.sin(t*23),.45+.2*Math.sin(t*17+1),1.0]}
+function setup(){B=initBase();r=B.r;R=B.R;L=B.L;Mu=B.Mu;Mu.root.vis=true;
+ // ---- grocery aisle 6 (own group at x=100) ----
+ AIS=Grp([100,0,0]);
+ AIS.add(N3(G3.plane(),Mat('#d9dce8',{outline:0}),[0,0,-1],[-Math.PI/2,0,0],[3,8,1]));
+ for(let i=0;i<8;i++)AIS.add(N3(G3.plane(),Mat(i%2?'#c3c8dc':'#eef0f7',{outline:0}),[0,.002,-3.5+i*1],[-Math.PI/2,0,0],[3,1,1]));
+ AIS.add(N3(G3.plane(),Mat('#fff6e0',{outline:0}),[0,1.5,-3.4],null,[5,4,1]));
+ AIS.add(N3(G3.plane(),Mat('#e8ecf6',{outline:0,unlit:1}),[0,2.9,-1],[Math.PI/2,0,0],[3,8,1]));
+ for(const sx of[-1,1]){AIS.add(N3(G3.box(.02),Mat('#5a6177',{ow:3}),[sx*.62,1.1,-1.5],null,[.5,2.2,4.2]));
+  for(let k=0;k<5;k++)for(let j=0;j<7;j++){const c=['#e4605a','#14b8a6','#f2c94c','#7c6fd6','#4aa3df','#f48fb1'][(k*3+j)%6];AIS.add(N3(G3.box(.015),Mat(c,{ow:2}),[sx*(.62-.28),.25+k*.42,-3.1+j*.55],null,[.16,.3,.32]))}}
+ for(let i=0;i<5;i++)AIS.add(N3(G3.plane(),Mat('#ffffff',{unlit:1,outline:0}),[0,2.88,-3.2+i*.9],[Math.PI/2,0,0],[.5,.15,1]));
+ sign=texPlane(.9,.55,'#f2c94c');sign.p=[0,2.25,-.7];AIS.add(sign);
+ MA=makeMum(r);AIS.add(MA.root);
+ basket=Grp();basket.add(N3(G3.rbox(.3,.16,.2,.03),Mat('#e4605a',{ow:3}),[0,0,0]));basket.add(N3(S3,Mat('#22c55e',{ow:2}),[-.06,.12,0],null,[.09,.09,.09]));basket.add(N3(S3,Mat('#f2c94c',{ow:2}),[.07,.11,0],null,[.07,.07,.07]));AIS.add(basket);
+ ph2=phone3();AIS.add(ph2);
+ // ---- room props: beanbag, controller, box ----
+ bean=N3(S3,Mat('#e4605a',{ow:4}),[0,.15,.62],null,[.8,.3,.62]);R.root.add(bean);
+ cont=Grp();cont.add(N3(G3.rbox(.2,.07,.1,.03),Mat('#3b3f55',{ow:3}),[0,0,0]));for(const sx of[-1,1])cont.add(N3(S3,Mat('#8d92a8',{ow:2}),[sx*.06,.05,0],null,[.03,.03,.03]));for(const[bx,bz,c]of[[.07,-.02,'#e5484d'],[.1,.01,'#f2c94c'],[.04,.01,'#22c55e']])cont.add(N3(S3,Mat(c,{ow:1}),[bx,.045,bz],null,[.014,.014,.014]));R.root.add(cont);
+ box=Grp();R.root.add(box);box.add(N3(G3.rbox(.9,.8,.8,.05),Mat('#c8955a',{ow:4}),[0,.45,0]));
+ box.add(N3(G3.box(.01),Mat('#e8d3a9',{ow:3}),[0,.88,0],null,[.9,.02,.04]));
+ for(const fx of[-1,1]){const f=N3(G3.rbox(.5,.02,.8,.01),Mat('#b4814b',{ow:3}),[fx*.34,.9,0]);f.r=[0,0,fx*-.5];box.add(f)}
+ box.eyeMat=Mat('#ffffff',{unlit:1,outline:0});box.holes=[];
+ for(const sx of[-1,1]){box.add(N3(S3,Mat('#120d08',{unlit:1,outline:0}),[sx*.2,.62,.455],null,[.1,.075,.01]));const e=N3(S3,Mat('#ffffff',{unlit:1,outline:0}),[sx*.2,.62,.462],null,[.075,.058,.006]);const pu=N3(S3,Mat('#1d1d2b',{unlit:1,outline:0}),[sx*.2,.62,.468],null,[.035,.035,.004]);box.add(e);box.add(pu);box.holes.push(pu)}
+ box.add(N3(G3.rbox(.26,.1,.01,.01),Mat('#f2c94c',{ow:2}),[0,.2,.455]));
+ pL=mkCanvas('pL',540,1920,'left:0;top:0;width:540px;height:1920px;display:none');pR=mkCanvas('pR',540,1920,'left:540px;top:0;width:540px;height:1920px;display:none')}
+window.renderFrame=async function(n){
+ if(!r)setup();const T=n/FPS,tf=OFF+T,id=E.idle(T,3);
+ R.sec.r=[0,0,-T*6*Math.PI/180];R.lap.root.vis=false;R.deskG.vis=false;
+ sign.sm.tex=await uiTex(r,signSvg(),360,220,'aisle6');
+ const split=T<3.5;
+ if(split){
+  // ======== LEFT: Leo on the floor with a controller (TV glow from off-screen) ========
+  L.root.vis=true;Mu.root.vis=false;box.vis=false;R.doorPivot.r=[0,0,0];R.hallLight.mat.alpha=0;
+  nightLight(r,1.15);{const g=tvGlow(T);Object.assign(r.light,{pl:[0,.9,2.4],pc:g.map(v=>v*1.5),pr:3.6})}
+  const mash=Math.sin(T*30),mash2=Math.sin(T*26+1),freeze=E.seg(T,.2,.3),shock=E.seg(T,1.35,1.5,E.outBack),up=E.seg(T,1.35,1.55);
+  const aL=[-.12,.55+.015*mash*(1-freeze)+up*.5,.3],aR=[.12,.55+.015*mash2*(1-freeze)+up*.5,.3];
+  poseLeo(L,{x:0,y:-.05,z:.4,seated:true,scale:1,turn:E.kf(T,[[0,0],[.2,0],[.45,.9],[.9,-.9],[1.3,0],[3.5,0]]),pitch:-.12,blink:id.blink,bob:id.bob,breath:id.breath,brow:T<.25?-.3:1.2,eyesWide:T<.25?.9:1.25,sweat:E.seg(T,.5,2.5,E.lin),mouth:E.mouth('leo',tf),armL:aL,armR:aR,lean:-.05*shock});
+  cont.p=[0,E.lerp(.5,.5,0)+up*.5,.72+up*.1];cont.r=[.4,0,Math.sin(T*30)*.06*(1-freeze)];cont.vis=true;
+  r.draw(R.root,{pos:[0,.85,3.2],target:[0,.78,.4],fov:46,vw:540});grab(r,0,0,540,1920,pL);
+  // ======== RIGHT: Mum in aisle 6 on the phone ========
+  L.root.vis=false;dayLight(r,1.15);r.light.pl=[0,0,0];r.light.pc=[0,0,0];
+  const bump=T>2.0?Math.max(0,Math.sin(E.clamp((T-2.0)/.35)*Math.PI)):0;const ss=1+.3*bump;sign.s=[ss,ss,1];
+  const sh=E.shake(T,[2.1],4);
+  poseMum(MA,{x:0,y:0,z:0,ry:-.15,scale:1,glint:1,brow:1.1,bob:id.bob,breath:id.breath,blink:id.blink,mouth:E.mouth('mum',tf),turn:.1,armR:[.3,1.47,.1],armL:[-.3,.75,.2],tilt:-.6});
+  ph2.p=[.24,1.68,.3];ph2.r=[0,-.7,.25];ph2.s=[.5,.5,.5];ph2.sm.tex=await uiTex(r,'<rect width="320" height="660" fill="#1d1d2b"/>',320,660,'phoneoff');
+  basket.p=[-.34,.78,.25];
+  r.draw(AIS,{pos:[100+sh[0]*.004,1.25+sh[1]*.004,3.4],target:[100,1.25,0],fov:48,vw:540});grab(r,0,0,540,1920,pR);
+  pL.style.display='block';pR.style.display='block';
+  r.clear=[.05,.05,.1];r.draw(R.root,{pos:[0,50,0],target:[0,50,-5],fov:30}); // blank base under the split
+  E.fxEnd(`<rect x="534" y="0" width="12" height="1920" fill="#fff"/>`+(T>2.0&&T<2.4?E.radar(T,2.0,.5,810,900,.7):''),0);
+  return}
+ pL.style.display='none';pR.style.display='none';
+ nightLight(r,1.15);L.root.vis=false;
+ R.hallLight.mat.blend=1;
+ if(T<4.85){ // ======== B: Leo has become a box ========
+  Mu.root.vis=false;R.doorPivot.r=[0,0,0];R.hallLight.mat.alpha=0;box.vis=true;cont.vis=false;bean.vis=false;
+  const u=T-3.5,drop=E.seg(T,4.05,4.15,E.lin),wig=Math.sin(u*40)*(1-E.seg(u,0,.35))*.04;
+  box.p=[0,.12*(1-drop),.6];box.r=[0,0,wig];box.s=[1.3*(1+.03*drop),1.3*(1-.04*drop),1.3];
+  const look=Math.sin(u*3.2)*.5;box.holes.forEach((h,i)=>{h.p=[(i?1:-1)*.2+look*.03,.62+Math.cos(u*2.1)*.012,.468]});
+  const cam=camKF(T,[[3.5,[.0,.75,4.5],[0,.7,.6],36],[4.85,[.0,.72,3.5],[0,.7,.6],30]],E.inOut);
+  shakeCam(cam,T,[4.1],.01);whip(T,[3.5]);r.draw(R.root,cam);
+  E.fxEnd('',0)}
+ else{ // ======== C: Mum in the doorway looks at the breathing box ========
+  bean.vis=false;cont.vis=false;box.vis=true;Mu.root.vis=true;
+  const op=E.seg(T,4.85,5.0,E.out3);R.doorPivot.r=[0,-op*1.55,0];R.hallLight.mat.alpha=.55*op;
+  const breath=Math.sin(T*9);box.p=[-.45,0,1.0];box.r=[0,.3,0];box.s=[1.3*(1+.025*breath),1.3*(1+.04*breath),1.3];
+  const gl=E.seg(T,5.3,5.45);
+  poseMum(Mu,{x:1.47,y:0,z:WALLZ+.14,ry:-.25,scale:1.0,glint:1,brow:E.kf(T,[[4.85,1.0],[5.2,1.8],[6,1.4]]),mouth:E.mouth('mum',tf),bob:id.bob,breath:id.breath,blink:0,turn:-.3,crossed:1});
+  box.holes.forEach((h,i)=>{h.p=[(i?1:-1)*.2,.62,.468]});
+  const wide=[[-.35,1.05,3.6],[.75,1.05,-.5],38],zoom=[[1.45,1.66,1.7],[1.47,1.66,WALLZ+.2],11];
+  let cam;const z=E.seg(T,5.35,5.5,E.out3);
+  cam=camKF(T,[[4.85,wide[0],wide[1],wide[2]],[5.35,[-.3,1.1,3.3],[.8,1.1,-.5],36]],E.inOut);
+  if(T>=5.35){cam={pos:lerp3(cam.pos,zoom[0],z),target:lerp3(cam.target,zoom[1],z),fov:E.lerp(cam.fov,zoom[2],z)}}
+  shakeCam(cam,T,[5.9,5.35],.012);
+  r.draw(R.root,cam);
+  E.fxEnd(T>5.35&&T<5.7?E.radar(T,5.35,.5,540,960,1.2):'',T>=5.35?.25:0)}
+};
+</script></body></html>
