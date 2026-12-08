@@ -1,117 +1,117 @@
 [
  {
   "text": "Two students.",
-  "start": 0.15,
-  "end": 1.17
+  "start": 0.06,
+  "end": 1.07
  },
  {
   "text": "One essay.",
-  "start": 1.17,
-  "end": 2.31
+  "start": 1.07,
+  "end": 2.18
  },
  {
   "text": "Same deadline.",
-  "start": 2.31,
-  "end": 3.61
+  "start": 2.18,
+  "end": 3.48
  },
  {
   "text": "Dylan has a plan",
-  "start": 3.56,
-  "end": 4.91
+  "start": 3.29,
+  "end": 4.62
  },
  {
   "text": "panic.",
-  "start": 4.91,
-  "end": 5.97
+  "start": 4.62,
+  "end": 5.66
  },
  {
   "text": "Jason has a different plan.",
-  "start": 5.97,
-  "end": 7.91
+  "start": 5.66,
+  "end": 7.61
  },
  {
   "text": "Dylan writes the essay...",
-  "start": 8.13,
-  "end": 9.83
+  "start": 7.44,
+  "end": 9.12
  },
  {
   "text": "every student writes.",
-  "start": 9.83,
-  "end": 11.51
+  "start": 9.12,
+  "end": 10.8
  },
  {
   "text": "Jason just answers a question.",
-  "start": 14.23,
-  "end": 16.64
+  "start": 10.64,
+  "end": 13.04
  },
  {
   "text": "Then another question.",
-  "start": 19.23,
-  "end": 20.79
+  "start": 12.88,
+  "end": 14.42
  },
  {
   "text": "Then another.",
-  "start": 20.79,
-  "end": 22.02
+  "start": 14.42,
+  "end": 15.65
  },
  {
   "text": "Dylan submits at 3am.",
-  "start": 24.5,
-  "end": 26.6
+  "start": 15.46,
+  "end": 17.54
  },
  {
   "text": "Jason...",
-  "start": 26.6,
-  "end": 27.44
+  "start": 17.54,
+  "end": 18.36
  },
  {
   "text": "sleeps.",
-  "start": 27.44,
-  "end": 28.61
+  "start": 18.36,
+  "end": 19.53
  },
  {
   "text": "The counselor has read six",
-  "start": 30.23,
-  "end": 31.68
+  "start": 19.36,
+  "end": 20.82
  },
  {
   "text": "of these today.",
-  "start": 31.68,
-  "end": 33.0
+  "start": 20.82,
+  "end": 22.14
  },
  {
   "text": "Dylan,",
-  "start": 35.13,
-  "end": 35.83
+  "start": 21.97,
+  "end": 22.67
  },
  {
   "text": "this is the sixth soccer-resilience",
-  "start": 35.83,
-  "end": 37.71
+  "start": 22.67,
+  "end": 24.55
  },
  {
   "text": "essay today...",
-  "start": 37.71,
-  "end": 38.71
+  "start": 24.55,
+  "end": 25.53
  },
  {
   "text": "Jason,",
-  "start": 38.71,
-  "end": 39.47
+  "start": 25.53,
+  "end": 26.3
  },
  {
   "text": "this sounds exactly like you.",
-  "start": 39.47,
-  "end": 41.44
+  "start": 26.3,
+  "end": 28.27
  },
  {
   "text": "What did you use?",
-  "start": 41.37,
-  "end": 42.97
+  "start": 28.15,
+  "end": 29.75
  },
  {
   "text": "It just asked me questions.",
-  "start": 42.88,
-  "end": 45.38
+  "start": 29.61,
+  "end": 32.12
  }
 ]
