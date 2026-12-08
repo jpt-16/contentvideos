@@ -1,0 +1,22 @@
+groupprojecthell - "With vs without Carnile" - VOICE SCRIPT (as spoken in the final cut)
+
+NARRATOR (ElevenLabs voice "Groupprojecthell Narrator", voice_id iMWy9IQGQuryiIjx8dpG, model eleven_v4)
+  Shot 1: "Two students. One essay. Same deadline."
+  Shot 2: "Dylan has a plan: panic. Jason has a different plan."
+  Shot 3: "Dylan writes the essay... every student writes."
+  Shot 4: "Jason just answers a question."
+  Shot 5: "Then another question. Then another."
+  Shot 6: "Dylan submits at 3am. Jason... sleeps."
+  Shot 7: "The counselor has read six of these today."
+
+SHOT 8 (characters)
+  Counselor (Ford, voice_id My3hwbR7YfcS0UqtIcVX): "Dylan, this is the sixth soccer-resilience essay today... Jason, this sounds exactly like you."
+  Dylan (Harry, voice_id SOYHLrjzK2X1ezoPC6cr):     "What did you use?"
+  Jason (John, voice_id Bhv3xHWjiDw4Wlipcg1u):      "It just asked me questions."
+
+FILES
+  FINAL/groupprojecthell_with-vs-without-carnile_FINAL.mp4  finished video (voices + SFX + music + captions)
+  audio/            raw ElevenLabs voice clips (vo1..vo7, vo8_counselor/dylan/jason)
+  overlay_text_spoken.json  caption text + timings in the final video
+  tools/mix.py      rebuilds the final video from shots/ + audio/ (needs ffmpeg + python3 + Pillow)
+Note: the final cut re-times each shot to its voice line (sped up/held), so it is ~32 s, not the 40 s in shotlist.csv.
