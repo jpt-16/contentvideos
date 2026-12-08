@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/scenes.js"></script><script src="shared/carnile_chat_mock.js"></script>
+<script>
+// shot_05_jason-answers — 5.0 s / 150 frames
+const LP = { x: 110, y: 800, w: 860, h: 560 };   // big laptop, screen interior 836 x 536 at (122,812)
+const REPLY = "the time I burned my grandma's soup lol";
+function jasonReact(t) {
+  const laugh = t < 1.4 ? Math.sin(t * 20) : 0;
+  const think = E.rm(t, 3.0, 3.5);
+  return { smile: t < 2.8 ? 1 : (t < 4.2 ? 0.2 : 1), mouth: t < 1.4 ? 0.5 + 0.4 * Math.abs(laugh) : 0, closed: t < 1.4 && Math.sin(t * 7) > 0.3 ? 1 : 0,
+    browL: t < 1.4 ? 0.5 : (t < 4.2 ? 0.5 * think : 0), browR: t < 1.4 ? 0.5 : (t < 4.2 ? 0.1 : 0), tilt: t < 1.4 ? 0 : (t < 4.2 ? think * 9 : 0),
+    shoulder: t < 1.4 ? Math.abs(laugh) : 0, pose: t >= 4.2 ? 'type' : (t > 3.0 && t < 4.2 ? 'chin' : 'type'), phase: t * 7, ly: t > 3 ? -0.5 : 0.3, lx: t > 3 ? 0.5 : 0 };
+}
+function kitchen(t) {
+  const p = (t - 1.65) / 0.9; const alarm = Math.floor(t * 8) % 2 === 0;   // 4 Hz flash
+  let smoke = ''; for (let i = 0; i < 8; i++) { const ph = (p * 1.2 + i / 8) % 1, r = 30 + ph * 60; smoke += `<circle cx="${430 + Math.sin(i * 2.1 + ph * 5) * 50}" cy="${1060 - ph * 560}" r="${r}" fill="#8a8a96" opacity="${0.8 - ph * 0.6}" ${st(4)}/>`; }
+  const jr = idle(t, 8, { apron: 1, pose: 'towel', phase: t, mouth: 0.8, smile: -0.2, browL: 1, browR: 1, lx: -0.5, tilt: Math.sin(t * 12) * 5 });
+  const gm = idle(t, 21, { pose: 'cheeks', mouth: 0.9, smile: -0.6, browL: 1, browR: 1 });
+  return `<rect width="1080" height="1920" fill="#fde7c3"/><rect y="1100" width="1080" height="820" fill="#c98a4b"/><rect y="1090" width="1080" height="24" fill="#8a5a2b" ${st(4)}/>
+    <rect x="620" y="300" width="300" height="360" rx="14" fill="#cfe9ff" ${st()}/><path d="M770 300 V660 M620 480 H920" stroke="${OL}" stroke-width="8"/>
+    <g transform="translate(250 330)"><circle r="54" fill="#fff" ${st()}/><circle r="30" fill="${alarm ? '#e5484d' : '#7a2a2a'}" ${st(4)}/>${alarm ? '<circle r="80" fill="none" stroke="#e5484d" stroke-width="6" opacity=".5"/>' : ''}</g>
+    <rect x="260" y="1050" width="360" height="300" rx="14" fill="#cfd5e0" ${st()}/><circle cx="350" cy="1100" r="26" fill="#444" ${st(4)}/><circle cx="530" cy="1100" r="26" fill="#444" ${st(4)}/>
+    <g transform="translate(440 1040)"><path d="M-110 -110 H110 L90 0 H-90Z" fill="#666" ${st()}/><rect x="-130" y="-130" width="260" height="26" rx="10" fill="#888" ${st(5)}/><path d="M110 -90 h60" ${st(10)}/></g>${smoke}
+    <g transform="translate(150 1100) scale(0.62) translate(-200 -520)">${charSVG('jason', jr)}</g>
+    <g transform="translate(850 1130) scale(0.7) translate(-200 -520)">${charSVG('grandma', gm)}</g>`;
+}
+Stage.mount(150, (t, f) => {
+  const z0 = 1.12, end = E.seg(t, 4.2, 5.0, E.inOut);
+  const z = z0 + 0.38 * end, fx = 540 + 80 * end, fy = 1000 + 160 * end;
+  const sh = E.shake(t, 1.4, 3);
+  const nchars = Math.min(REPLY.length, Math.floor(8 + 22 * t));
+  const msgs = [{ side: 'l', text: "What's a story you keep telling your friends?" }, { side: 'r', text: REPLY, chars: nchars, vis: 1 }];
+  if (t >= 3.3) msgs.push({ side: 'l', text: 'What did that moment change for you?', vis: E.pop(t, 3.3, 0.22) });
+  const dots = (t >= 2.8 && t < 3.3) || t >= 4.2 ? 1 : 0;
+  const chat = `<g transform="translate(122 812) scale(${836 / 820} ${536 / 540})">${carnileChat({ msgs, dots, dotsT: t })}</g>`;
+  const insetFace = `<clipPath id="ci"><circle cx="880" cy="960" r="76"/></clipPath><circle cx="880" cy="960" r="80" fill="#fbf0d4" ${st(5)}/><g clip-path="url(#ci)"><g transform="translate(880 1018) scale(0.34) translate(-200 -300)">${charSVG('jason', idle(t, 8, jasonReact(t)))}</g></g>`;
+  const jr = jasonReact(t);
+  const station = deskStation({ who: 'jason', charP: idle(t, 8, jr), wall: '#fbf0d4', deskCol: '#f4b942', laptop: LP, open: 1, top: 330, s: 1.1, typing: true, typePhase: t * (t > 4.2 ? 3 : 1), back: plant(110, 1000, 1.2), inner: '' });
+  // circle wipe
+  const r = t < 1.4 ? 0 : t < 1.65 ? E.lerp(0, 1300, E.outCubic(E.rm(t, 1.4, 1.65))) : t < 2.55 ? 1300 : t < 2.8 ? E.lerp(1300, 0, E.inOut(E.rm(t, 2.55, 2.8))) : 0;
+  const fb = r > 1 ? `<clipPath id="wipe"><circle cx="540" cy="845" r="${r}"/></clipPath><g clip-path="url(#wipe)">${kitchen(t)}</g><circle cx="540" cy="845" r="${r}" fill="none" ${st(10)}/>` : '';
+  return `<svg width="1080" height="1920"><g transform="${Stage.camT(z, fx, fy, sh)}">${station}
+    <rect x="122" y="812" width="836" height="536" fill="#fff"/>${chat}${insetFace}<rect x="${LP.x}" y="${LP.y}" width="${LP.w}" height="${LP.h}" rx="18" fill="none" ${st()}/></g>${fb}${vignette(0.15)}</svg>`;
+});
+</script></body></html>

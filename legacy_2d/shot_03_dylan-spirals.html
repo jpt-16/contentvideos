@@ -1,0 +1,41 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/scenes.js"></script>
+<script>
+// shot_03_dylan-spirals — 6.0 s / 180 frames. World is 2 screens wide: Dylan desk (x 0..1080), can pile (x 1080..2160).
+const TXT = 'Soccer taught me resilience.';
+function typedChars(t) {      // 0-1.4 type, 1.4-2.52 backspace (25cps), 2.52-3.92 type again (kept)
+  if (t < 1.4) return E.typed(t, 0, 20, 28);
+  if (t < 2.52) return 28 - E.typed(t, 1.4, 25, 28);
+  return E.typed(t, 2.52, 20, 28);
+}
+Stage.mount(180, (t, f) => {
+  // camera
+  let z = 1, fx = 540, fy = 845;
+  const panR = E.seg(t, 1.5, 1.7, E.inOut), panL = E.seg(t, 3.3, 3.5, E.inOut);
+  const pan = panR - panL; fx = 540 + 1080 * pan;
+  const pz = E.seg(t, 3.5, 3.6, E.outCubic) - E.seg(t, 5.0, 5.2, E.outCubic);
+  z = E.lerp(1, 1.6, pz); fy = E.lerp(845, 930, pz);
+  const vel = Math.abs((E.seg(t + 1 / 60, 1.5, 1.7, E.inOut) - E.seg(t - 1 / 60, 1.5, 1.7, E.inOut)) - (E.seg(t + 1 / 60, 3.3, 3.5, E.inOut) - E.seg(t - 1 / 60, 3.3, 3.5, E.inOut))) * 60;
+  const blur = Math.min(40, vel * 14);
+  const sh = (f === 105 || t >= 3.5 && t < 3.5 + 8 / 30) ? E.shake(t, 3.5, 3) : [0, 0];
+  const n = typedChars(t), wc = t < 2.52 ? Math.round(12 * n / 28) : Math.round(12 * n / 28);
+  const text = TXT.slice(0, n), cur = Math.floor(t * 4) % 2 ? '|' : '';
+  const inner = `<rect width="676" height="356" fill="#fff"/>${RR(24, 22, 628, 40, 6, '#eef2fa', 0)}${T(40, 50, 'Essay.docx', 22, '#667')}
+    ${T(50, 160, esc(text) + cur, 40, '#222', { weight: 700 })}<rect x="50" y="200" width="420" height="10" rx="5" fill="#e6e6ee"/>${T(630, 340, 'word count: ' + wc, 22, '#999', { anchor: 'end' })}`;
+  const lean = E.seg(t, 5.0, 5.4, E.outCubic);
+  const smug = t >= 5.0;
+  const p = idle(t, 3, { bags: t < 5 ? 0.55 : 0.6, pose: smug ? 'thumb' : 'type', phase: t * 5, browL: smug ? 0.3 : 0.5, browR: smug ? -0.3 : 0.7, smile: smug ? 0.9 : -0.2, skew: smug ? 5 : 0,
+    mouth: 0, lx: t < 3.5 ? 0 : 0, ly: t < 5 ? 0.6 : -0.1, tilt: lean * -8, redEyes: 0 });
+  const dylan = deskStation({ who: 'dylan', charP: p, wall: '#dfe5f3', deskCol: '#3a4a7a', inner, top: 470, s: 1.15, dx: lean * 40, dy: lean * 40, rot: lean * 6,
+    typing: t < 5 && !(t > 1.5 && t < 3.5) || true, typePhase: t * 5,
+    back: `<rect x="-300" y="1200" width="2000" height="500" fill="#2b3a67"/>${clockSVG(900, 300, 70, 11, 59, 0, { noSec: true })}<g transform="translate(120 560)">${paper(0, 0, 150, 190, -8, 4, { seed: 3 })}</g>`,
+    front: `${paper(130, 1330, 140, 100, 12, 3, { seed: 5 })}${can(990, 1330, 0.9, '#e5484d')}` });
+  // pile station
+  let cans = '';
+  for (let i = 0; i < 5; i++) { const s = E.pop(t, 1.7 + i * 0.4, 0.22); if (s > 0) cans += `<g transform="translate(${1080 + 250 + i * 150 + (i % 2) * 20} ${1250 + (i % 2) * 40}) scale(${s}) translate(${-(1080 + 250 + i * 150 + (i % 2) * 20)} ${-(1250 + (i % 2) * 40)})">${can(1080 + 250 + i * 150 + (i % 2) * 20, 1250 + (i % 2) * 40, 1.1, ['#31c48d', '#e5484d', '#f4b942', '#3b82f6', '#a855f7'][i])}</g>`; }
+  const pile = `<rect x="1080" y="0" width="1080" height="1920" fill="#dfe5f3"/><rect x="1080" y="1000" width="1080" height="920" fill="#3a4a7a" ${st()}/>
+    ${clockSVG(1620, 400, 90, 11, 59, 0, { noSec: true })}${paper(1450, 1150, 200, 260, -10, 5, { seed: 2 })}${paper(1800, 1130, 200, 260, 14, 5, { seed: 4 })}${cans}${T(1620, 700, 'ANOTHER ONE', 56, '#2b3a67', { anchor: 'middle', extra: 'opacity="' + E.seg(t, 2.6, 2.9) + '"' })}`;
+  return `<svg width="1080" height="1920"><defs><filter id="mb" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="${blur.toFixed(1)} 0"/></filter></defs>
+    <g filter="url(#mb)"><g transform="${Stage.camT(z, fx, fy, sh)}">${dylan}${pile}</g></g>${vignette(0.15)}</svg>`;
+});
+</script></body></html>

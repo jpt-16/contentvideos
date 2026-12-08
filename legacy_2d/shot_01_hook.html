@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/scenes.js"></script>
+<script>
+// shot_01_hook — 3.0 s / 90 frames. Split screen Dylan | Jason, clock 11:58, "2 WEEKS LEFT" calendar.
+function cam1(t) {
+  let z = 1, fx = 540, fy = 845;
+  if (t < 0.5) { const k = E.outCubic(E.rm(t, 0.2, 0.5)); z = E.lerp(1.35, 1, k); fy = E.lerp(420, 845, k); }
+  else if (t < 2.0) { z = 1; }
+  else {
+    const k = E.outCubic(E.rm(t, 2.0, 2.6)); z = E.lerp(1, 1.25, k); fy = E.lerp(845, 560, k);
+    if (t >= 82 / 30) { const k2 = E.outCubic(E.rm(t, 82 / 30, 89 / 30)); z = E.lerp(1.25, 1.5, k2); fy = E.lerp(560, 420, k2); }
+  }
+  return [z, fx, fy];
+}
+Stage.mount(90, (t, f) => {
+  const [z, fx, fy] = cam1(t);
+  const sh = f === 82 ? E.shake(t, t, 3) : (f > 82 ? E.shake(t, 82 / 30, 3) : [0, 0]);
+  const dyl = E.keys(t, [[0, 0], [0.5, 0]]) + (t >= 0.5 && t < 2.1 ? -Math.abs(Math.sin(t * Math.PI * 4)) * 6 : 0);
+  // mug raise (Jason sips calmly)
+  const m = E.keys(t, [[0.5, 0], [1.1, 1], [1.7, 1], [2.2, 0]]);
+  const sec = Math.floor(t / 0.5) * 6 / 6; // seconds value: tick every 0.5s
+  const tickK = E.clamp((t % 0.5) / 0.08), secAng = Math.floor(t / 0.5) + E.outBack(tickK) - 1 + (tickK >= 1 ? 1 : 0) * 0;
+  const dylanChar = charSVG('dylan', idle(t, 3, { bags: 0.3, pose: 'type', phase: t * 4, browL: 0.4, browR: 0.6, mouth: 0, smile: -0.4, lx: Math.sin(t * 5) * 0.4, ly: 0.5 }));
+  const jasonChar = charSVG('jason', idle(t, 8, { pose: 'none', smile: 0.5, ly: 0.3 }));
+  const clockSec = Math.floor(t / 0.5) * 3 + E.keys(t % 0.5, [[0, 0], [0.06, 3.4], [0.1, 3]], E.outCubic) * 0; // 6deg/tick at 0.5s => 12 deg/s: handled below
+  const secDeg = (Math.floor(t / 0.5) + E.outBack(E.clamp((t % 0.5) / 0.09))) * 6; // degrees
+  const world = `
+    <rect width="1080" height="1920" fill="#f6efe6"/>
+    <!-- LEFT: Dylan room -->
+    <rect width="540" height="1920" fill="#dfe5f3"/><rect y="1000" width="540" height="920" fill="#2b3a67"/>
+    <g transform="translate(0 ${dyl})">
+      <rect x="40" y="520" width="190" height="260" rx="10" fill="#fff" ${st()} transform="rotate(-4 100 600)"/>
+      ${T(60, 580, 'ESSAY', 34, '#2b3a67')}
+      <g transform="translate(270 640) scale(1.05) translate(-200 0)">${dylanChar}</g>
+      <rect x="0" y="1030" width="540" height="40" fill="#1e2a4d"/>
+      ${paper(70, 1000, 120, 150, -12, 4, {seed: 1})}${paper(450, 1010, 120, 150, 14, 4, {seed: 2})}${can(470, 1010, 0.75, '#e5484d')}
+      <g>${RR(110, 940, 320, 200, 16, '#3a3f55', 6)}${RR(122, 952, 296, 176, 8, '#cfd5e0', 0)}<circle cx="270" cy="1040" r="20" fill="#f6efe6" ${st(4)}/></g>
+    </g>
+    <!-- RIGHT: Jason room -->
+    <rect x="540" width="540" height="1920" fill="#fbf0d4"/><rect x="540" y="1000" width="540" height="920" fill="#f4b942"/>
+    <g>
+      <g transform="translate(810 640) scale(1.05) translate(-200 0)">${jasonChar}</g>
+      <rect x="540" y="1030" width="540" height="40" fill="#d99c26"/>
+      ${plant(1000, 1030, 0.9)}
+      <g>${RR(660, 940, 320, 200, 16, '#3a3f55', 6)}${RR(672, 952, 296, 176, 8, '#cfd5e0', 0)}<circle cx="820" cy="1040" r="20" fill="#f6efe6" ${st(4)}/></g>
+      <g transform="translate(0 ${-m * 190}) translate(0 0)">${mug(720, 1080 + 0, '#fff', 0.8)}</g>
+      <g opacity="${m < 0.5 ? 1 : 0.0}">${steam(722, 970, t)}</g>
+    </g>
+    <rect x="536" width="8" height="1920" fill="#fff"/>
+    <!-- clock + calendar -->
+    ${clockSVG(540, 420, 112, 11, 58, 0, { noSec: true })}
+    <g transform="rotate(${secDeg} 540 420)"><path d="M540 440 L540 340" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/></g><circle cx="540" cy="420" r="7" fill="#e5484d"/>
+    <g transform="translate(750 360) rotate(5)">${RR(-70, -80, 140, 160, 10, '#fff', 6)}<rect x="-70" y="-80" width="140" height="56" rx="10" fill="#e5484d" ${st()}/>${T(0, -42, '2 WEEKS', 26, '#fff', { anchor: 'middle' })}${T(0, 36, 'LEFT', 40, OL, { anchor: 'middle' })}</g>
+  `;
+  return `<svg width="1080" height="1920" viewBox="0 0 1080 1920"><g transform="${Stage.camT(z, fx, fy, sh)}">${world}</g>${vignette(0.15)}</svg>`;
+});
+</script></body></html>

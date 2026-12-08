@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared/style.css"></head><body><div id="stage"></div>
+<script src="shared/easing.js"></script><script src="shared/characters.js"></script><script src="shared/props.js"></script><script src="shared/scenes.js"></script>
+<script>
+// shot_02_setup — 5.0 s / 150 frames. 0-2.4 Dylan (14 tabs, search typing, knuckles). 2.4-5.0 Jason (blank doc).
+const TABS = ['college essay topics','how to write essay','essay examples','college essay help','WHY is this so hard','essay tips','common app','prompts??','reddit essays','help me','how to start','due when','panic','why am i here'];
+function dylanPart(t, f) {
+  const z = E.lerp(1, 1.1, E.inOut(E.rm(t, 0, 2.4))), fy = E.lerp(780, 740, E.inOut(E.rm(t, 0, 2.4)));
+  const sh = E.shake(t, 2.0, 3);
+  let tabs = '';
+  for (let i = 0; i < 14; i++) {
+    const s = E.pop(t, 0.2 + i * 0.12, 0.2); if (s <= 0) continue;
+    const x = 72 + i * 66, w = 62;
+    tabs += `<g transform="translate(${x + w / 2} 470) scale(${s}) translate(${-w / 2} 0)"><clipPath id="tc${i}"><rect x="0" y="-36" width="${w - 6}" height="60"/></clipPath>
+      ${i === 4 ? `<path d="M0 26 V-24 Q0 -34 10 -34 H${w - 10} Q${w} -34 ${w} -24 V26Z" fill="#ffd9d6" ${st(4)}/>` : `<path d="M0 26 V-24 Q0 -34 10 -34 H${w - 10} Q${w} -34 ${w} -24 V26Z" fill="${i % 2 ? '#e8edf7' : '#f5f7fb'}" ${st(4)}/>`}
+      <g clip-path="url(#tc${i})"><text x="6" y="-4" font-size="11" fill="#222" font-weight="700">${esc(TABS[i].slice(0, 9))}</text><text x="6" y="12" font-size="11" fill="#222" font-weight="700">${esc(TABS[i].slice(9, 18))}</text></g></g>`;
+  }
+  const q = 'college essay topics', n = E.typed(t, 0.7, 14, q.length);
+  const cur = Math.floor(t * 3) % 2 ? '|' : '';
+  const inner = '';
+  const knuckle = t >= 2.0 ? E.pop(t, 2.0, 0.25) : 0;
+  const crack = t >= 2.05 && t < 2.4 ? Math.floor((t - 2.05) * 24) % 2 : 0;
+  const win = `<rect x="50" y="360" width="980" height="860" rx="22" fill="#fff" ${st()}/>
+    <rect x="50" y="360" width="980" height="150" rx="22" fill="#cfd5e0" ${st()}/>${tabs}
+    <rect x="52" y="530" width="976" height="64" rx="32" fill="#fff" ${st(4)}/>${T(86, 573, esc(q.slice(0, n)) + cur, 32, '#222', { weight: 700 })}
+    <rect x="52" y="650" width="976" height="30" rx="8" fill="#eef" /><rect x="52" y="700" width="800" height="30" rx="8" fill="#eef"/><rect x="52" y="750" width="900" height="30" rx="8" fill="#eef"/>${T(540, 960, 'About 8,000,000 results', 30, '#99a', { anchor: 'middle' })}`;
+  const faceInset = `<clipPath id="ins"><circle cx="840" cy="1010" r="140"/></clipPath><circle cx="840" cy="1010" r="146" fill="#dfe5f3" ${st()}/><g clip-path="url(#ins)"><g transform="translate(840 1130) scale(0.62) translate(-200 -300)">${charSVG('dylan', idle(t, 3, { bags: 0.4, browL: 0.8, browR: 0.9, smile: -0.5, mouth: 0.1 + (t > 2 ? 0.3 : 0), lx: Math.sin(t * 6) * 0.6, ly: 0.2, sweat: t > 1 ? 0.4 : 0 }))}</g></g><circle cx="840" cy="1010" r="146" fill="none" ${st()}/>`;
+  const hands = knuckle ? `<g transform="translate(540 ${1180 - knuckle * 10}) scale(${0.9 + knuckle * 0.1})">
+      <rect x="-190" y="-50" width="190" height="110" rx="45" fill="#b9855a" ${st(7)} transform="rotate(${-6 + crack * 4} -100 0)"/><rect x="0" y="-50" width="190" height="110" rx="45" fill="#b9855a" ${st(7)} transform="rotate(${6 - crack * 4} 100 0)"/>
+      <path d="M-150 -50 v-4 M-110 -52 v-6 M-60 -50 v-6 M150 -50 v-4 M110 -52 v-6 M60 -50 v-6" stroke="${OL}" stroke-width="5"/>
+      ${crack ? `<g stroke="${OL}" stroke-width="7" stroke-linecap="round"><path d="M-30 -90 L-60 -130 M0 -100 L0 -150 M30 -90 L60 -130 M-70 -70 L-110 -100 M70 -70 L110 -100"/></g>` : ''}</g>` : '';
+  return `<svg width="1080" height="1920"><g transform="${Stage.camT(z, 540, fy, sh)}"><rect x="-200" y="-200" width="1500" height="2400" fill="#dfe5f3"/><rect x="-200" y="1240" width="1500" height="800" fill="#2b3a67" ${st()}/>${win}${faceInset}${hands}</g>${vignette(0.15)}</svg>`;
+}
+function jasonPart(t, f) {
+  const u = t - 2.4, z = E.lerp(1, 1.12, E.rm(t, 2.4, 5.0)), open = E.seg(t, 2.4, 2.4 + 18 / 30, E.outCubic);
+  const eb = E.rm(t, 3.6, 3.6 + 10 / 30), ebv = Math.sin(eb * Math.PI) > 0 && t > 3.6 ? 1 : (t > 3.6 && t < 4.6 ? 1 : 0);
+  const look = t >= 3.6 && t < 4.6;
+  const inner = `<rect width="676" height="356" fill="#fff"/>${RR(24, 22, 628, 40, 6, '#eef2fa', 0)}${T(40, 50, 'Untitled document', 22, '#667')}<rect x="60" y="100" width="${Math.floor(t * 3) % 2 ? 3 : 0}" height="34" fill="#222"/>`;
+  const ch = { smile: look ? 0.9 : 0.45, browL: look ? 0.9 : 0, browR: look ? 0.1 : 0, lx: look ? 0 : 0, ly: look ? 0 : 0.6, tilt: look ? -4 : 0 };
+  const st1 = deskStation({ who: 'jason', charP: idle(t, 8, ch), wall: '#fbf0d4', deskCol: '#f4b942', open, inner, top: 470, s: 1.15,
+    back: `<rect x="-300" y="1200" width="2000" height="400" fill="#f4b942"/>${plant(90, 1160, 1.3)}<g transform="translate(900 640)">${RR(0, 0, 150, 190, 8, '#fff', 6)}${T(75, 100, '1 doc', 26, '#999', { anchor: 'middle' })}</g>`,
+    front: `${mug(930, 1330, '#fff', 0.9)}`, typing: false });
+  return `<svg width="1080" height="1920"><g transform="${Stage.camT(z, 540, 845 + E.lerp(0, 30, E.rm(t, 2.4, 5)))}">${st1}</g>${vignette(0.15)}</svg>`;
+}
+Stage.mount(150, (t, f) => t < 2.4 ? dylanPart(t, f) : jasonPart(t, f));
+</script></body></html>

@@ -1,0 +1,3 @@
+#!/bin/bash
+# montage of preview frames: preview.sh shot_id f1,f2,...
+cd /home/user/contentvideos && node tools/render.js $1 --frames $2 && cd build/preview && ls ${1}_*.png | head -20

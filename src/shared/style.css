@@ -1,0 +1,4 @@
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+#stage{width:1080px;height:1920px;position:relative;overflow:hidden;background:#f6efe6}
+#stage svg{display:block;position:absolute;left:0;top:0}
+text{font-family:'Inter','Poppins',sans-serif;font-weight:800}
