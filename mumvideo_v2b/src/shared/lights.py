@@ -8,7 +8,7 @@ def night_lights(lap_light=True):
 def desk_scene(night=True,screen='blank',dx=-0.9):
     """Dima seated at desk facing +y, laptop in front of him. returns (dima, laptop_mat, laptop_root)"""
     R=room(night=night,wx=1.9)
-    for o in [o for o in bpy.data.objects if o.name.startswith(('bedframe','mattress','pillow','blanket','chairback'))]: hide(o)
+    for o in [o for o in bpy.data.objects if o.name.startswith(('bedframe','mattress','pillow','blanket'))]: hide(o)
     lap,lm,lp,ll=laptop((dx,1.9,0.8),rz=0.0,tex=UI.laptop_screen(screen))
     ll.data.energy=22
     d=make('dima',(dx,1.12,-0.07),rz=math.pi,seated=True)

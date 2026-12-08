@@ -6,7 +6,7 @@ R=room(night=True,wx=0.85)
 lap,lm,lp,ll=laptop((0.35,1.95,0.8),rz=0.0,tex=UI.laptop_screen('blank'))
 ll.data.energy=30; ll.location=(0.0,-0.5,0.3)
 d=make('dima',(-0.2,1.2,0.02),seated=True); rig_idle(d,3.0,0)
-box('chairseat2',(0.5,0.5,0.07),(-0.2,1.2,0.42),'#4b5563',bv=0.02)
+chair((-0.2,1.2,0),0.0,'chair2')
 # whisper glances L-R-L : t 0.5-1.8 (6 frames each)
 look(d,[(0,0,0),(0.5,0,0),(0.7,0.5,0),(0.9,0.5,0),(1.1,-0.5,0),(1.3,-0.5,0),(1.5,0.5,0),(1.8,0,0)])
 mouth_keys(d.mouth,'dima',OFF,3.0)   # no dima line here -> stays closed; whisper loop added below

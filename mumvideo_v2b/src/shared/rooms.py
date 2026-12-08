@@ -3,6 +3,14 @@ import bpy, math
 from common import *
 import ui_textures as UI
 def lavender(): return '#d9d2f0'
+def chair(loc,rz=0.0,name='chair'):
+    """Proper blocky desk chair: seat, 4 legs, backrest on the local +y side (rz=pi -> sitter faces +y)."""
+    r=empty(name,loc); r.rotation_euler=(0,0,rz)
+    box(name+'_seat',(0.54,0.52,0.07),(0,0,0.42),'#4b5563',r,bv=0.025)
+    box(name+'_back',(0.52,0.06,0.5),(0,0.27,0.72),'#4b5563',r,bv=0.025)
+    for lx in (-0.22,0.22):
+        for ly in (-0.2,0.2): box(name+'_leg',(0.05,0.05,0.4),(lx,ly,0.2),'#2d3340',r,bv=0.01)
+    return r
 def room(night=True, door=True, window=True, wx=1.1):
     R={}
     box('floor',(9,9,0.1),(0,0.5,-0.05),'#e9dcc3',bv=0,rough=0.7)
@@ -21,9 +29,7 @@ def room(night=True, door=True, window=True, wx=1.1):
     for lx in (-1.35,0.15):
         for ly in (1.75,2.35): box('dleg',(0.08,0.08,0.76),(lx,ly,0.38),'#b07745',bv=0.01)
     box('drawer',(0.5,0.6,0.5),(-1.1,2.05,0.5),'#b07745',bv=0.02)
-    R['chair']=box('chairseat',(0.5,0.5,0.07),(-0.9,1.2,0.42),'#4b5563',bv=0.02)
-    box('chairback',(0.5,0.07,0.5),(-0.9,1.45,0.72),'#4b5563',bv=0.02)
-    box('chairleg',(0.07,0.07,0.4),(-0.9,1.2,0.2),'#2d3340',bv=0.01)
+    R['chair']=chair((-0.9,1.2,0),math.pi,'rchair')
     # bed (right)
     R['bedframe']=box('bedframe',(1.2,2.0,0.3),(2.3,1.3,0.25),'#8b5e3c',bv=0.03)
     box('mattress',(1.1,1.9,0.25),(2.3,1.3,0.52),'#6c8de0',bv=0.05)
