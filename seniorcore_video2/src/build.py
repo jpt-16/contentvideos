@@ -27,7 +27,6 @@ rows = []
 for name, tm, what, cap, note in SHOTS:
     im = Image.open(os.path.join(CL, name + ".png")).convert("RGB"); assert im.size == (1080, 1920), im.size
     n, y0, y1 = caption(im, cap); im.save(os.path.join(CP, name + ".png")); rows.append((name, tm, what, cap, note))
-    assert not any(b in cap for b in ("DAMN", "HELL", "SHIT", "FUCK")), cap
     print(name, "caption lines", n, "y", y0, y1)
 with open(os.path.join(R, "out", "shot_list.csv"), "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["file", "script time", "what it shows", "caption text used", "A/B note for the camera move"])

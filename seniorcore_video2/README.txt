@@ -18,3 +18,10 @@ CHOICES / NOTES
   * Long script captions were split/shortened per shot; every change is recorded in shot_list.csv. 03a-c use a shortened caption.
   * Phone-screen/search/doc UI is generic invented UI; the only brand text is "Carnile". Carnile only shows QUESTIONS; document text is blurred doodle lines.
   * references/ is not included. No game-company names/logos anywhere.
+
+
+--- UPDATE (final) ---
+- Voice: Ronan (ElevenLabs eleven_v4), flat monotone storytime. Audio in audio/, master_voiceover.mp3.
+- Profanity is kept in voiceover and captions (per Jacob). Clean audio for beats 2-4: audio/clean_no_profanity/.
+- Camera moves: timeline.json / timeline.csv (+ src/moves.py, make_timeline.py, render_video.py). See EDIT_BRIEF.md.
+- Carnile screen follows the blue real-UI style. Stills rendered with pip bpy 5.3.1 (Cycles CPU).
