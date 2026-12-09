@@ -15,3 +15,10 @@ Rules: Carnile appears in the MIDDLE. Carnile ONLY ASKS QUESTIONS and never writ
 | 32-46s (Carnile) | Vishnu searches for writing help. His friend leans in and points at the screen. Carnile opens with chat bubbles that are all questions. First bubble: "What's something you love?" Vishnu's answer bubble: "Mama's chicken curry." He starts typing, paragraphs fill the page. | So he searched for help. His friend leaned over. Use Carnile. It won't write it for you. It just asks you questions. The first question: what's something you love? Vishnu thought about it. Then he started typing. And every word was his. | HIS FRIEND: "USE CARNILE" / IT DOESN'T WRITE IT FOR YOU / IT JUST ASKS QUESTIONS / FIRST ONE: WHAT DO YOU LOVE? / EVERY WORD WAS HIS |
 | 46-56s | Friday. The teacher hands back the essay. Slow zoom on a big red 96 on the paper. A pot of curry pops into the corner of the frame with a little sparkle. | Friday. The essay came back. Ninety-six. | FRIDAY. THE GRADE COMES BACK: / 96 |
 | End (twist) | Dinner table. Vishnu hands Mama the essay. Close-up of the title: "Mama's Chicken Curry." Her eyes move down the page, she goes quiet, wipes her eye. ANIMATE the curry steam rising between them as she slowly puts the paper down and serves him a double portion. | Vishnu handed his mother the essay. The topic was something he loved. It was about her chicken curry. She read it twice. Then she served him a double portion. Turns out the curry wasn't just on the line. The curry was the essay. | THE TOPIC: SOMETHING YOU LOVE / HIS ESSAY: MAMA'S CHICKEN CURRY / SHE READ IT TWICE / THE CURRY WASN'T JUST ON THE LINE. / THE CURRY WAS THE ESSAY. |
+
+---
+## Lines added by request (profanity, ~every 20 s; overrides the original "No swearing" rule)
+- Shot 3, VISHNU: "Oh, fuck."
+- Shot 6, VISHNU: "Fuck. I'm so fucked."
+- Shot 10, VISHNU: "Fuck yeah!"
+- Shot 12, VISHNU: "Fuck, this is so good."
