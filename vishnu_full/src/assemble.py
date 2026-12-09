@@ -8,7 +8,7 @@ def clip(s):
     out = os.path.join(ROOT, "clips", s["name"] + ".mp4"); os.makedirs(os.path.dirname(out), exist_ok=True)
     n = s["frames30"]
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", str(SRCFPS), "-i", os.path.join(d, "frame_%04d.png"),
-                    "-vf", "scale=%d:%d:flags=lanczos,fps=%d,tpad=stop_mode=clone:stop=30,trim=end_frame=%d,setpts=PTS-STARTPTS,format=yuv420p" % (W, H, FPS, n),
+                    "-vf", "scale=%d:%d:flags=lanczos,minterpolate=fps=%d:mi_mode=mci:mc_mode=aobmc:vsbmc=1,tpad=stop_mode=clone:stop=30,trim=end_frame=%d,setpts=PTS-STARTPTS,format=yuv420p" % (W, H, FPS, n),
                     "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-an", "-movflags", "+faststart", out], check=True)
     return out
 def frames(path):
