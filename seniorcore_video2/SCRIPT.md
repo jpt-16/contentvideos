@@ -2,10 +2,8 @@
 Author: Jacob (ideas, structure, dialogue, edits). [AI-assisted] rows were drafted by Claude and then edited by Jacob.
 Doc: 2026-12-09_seniorcorevideo1 (Google Docs).
 
-NOTE FOR THE BUILD: Sam's rule is no swearing. Jacob's wording below is kept verbatim for the record,
-but NO profanity may appear in any image, caption, filename or text file you generate. Where a line has a
-swear word, captions use the clean version shown in the "Clean caption" column.
 
+NOTE (updated): profanity is KEPT in the voiceover and captions ("fucking" fills each [swear]). Clean audio: audio/clean_no_profanity/ (beats 2-4). Swap words by editing the text in src/build_captions.py and regenerating the beat.
 | Time | Visual | Dialogue / voiceover (verbatim) | Clean caption |
 |---|---|---|---|
 | 0-3s (hook) | A still of a character that looks like student core, looking overwhelmed, showing a blank doc for a Common App essay; camera moving or zooming in/out slowly | It's December. My Common App essay is completely empty. | IT'S DECEMBER. MY ESSAY IS EMPTY. |

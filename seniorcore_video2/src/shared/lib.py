@@ -101,7 +101,7 @@ def sphere(name, loc, r, m, parent=None, scale=(1, 1, 1)):
 def plane(name, loc, w, h, m, rot=(0, 0, 0), parent=None):
     """Plane in local XZ facing -Y with rot=(0,0,0)... we build it facing +Z and rotate by the caller (see facing())."""
     bm = bmesh.new(); bmesh.ops.create_grid(bm, x_segments=1, y_segments=1, size=0.5)
-    for v in bm.verts: v.co.x *= 2 * w; v.co.y *= 2 * h
+    for v in bm.verts: v.co.x *= w; v.co.y *= h
     bm.faces.ensure_lookup_table()
     uv = bm.loops.layers.uv.new("UVMap")
     for f in bm.faces:
@@ -240,16 +240,16 @@ def laptop(loc, yaw, tex, scale=1.25, lid_deg=104, name="laptop", glow=True):
     root.location = loc; root.rotation_euler = (0, 0, yaw); root.scale = (scale,) * 3
     alu = mat("#c7cad3", 0.45); key = mat("#33353f", 0.6)
     W, D = 0.33, 0.23
-    box(name + "_base", (0, 0, 0.009), (W, D, 0.018), alu, (0, 0, 0), 0.006, root)
+    box(name + "_base", (0, 0, 0.011), (W, D, 0.022), alu, (0, 0, 0), 0.008, root)
     box(name + "_keys", (0, 0.015, 0.0185), (W - 0.04, D - 0.08, 0.004), key, (0, 0, 0), 0.001, root)
     box(name + "_pad", (0, -0.085, 0.0185), (0.11, 0.05, 0.003), mat("#b3b6c0", 0.5), (0, 0, 0), 0.001, root)
     hinge = bpy.data.objects.new(name + "_hinge", None); bpy.context.scene.collection.objects.link(hinge); hinge.parent = root
     hinge.location = (0, -D / 2 + 0.006, 0.018); hinge.rotation_euler = (math.radians(lid_deg - 90), 0, 0)  # lid leans back (-Y), screen faces +Y (user)
     lidw, lidh = W, 0.215
-    box(name + "_lid", (0, 0.0, lidh / 2), (lidw, 0.012, lidh), alu, (0, 0, 0), 0.006, hinge)
-    box(name + "_bezel", (0, 0.0045, lidh / 2), (lidw - 0.008, 0.006, lidh - 0.008), mat("#17181f", 0.4), (0, 0, 0), 0.002, hinge)
-    sm = emit_image(tex, 1.15, name + "_screen")
-    sp = plane(name + "_scr", (0, 0.0085, lidh / 2), (lidw - 0.034), (lidh - 0.034), sm, (math.pi / 2, 0, math.pi), hinge)
+    box(name + "_lid", (0, -0.003, lidh / 2), (lidw, 0.016, lidh), alu, (0, 0, 0), 0.007, hinge)
+    box(name + "_bezel", (0, 0.0045, lidh / 2), (lidw - 0.01, 0.006, lidh - 0.01), mat("#17181f", 0.4), (0, 0, 0), 0.002, hinge)
+    sm = emit_image(tex, 1.0, name + "_screen")
+    sp = plane(name + "_scr", (0, 0.0085, lidh / 2), (lidw - 0.05), (lidh - 0.05), sm, (math.pi / 2, 0, math.pi), hinge)
     return {"root": root, "hinge": hinge, "screen": sp, "W": W * scale, "H": lidh * scale}
 
 def phone(loc, rot, tex, scale=1.4, name="phone"):
@@ -257,9 +257,9 @@ def phone(loc, rot, tex, scale=1.4, name="phone"):
     root = bpy.data.objects.new(name, None); bpy.context.scene.collection.objects.link(root)
     root.location = loc; root.rotation_mode = "QUATERNION"; root.rotation_quaternion = q; root.scale = (scale,) * 3
     w, h = 0.072, 0.152
-    box(name + "_body", (0, 0, 0), (w + 0.006, h + 0.006, 0.009), mat("#25262e", 0.35), (0, 0, 0), 0.006, root)
+    box(name + "_body", (0, 0, 0), (w + 0.012, h + 0.012, 0.014), mat("#202128", 0.35), (0, 0, 0), 0.008, root)
     sm = emit_image(tex, 1.0, name + "_screen")
-    plane(name + "_scr", (0, 0, 0.0047), w * 0.97, h * 0.97, sm, (0, 0, 0), root)   # screen faces +Z of root
+    plane(name + "_scr", (0, 0, 0.0072), w * 0.93, h * 0.955, sm, (0, 0, 0), root)   # screen faces +Z of root
     return {"root": root, "w": w * scale, "h": h * scale}
 
 # ------------------------------------------------------------------ room
@@ -292,7 +292,7 @@ def room(theme="dim", clock=None, blinds=0.6, friend=False):
                       "l": ((X0 + 0.02, wy0, cz), (0.07, 0.05, wz1 - wz0)), "r": ((X0 + 0.02, wy1, cz), (0.07, 0.05, wz1 - wz0)), "m": ((X0 + 0.02, cy, cz), (0.05, 0.03, wz1 - wz0))}.items():
         box("win_" + n, l, s, fm, bevel=0.005)
     sky = emit_color("#000000"); sky.node_tree.nodes["Emission"].inputs["Color"].default_value = (*T["sky"], 1); sky.node_tree.nodes["Emission"].inputs["Strength"].default_value = T["sky_s"]
-    plane("sky", (X0 - 0.4, cy, cz), (wy1 - wy0), (wz1 - wz0), sky, look_quat((1, 0, 0)))
+    plane("sky", (X0 - 0.4, cy, cz), (wy1 - wy0) * 2.2, (wz1 - wz0) * 2.2, sky, look_quat((1, 0, 0)))
     bl = mat("#e9e6f5" if theme != "evening" else "#6f7bb0", 0.7)
     n = int(14 * blinds)
     for i in range(n):

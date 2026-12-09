@@ -1,0 +1,366 @@
+{
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "total_seconds": 46.301,
+  "voiceover": "master_voiceover.mp3",
+  "beats": [
+    {
+      "beat": 1,
+      "text": "It's December. My Common App essay is completely empty.",
+      "start": 0.3,
+      "end": 4.271,
+      "file": "audio/beat_1.mp3"
+    },
+    {
+      "beat": 2,
+      "text": "Then my fucking friend texts me. He says he spent two months on his.",
+      "start": 4.621,
+      "end": 9.218,
+      "file": "audio/beat_2.mp3"
+    },
+    {
+      "beat": 3,
+      "text": "Two months. Meanwhile I've been staring at the same fucking blinking line for twenty fucking minutes.",
+      "start": 9.568,
+      "end": 15.602,
+      "file": "audio/beat_3.mp3"
+    },
+    {
+      "beat": 4,
+      "text": "You are so fucking desperate right now, so you type in a search asking how to write a common app essay, and Carnile pops up. You click the link, and boom. It asks you straight questions.",
+      "start": 15.952,
+      "end": 27.603,
+      "file": "audio/beat_4.mp3"
+    },
+    {
+      "beat": 5,
+      "text": "I answer. Then it asks why. I answer again. Somehow I'm writing, and every word is mine.",
+      "start": 27.953,
+      "end": 35.267,
+      "file": "audio/beat_5.mp3"
+    },
+    {
+      "beat": 6,
+      "text": "A couple of hours later, it's done. So I text him: how long did yours take?",
+      "start": 35.617,
+      "end": 40.763,
+      "file": "audio/beat_6.mp3"
+    },
+    {
+      "beat": 7,
+      "text": "He says, two months. Of thinking about starting.",
+      "start": 41.113,
+      "end": 44.901,
+      "file": "audio/beat_7.mp3"
+    }
+  ],
+  "segments": [
+    {
+      "still": "clean/shot_01a_hook_wide.png",
+      "beat": 1,
+      "cue": null,
+      "z0": 1.0,
+      "z1": 1.05,
+      "c0": [
+        0.5,
+        0.5
+      ],
+      "c1": [
+        0.5,
+        0.46
+      ],
+      "xfade": 0.0,
+      "note": "hook, slow push-in (A of the zoom)",
+      "start": 0.3,
+      "end": 2.16,
+      "caption": "IT'S DECEMBER. MY ESSAY IS EMPTY.",
+      "duration": 1.86,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_01b_hook_close.png",
+      "beat": 1,
+      "cue": [
+        "My",
+        0
+      ],
+      "z0": 1.0,
+      "z1": 1.1,
+      "c0": [
+        0.5,
+        0.45
+      ],
+      "c1": [
+        0.52,
+        0.4
+      ],
+      "xfade": 0.5,
+      "note": "dissolve A->B, keeps pushing toward his face (B of the zoom)",
+      "start": 1.66,
+      "end": 4.621,
+      "caption": "IT'S DECEMBER. MY ESSAY IS EMPTY.",
+      "duration": 2.961,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_02_friend_text.png",
+      "beat": 2,
+      "cue": null,
+      "z0": 1.0,
+      "z1": 1.14,
+      "c0": [
+        0.5,
+        0.55
+      ],
+      "c1": [
+        0.52,
+        0.5
+      ],
+      "xfade": 0.0,
+      "note": "push toward the phone",
+      "start": 4.621,
+      "end": 9.568,
+      "caption": "THEN MY FUCKING FRIEND TEXTS ME. HE SPENT 2 MONTHS ON HIS.",
+      "duration": 4.947,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_03a_cursor.png",
+      "beat": 3,
+      "cue": null,
+      "z0": 1.0,
+      "z1": 1.3,
+      "c0": [
+        0.5,
+        0.45
+      ],
+      "c1": [
+        0.22,
+        0.42
+      ],
+      "xfade": 0.0,
+      "note": "slow zoom onto the blinking cursor",
+      "start": 9.568,
+      "end": 12.928,
+      "caption": "TWO MONTHS. I'VE BEEN STARING AT THIS FUCKING BLINKING LINE FOR 20 FUCKING MINUTES.",
+      "duration": 3.36,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_03b_hypnotized_left.png",
+      "beat": 3,
+      "cue": [
+        "same",
+        0
+      ],
+      "z0": 1.06,
+      "z1": 1.06,
+      "c0": [
+        0.62,
+        0.48
+      ],
+      "c1": [
+        0.5,
+        0.48
+      ],
+      "xfade": 0.4,
+      "note": "camera side-to-side (1/2): drift left->right on his left side",
+      "start": 12.528,
+      "end": 14.848,
+      "caption": "TWO MONTHS. I'VE BEEN STARING AT THIS FUCKING BLINKING LINE FOR 20 FUCKING MINUTES.",
+      "duration": 2.32,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_03c_hypnotized_right.png",
+      "beat": 3,
+      "cue": [
+        "twenty",
+        0
+      ],
+      "z0": 1.06,
+      "z1": 1.12,
+      "c0": [
+        0.5,
+        0.48
+      ],
+      "c1": [
+        0.4,
+        0.48
+      ],
+      "xfade": 0.6,
+      "note": "camera side-to-side (2/2): dissolve to right side, keep drifting",
+      "start": 14.248,
+      "end": 15.952,
+      "caption": "TWO MONTHS. I'VE BEEN STARING AT THIS FUCKING BLINKING LINE FOR 20 FUCKING MINUTES.",
+      "duration": 1.704,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_04a_search_typing.png",
+      "beat": 4,
+      "cue": null,
+      "z0": 1.0,
+      "z1": 1.08,
+      "c0": [
+        0.5,
+        0.45
+      ],
+      "c1": [
+        0.45,
+        0.43
+      ],
+      "xfade": 0.0,
+      "note": "typed search query on screen",
+      "start": 15.952,
+      "end": 22.672,
+      "caption": "YOU'RE SO FUCKING DESPERATE, YOU SEARCH \"HOW TO WRITE COMMON APP ESSAY\".",
+      "duration": 6.72,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_04b_search_results.png",
+      "beat": 4,
+      "cue": [
+        "Carnile",
+        0
+      ],
+      "z0": 1.04,
+      "z1": 1.16,
+      "c0": [
+        0.5,
+        0.5
+      ],
+      "c1": [
+        0.46,
+        0.52
+      ],
+      "xfade": 0.0,
+      "note": "results load, push to the highlighted Carnile link",
+      "start": 22.672,
+      "end": 24.482,
+      "caption": "CARNILE POPS UP.",
+      "duration": 1.81,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_04c_carnile_questions.png",
+      "beat": 4,
+      "cue": [
+        "click",
+        0
+      ],
+      "z0": 1.0,
+      "z1": 1.12,
+      "c0": [
+        0.55,
+        0.45
+      ],
+      "c1": [
+        0.7,
+        0.45
+      ],
+      "xfade": 0.25,
+      "note": "click -> Carnile page, drift to the question side",
+      "start": 24.232,
+      "end": 27.953,
+      "caption": "YOU CLICK IT AND IT JUST ASKS YOU QUESTIONS.",
+      "duration": 3.721,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_05_writing.png",
+      "beat": 5,
+      "cue": null,
+      "z0": 1.0,
+      "z1": 1.16,
+      "c0": [
+        0.5,
+        0.55
+      ],
+      "c1": [
+        0.42,
+        0.52
+      ],
+      "xfade": 0.0,
+      "note": "typing happily, slow push in",
+      "start": 27.953,
+      "end": 35.617,
+      "caption": "I ANSWER. IT ASKS WHY. SOMEHOW EVERY WORD IS MINE.",
+      "duration": 7.664,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_06_done_evening.png",
+      "beat": 6,
+      "cue": null,
+      "z0": 1.0,
+      "z1": 1.1,
+      "c0": [
+        0.5,
+        0.5
+      ],
+      "c1": [
+        0.52,
+        0.58
+      ],
+      "xfade": 0.0,
+      "note": "light changed, clock, texting the friend",
+      "start": 35.617,
+      "end": 41.113,
+      "caption": "A COUPLE OF HOURS LATER, IT'S DONE. I TEXT HIM: HOW LONG DID YOURS TAKE?",
+      "duration": 5.496,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_07a_reply.png",
+      "beat": 7,
+      "cue": null,
+      "z0": 1.0,
+      "z1": 1.1,
+      "c0": [
+        0.52,
+        0.5
+      ],
+      "c1": [
+        0.52,
+        0.5
+      ],
+      "xfade": 0.0,
+      "note": "friend's reply bubble",
+      "start": 41.113,
+      "end": 43.433,
+      "caption": "\u201cTWO MONTHS. OF THINKING ABOUT STARTING.\u201d",
+      "duration": 2.32,
+      "ease": "ease_in_out"
+    },
+    {
+      "still": "clean/shot_07b_friend_blank.png",
+      "beat": 7,
+      "cue": [
+        "Of",
+        0
+      ],
+      "z0": 1.0,
+      "z1": 1.18,
+      "c0": [
+        0.62,
+        0.58
+      ],
+      "c1": [
+        0.28,
+        0.55
+      ],
+      "xfade": 0.0,
+      "note": "twist: hard cut, slow pan to his BLANK laptop",
+      "start": 43.433,
+      "end": 46.301,
+      "caption": "\u201cTWO MONTHS. OF THINKING ABOUT STARTING.\u201d",
+      "duration": 2.868,
+      "ease": "ease_in_out"
+    }
+  ]
+}

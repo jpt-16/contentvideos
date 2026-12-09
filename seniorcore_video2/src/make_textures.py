@@ -11,7 +11,8 @@ def F(sz, w="Regular"):
     for p in (FD + f"Inter-{w}.otf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"):
         if os.path.exists(p): return ImageFont.truetype(p, sz)
     return ImageFont.load_default()
-TEAL = (20, 184, 166)
+TEAL = (74, 134, 245)   # real Carnile UI accent is blue (matches the screenshot)
+BLUE = TEAL; INK = (74, 78, 90)
 LW, LH = 1600, 1000   # laptop screen textures
 PW, PH = 900, 1900    # phone screen textures
 
@@ -62,7 +63,7 @@ def document(name, words, filled, cursor, carnile_small=False):
         qs = ["Why did that stick\nwith you?", "What happened\nright after?"]
         y = y0 + 110
         for q in qs:
-            rr(d, (x0 + 18, y, LW - 80, y + 110), 20, fill=(224, 247, 244)); d.multiline_text((x0 + 36, y + 14), q, font=F(26), fill=(20, 70, 66), spacing=6); y += 140
+            rr(d, (x0 + 18, y, LW - 80, y + 110), 20, fill=(228, 238, 254)); d.multiline_text((x0 + 36, y + 14), q, font=F(26), fill=(40, 70, 140), spacing=6); y += 140
         rr(d, (x0 + 120, y, LW - 36, y + 70), 20, fill=(235, 238, 245)); d.text((x0 + 140, y + 18), "I froze up.", font=F(26), fill=(50, 60, 80))
     save(im, name)
 
@@ -91,7 +92,7 @@ def search(name, typed, results):
             hl = r.get("hl")
             h = 190 if hl else 170
             if hl:
-                rr(d, (280, y - 14, 1500, y + h - 20), 20, fill=(236, 252, 250), outline=TEAL, width=7)
+                rr(d, (280, y - 14, 1500, y + h - 20), 20, fill=(236, 243, 255), outline=TEAL, width=7)
             d.text((320, y), r["url"], font=F(22), fill=(60, 130, 90))
             d.text((320, y + 32), r["title"], font=F(36, "SemiBold"), fill=(TEAL[0] - 10, 120, 130) if hl else (50, 90, 200))
             d.text((320, y + 84), r["snip"], font=F(24), fill=(95, 102, 120))
@@ -106,27 +107,32 @@ search("search_results.png", "how to write common app essay", [
     {"url": "studentforum.example  ›  r/essays", "title": "How I wrote my Common App essay in a weekend", "snip": "Honestly the hardest part was just starting. Here is what worked..."},
 ])
 
-# ---------- Carnile page (PLACEHOLDER: all bubbles from Carnile are QUESTIONS) ----------
+# ---------- Carnile page: mimics the real 'Ask Carnile' side panel (blue avatar, 'Carnile asked', plain question text, answer chips)
+def carnile_panel(d, x0, y0, x1, y1, convo, chips=True, typed=None):
+    d.rectangle((x0, y0, x1, y1), fill="white"); d.line((x0, y0, x0, y1), fill=(226, 229, 238), width=2)
+    d.ellipse((x0 + 34, y0 + 30, x0 + 82, y0 + 78), fill=BLUE); d.ellipse((x0 + 44, y0 + 38, x0 + 62, y0 + 56), fill=(150, 190, 255))
+    d.text((x0 + 104, y0 + 28), "Ask Carnile", font=F(30, "SemiBold"), fill=(24, 28, 40)); d.text((x0 + 104, y0 + 68), "Find your way in", font=F(22), fill=(120, 126, 140))
+    d.line((x1 - 62, y0 + 44, x1 - 38, y0 + 68), fill=(70, 74, 86), width=4); d.line((x1 - 38, y0 + 44, x1 - 62, y0 + 68), fill=(70, 74, 86), width=4)
+    y = y0 + 140
+    for who, t in convo:
+        if who == "q":
+            d.text((x0 + 34, y), "Carnile asked", font=F(20), fill=(120, 126, 140)); y += 40
+            d.text((x0 + 34, y), t, font=F(34), fill=INK); y += 84
+        else:
+            w = text_w(d, t, F(30)) + 56
+            rr(d, (x1 - 34 - w, y, x1 - 34, y + 72), 36, fill=(238, 240, 246)); d.text((x1 - 34 - w + 28, y + 18), t, font=F(30), fill=(40, 46, 60)); y += 96
+    if chips:
+        cy = y1 - 250; cx = x0 + 34
+        for lab in ("I don't know yet", "Show me what you mean"):
+            w = text_w(d, lab, F(26)) + 52; rr(d, (cx, cy, cx + w, cy + 62), 31, fill=(238, 240, 246)); d.text((cx + 26, cy + 15), lab, font=F(26, "Medium"), fill=(36, 40, 54)); cx += w + 16
+    rr(d, (x0 + 28, y1 - 150, x1 - 28, y1 - 60), 45, fill=(240, 242, 248)); d.text((x0 + 62, y1 - 126), typed or "Answer, or ask anything about the page", font=F(28), fill=(60, 64, 80) if typed else (140, 146, 160))
+    d.ellipse((x1 - 112, y1 - 138, x1 - 40, y1 - 72), fill=(160, 190, 250)); d.text((x1 - 90, y1 - 132), "\u2192", font=F(36), fill="white")
+
 def carnile(name):
-    im = Image.new("RGB", (LW, LH), (255, 255, 255)); d = ImageDraw.Draw(im)
+    im = Image.new("RGB", (LW, LH), (226, 228, 236)); d = ImageDraw.Draw(im)
     d.rectangle((0, 0, LW, 70), fill=(238, 241, 247)); rr(d, (30, 14, 330, 56), 21, fill=(255, 255, 255)); d.text((52, 20), "carnile.com", font=F(22), fill=(120, 128, 145))
-    d.rectangle((0, 70, LW, 150), fill="white"); d.line((0, 150, LW, 150), fill=(228, 232, 240), width=3)
-    d.ellipse((60, 90, 116, 146 - 4), fill=TEAL); d.text((136, 92), "Carnile", font=F(44, "Bold"), fill=(24, 40, 56))
-    d.text((1100, 100), "Find your way in", font=F(28), fill=(110, 120, 140))
-    y = 190
-    def q(t, y, h=96):
-        w = text_w(d, t, F(36)) + 70
-        rr(d, (100, y, 100 + w, y + h), 28, fill=(224, 247, 244)); d.text((135, y + 26), t, font=F(36), fill=(14, 84, 78)); return y + h + 30
-    def a(t, y, h=96):
-        w = text_w(d, t, F(36)) + 70
-        rr(d, (LW - 100 - w, y, LW - 100, y + h), 28, fill=(236, 239, 246)); d.text((LW - 65 - w, y + 26), t, font=F(36), fill=(40, 48, 66)); return y + h + 30
-    y = q("What's a moment you still think about?", y)
-    y = a("When I quit the team.", y)
-    y = q("Why did that stick with you?", y)
-    y = a("I felt like I let everyone down.", y)
-    y = q("What happened right after?", y)
-    rr(d, (100, LH - 130, LW - 200, LH - 50), 40, fill=(244, 246, 250), outline=(214, 220, 232), width=3); d.text((140, LH - 112), "Answer, or ask anything about the page", font=F(30), fill=(150, 158, 175))
-    d.ellipse((LW - 180, LH - 130, LW - 100, LH - 50), fill=TEAL); d.polygon([(LW - 156, LH - 90), (LW - 126, LH - 90), (LW - 140, LH - 104)], fill="white")
+    d.text((90, 300), "Sta", font=F(34), fill=(170, 174, 186)); rr(d, (60, 130, 700, 200), 20, fill=(214, 217, 228)); rr(d, (60, 230, 560, 270), 14, fill=(214, 217, 228))
+    carnile_panel(d, 760, 70, LW, LH, [("q", "What's a moment you still think about?"), ("a", "When I quit the team."), ("q", "Why did that stick with you?"), ("a", "I felt like I let everyone down."), ("q", "What happened right after?")])
     save(im, name)
 carnile("carnile_page.png")
 
