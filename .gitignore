@@ -2,3 +2,7 @@ node_modules/
 build/
 out/
 *.zip
+seniorcore_video2/references/
+seniorcore_video2/out/
+seniorcore_video2/*.zip
+__pycache__/
