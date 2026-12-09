@@ -1,0 +1,11 @@
+{
+ "model": "eleven_v4 (narrator), eleven_multilingual_v2 (Mama, Arjun)",
+ "note": "generated through the ElevenLabs connector, 1 take per line",
+ "roles": {
+  "NARRATOR": "Jatin - Vibrant StoryTeller (vxQ7rMGzpcpx92JgtzKr), model eleven_v4 with per-line direction tags ([intrigued, loud, ...]): vibrant, fast, expressive young Indian male, chosen because the first voices were too neutral",
+  "ARJUN": "Shivam - A Young Indian Accent (WnqpigFkjCBYOKILKQaa): relaxed young Indian male",
+  "VISHNU (reserved, no lines in this script)": "Rohan - Energetic & Young (dAuRQBHDxe62y6tH8IBb): bright young Indian-English voice",
+  "MAMA": "Jyothi - Warm, Clear Indian English (QCzL5yD6UcwZgNMhRj6G): middle-aged Indian-English woman, warm and clear"
+ },
+ "unused_alternate_takes": "earlier narrator takes (Alex Carter, Vishesh, Shivam) remain on the ElevenLabs flow 4C2yhOi8rPx2ljcNgHA2"
+}

@@ -1,0 +1,13 @@
+shot,name,start_s,length_s,frames_30fps,description,voice_lines
+1,shot_01_hook,0.0,6.67,200,"Kitchen: worried Vishnu, arms-crossed Mama, bubbling pot, 94 pops, trash bag",s01_n
+2,shot_02_board,6.67,5.84,175,Classroom: Ms. Carter writes the 100 pt essay on the board,s02_n
+3,shot_03_math,12.51,8.23,247,"Classroom: Vishnu does the math, 100 -> 94, trash bag, 'Oh, fuck.'",s03_n; s03_v
+4,shot_04_rule,20.75,7.31,219,"Kitchen: Mama states the rule, trash bag pops in",s04_n; s04_m
+5,shot_05_food-fade,28.06,3.0,90,"Kitchen table: naan, rice, samosas, chai fade to gray one by one",
+6,shot_06_blank-page,31.06,8.69,261,"Bedroom desk, blank doc, stomach growl, floating naan, 'Fuck. I'm so fucked.'",s06_n; s06_v
+7,shot_07_doodles,39.75,4.0,120,"Doodles in the margin inflate into 3D naan, bowl, samosas",
+8,shot_08_friend,43.75,7.97,239,Classroom: Arjun leans in 'Use Carnile',s08_n; s08_a
+9,shot_09_carnile,51.72,8.79,264,"Carnile questions only, Vishnu types, every word his",s09_n
+10,shot_10_grade,60.51,5.64,169,"Grade returns: 96, 'Fuck yeah!'",s10_n; s10_v
+11,shot_11_handover,66.15,6.36,191,Kitchen: Vishnu hands Mama the essay,s11_n
+12,shot_12_twist,72.51,12.2,366,"Kitchen: Mama reads twice, wipes eye, double portion, 'Fuck, this is so good.'",s12_n; s12_v

@@ -1,0 +1,218 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,6,0,2,60,60,560,1
+Style: Title,Inter Black,60,&H003FD2FF,&H003FD2FF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,5,0,8,60,60,190,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.14,0:00:00.22,Cap,,0,0,0,,IN {\alpha&HFF&}VISHNU'S {\alpha&HFF&}HOUSE {\alpha&HFF&}THERE
+Dialogue: 0,0:00:00.22,0:00:00.83,Cap,,0,0,0,,IN VISHNU'S {\alpha&HFF&}HOUSE {\alpha&HFF&}THERE
+Dialogue: 0,0:00:00.83,0:00:01.06,Cap,,0,0,0,,IN VISHNU'S HOUSE {\alpha&HFF&}THERE
+Dialogue: 0,0:00:01.06,0:00:01.26,Cap,,0,0,0,,IN VISHNU'S HOUSE THERE
+Dialogue: 0,0:00:01.29,0:00:01.52,Cap,,0,0,0,,IS {\alpha&HFF&}ONE {\alpha&HFF&}RULE
+Dialogue: 0,0:00:01.52,0:00:01.74,Cap,,0,0,0,,IS ONE {\alpha&HFF&}RULE
+Dialogue: 0,0:00:01.74,0:00:02.55,Cap,,0,0,0,,IS ONE RULE
+Dialogue: 0,0:00:02.51,0:00:02.77,Cap,,0,0,0,,GET {\alpha&HFF&}BELOW {\alpha&HFF&}A {\alpha&HFF&}94
+Dialogue: 0,0:00:02.77,0:00:02.93,Cap,,0,0,0,,GET BELOW {\alpha&HFF&}A {\alpha&HFF&}94
+Dialogue: 0,0:00:02.93,0:00:03.04,Cap,,0,0,0,,GET BELOW A {\alpha&HFF&}94
+Dialogue: 0,0:00:03.04,0:00:04.00,Cap,,0,0,0,,GET BELOW A {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}94{\r}
+Dialogue: 0,0:00:03.95,0:00:04.13,Cap,,0,0,0,,AND {\alpha&HFF&}MAMA {\alpha&HFF&}THROWS {\alpha&HFF&}AWAY
+Dialogue: 0,0:00:04.13,0:00:04.45,Cap,,0,0,0,,AND MAMA {\alpha&HFF&}THROWS {\alpha&HFF&}AWAY
+Dialogue: 0,0:00:04.45,0:00:04.64,Cap,,0,0,0,,AND MAMA THROWS {\alpha&HFF&}AWAY
+Dialogue: 0,0:00:04.64,0:00:05.14,Cap,,0,0,0,,AND MAMA THROWS AWAY
+Dialogue: 0,0:00:05.10,0:00:05.33,Cap,,0,0,0,,ALL {\alpha&HFF&}THE {\alpha&HFF&}CURRY {\alpha&HFF&}IN
+Dialogue: 0,0:00:05.33,0:00:05.44,Cap,,0,0,0,,ALL THE {\alpha&HFF&}CURRY {\alpha&HFF&}IN
+Dialogue: 0,0:00:05.44,0:00:05.67,Cap,,0,0,0,,ALL THE {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}CURRY{\r} {\alpha&HFF&}IN
+Dialogue: 0,0:00:05.67,0:00:05.87,Cap,,0,0,0,,ALL THE {\c&H3FD2FF&}CURRY{\r} IN
+Dialogue: 0,0:00:05.78,0:00:06.05,Cap,,0,0,0,,THE {\alpha&HFF&}HOUSE
+Dialogue: 0,0:00:06.05,0:00:06.59,Cap,,0,0,0,,THE HOUSE
+Dialogue: 0,0:00:06.80,0:00:06.90,Cap,,0,0,0,,TODAY {\alpha&HFF&}HIS {\alpha&HFF&}TEACHER {\alpha&HFF&}ANNOUNCED
+Dialogue: 0,0:00:06.90,0:00:07.06,Cap,,0,0,0,,TODAY HIS {\alpha&HFF&}TEACHER {\alpha&HFF&}ANNOUNCED
+Dialogue: 0,0:00:07.06,0:00:07.36,Cap,,0,0,0,,TODAY HIS TEACHER {\alpha&HFF&}ANNOUNCED
+Dialogue: 0,0:00:07.36,0:00:07.86,Cap,,0,0,0,,TODAY HIS TEACHER ANNOUNCED
+Dialogue: 0,0:00:07.97,0:00:08.04,Cap,,0,0,0,,A {\alpha&HFF&}100 {\alpha&HFF&}POINT {\alpha&HFF&}ESSAY
+Dialogue: 0,0:00:08.04,0:00:08.62,Cap,,0,0,0,,A {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}100{\r} {\alpha&HFF&}POINT {\alpha&HFF&}ESSAY
+Dialogue: 0,0:00:08.62,0:00:08.81,Cap,,0,0,0,,A {\c&H3FD2FF&}100{\r} POINT {\alpha&HFF&}ESSAY
+Dialogue: 0,0:00:08.81,0:00:09.46,Cap,,0,0,0,,A {\c&H3FD2FF&}100{\r} POINT ESSAY
+Dialogue: 0,0:00:09.42,0:00:09.57,Cap,,0,0,0,,DUE {\alpha&HFF&}FRIDAY
+Dialogue: 0,0:00:09.57,0:00:10.35,Cap,,0,0,0,,DUE FRIDAY
+Dialogue: 0,0:00:10.28,0:00:10.67,Cap,,0,0,0,,THE {\alpha&HFF&}TOPIC
+Dialogue: 0,0:00:10.67,0:00:11.18,Cap,,0,0,0,,THE TOPIC
+Dialogue: 0,0:00:11.09,0:00:11.55,Cap,,0,0,0,,SOMETHING {\alpha&HFF&}YOU {\alpha&HFF&}LOVE
+Dialogue: 0,0:00:11.55,0:00:11.78,Cap,,0,0,0,,SOMETHING YOU {\alpha&HFF&}LOVE
+Dialogue: 0,0:00:11.78,0:00:12.43,Cap,,0,0,0,,SOMETHING YOU {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}LOVE{\r}
+Dialogue: 0,0:00:12.65,0:00:13.18,Cap,,0,0,0,,VISHNU {\alpha&HFF&}DID {\alpha&HFF&}THE {\alpha&HFF&}MATH
+Dialogue: 0,0:00:13.18,0:00:13.41,Cap,,0,0,0,,VISHNU DID {\alpha&HFF&}THE {\alpha&HFF&}MATH
+Dialogue: 0,0:00:13.41,0:00:13.68,Cap,,0,0,0,,VISHNU DID THE {\alpha&HFF&}MATH
+Dialogue: 0,0:00:13.68,0:00:14.25,Cap,,0,0,0,,VISHNU DID THE MATH
+Dialogue: 0,0:00:14.40,0:00:14.86,Cap,,0,0,0,,ANYTHING {\alpha&HFF&}UNDER {\alpha&HFF&}A {\alpha&HFF&}94
+Dialogue: 0,0:00:14.86,0:00:15.12,Cap,,0,0,0,,ANYTHING UNDER {\alpha&HFF&}A {\alpha&HFF&}94
+Dialogue: 0,0:00:15.12,0:00:15.24,Cap,,0,0,0,,ANYTHING UNDER A {\alpha&HFF&}94
+Dialogue: 0,0:00:15.24,0:00:16.20,Cap,,0,0,0,,ANYTHING UNDER A {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}94{\r}
+Dialogue: 0,0:00:16.12,0:00:16.46,Cap,,0,0,0,,MEANT {\alpha&HFF&}MAMA {\alpha&HFF&}THROWS {\alpha&HFF&}AWAY
+Dialogue: 0,0:00:16.46,0:00:16.88,Cap,,0,0,0,,MEANT MAMA {\alpha&HFF&}THROWS {\alpha&HFF&}AWAY
+Dialogue: 0,0:00:16.88,0:00:17.07,Cap,,0,0,0,,MEANT MAMA THROWS {\alpha&HFF&}AWAY
+Dialogue: 0,0:00:17.07,0:00:17.57,Cap,,0,0,0,,MEANT MAMA THROWS AWAY
+Dialogue: 0,0:00:17.52,0:00:17.98,Cap,,0,0,0,,EVERY {\alpha&HFF&}BIT {\alpha&HFF&}OF {\alpha&HFF&}CURRY
+Dialogue: 0,0:00:17.98,0:00:18.13,Cap,,0,0,0,,EVERY BIT {\alpha&HFF&}OF {\alpha&HFF&}CURRY
+Dialogue: 0,0:00:18.13,0:00:18.29,Cap,,0,0,0,,EVERY BIT OF {\alpha&HFF&}CURRY
+Dialogue: 0,0:00:18.29,0:00:18.56,Cap,,0,0,0,,EVERY BIT OF {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}CURRY{\r}
+Dialogue: 0,0:00:18.52,0:00:18.63,Cap,,0,0,0,,IN {\alpha&HFF&}THE {\alpha&HFF&}HOUSE
+Dialogue: 0,0:00:18.63,0:00:18.74,Cap,,0,0,0,,IN THE {\alpha&HFF&}HOUSE
+Dialogue: 0,0:00:18.74,0:00:19.40,Cap,,0,0,0,,IN THE HOUSE
+Dialogue: 0,0:00:19.40,0:00:19.86,Cap,,0,0,0,,OH {\alpha&HFF&}FUCK
+Dialogue: 0,0:00:19.86,0:00:20.67,Cap,,0,0,0,,OH FUCK
+Dialogue: 0,0:00:20.88,0:00:21.19,Cap,,0,0,0,,HIS {\alpha&HFF&}MOTHER {\alpha&HFF&}WAS {\alpha&HFF&}VERY
+Dialogue: 0,0:00:21.19,0:00:21.72,Cap,,0,0,0,,HIS MOTHER {\alpha&HFF&}WAS {\alpha&HFF&}VERY
+Dialogue: 0,0:00:21.72,0:00:21.95,Cap,,0,0,0,,HIS MOTHER WAS {\alpha&HFF&}VERY
+Dialogue: 0,0:00:21.95,0:00:22.37,Cap,,0,0,0,,HIS MOTHER WAS VERY
+Dialogue: 0,0:00:22.33,0:00:22.91,Cap,,0,0,0,,CLEAR
+Dialogue: 0,0:00:22.95,0:00:23.67,Cap,,0,0,0,,{\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}94{\r} {\alpha&HFF&}OR {\alpha&HFF&}HIGHER
+Dialogue: 0,0:00:23.67,0:00:23.85,Cap,,0,0,0,,{\c&H3FD2FF&}94{\r} OR {\alpha&HFF&}HIGHER
+Dialogue: 0,0:00:23.85,0:00:24.50,Cap,,0,0,0,,{\c&H3FD2FF&}94{\r} OR HIGHER
+Dialogue: 0,0:00:24.75,0:00:25.06,Cap,,0,0,0,,OR {\alpha&HFF&}EVERY {\alpha&HFF&}POT {\alpha&HFF&}OF
+Dialogue: 0,0:00:25.06,0:00:25.31,Cap,,0,0,0,,OR EVERY {\alpha&HFF&}POT {\alpha&HFF&}OF
+Dialogue: 0,0:00:25.31,0:00:25.58,Cap,,0,0,0,,OR EVERY POT {\alpha&HFF&}OF
+Dialogue: 0,0:00:25.58,0:00:25.78,Cap,,0,0,0,,OR EVERY POT OF
+Dialogue: 0,0:00:25.73,0:00:26.03,Cap,,0,0,0,,{\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}CURRY{\r} {\alpha&HFF&}IN {\alpha&HFF&}THIS {\alpha&HFF&}HOUSE
+Dialogue: 0,0:00:26.03,0:00:26.14,Cap,,0,0,0,,{\c&H3FD2FF&}CURRY{\r} IN {\alpha&HFF&}THIS {\alpha&HFF&}HOUSE
+Dialogue: 0,0:00:26.14,0:00:26.34,Cap,,0,0,0,,{\c&H3FD2FF&}CURRY{\r} IN THIS {\alpha&HFF&}HOUSE
+Dialogue: 0,0:00:26.34,0:00:26.82,Cap,,0,0,0,,{\c&H3FD2FF&}CURRY{\r} IN THIS HOUSE
+Dialogue: 0,0:00:26.74,0:00:26.99,Cap,,0,0,0,,GOES {\alpha&HFF&}IN {\alpha&HFF&}THE {\alpha&HFF&}TRASH
+Dialogue: 0,0:00:26.99,0:00:27.10,Cap,,0,0,0,,GOES IN {\alpha&HFF&}THE {\alpha&HFF&}TRASH
+Dialogue: 0,0:00:27.10,0:00:27.22,Cap,,0,0,0,,GOES IN THE {\alpha&HFF&}TRASH
+Dialogue: 0,0:00:27.22,0:00:27.98,Cap,,0,0,0,,GOES IN THE {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}TRASH{\r}
+Dialogue: 0,0:00:31.19,0:00:31.57,Cap,,0,0,0,,VISHNU {\alpha&HFF&}STARED {\alpha&HFF&}AT {\alpha&HFF&}THE
+Dialogue: 0,0:00:31.57,0:00:31.99,Cap,,0,0,0,,VISHNU STARED {\alpha&HFF&}AT {\alpha&HFF&}THE
+Dialogue: 0,0:00:31.99,0:00:32.11,Cap,,0,0,0,,VISHNU STARED AT {\alpha&HFF&}THE
+Dialogue: 0,0:00:32.11,0:00:32.31,Cap,,0,0,0,,VISHNU STARED AT THE
+Dialogue: 0,0:00:32.34,0:00:32.68,Cap,,0,0,0,,BLANK {\alpha&HFF&}PAGE
+Dialogue: 0,0:00:32.68,0:00:33.22,Cap,,0,0,0,,BLANK PAGE
+Dialogue: 0,0:00:33.33,0:00:33.48,Cap,,0,0,0,,THE {\alpha&HFF&}PAGE {\alpha&HFF&}STARED {\alpha&HFF&}BACK
+Dialogue: 0,0:00:33.48,0:00:33.86,Cap,,0,0,0,,THE PAGE {\alpha&HFF&}STARED {\alpha&HFF&}BACK
+Dialogue: 0,0:00:33.86,0:00:34.32,Cap,,0,0,0,,THE PAGE STARED {\alpha&HFF&}BACK
+Dialogue: 0,0:00:34.32,0:00:35.05,Cap,,0,0,0,,THE PAGE STARED BACK
+Dialogue: 0,0:00:35.00,0:00:35.23,Cap,,0,0,0,,ALL {\alpha&HFF&}HE {\alpha&HFF&}COULD {\alpha&HFF&}THINK
+Dialogue: 0,0:00:35.23,0:00:35.38,Cap,,0,0,0,,ALL HE {\alpha&HFF&}COULD {\alpha&HFF&}THINK
+Dialogue: 0,0:00:35.38,0:00:35.54,Cap,,0,0,0,,ALL HE COULD {\alpha&HFF&}THINK
+Dialogue: 0,0:00:35.54,0:00:35.81,Cap,,0,0,0,,ALL HE COULD THINK
+Dialogue: 0,0:00:35.76,0:00:36.18,Cap,,0,0,0,,ABOUT {\alpha&HFF&}WAS {\alpha&HFF&}NAAN
+Dialogue: 0,0:00:36.18,0:00:36.37,Cap,,0,0,0,,ABOUT WAS {\alpha&HFF&}NAAN
+Dialogue: 0,0:00:36.37,0:00:37.18,Cap,,0,0,0,,ABOUT WAS NAAN
+Dialogue: 0,0:00:37.19,0:00:37.95,Cap,,0,0,0,,FUCK {\alpha&HFF&}I'M {\alpha&HFF&}SO {\alpha&HFF&}FUCKED
+Dialogue: 0,0:00:37.95,0:00:38.33,Cap,,0,0,0,,FUCK I'M {\alpha&HFF&}SO {\alpha&HFF&}FUCKED
+Dialogue: 0,0:00:38.33,0:00:38.86,Cap,,0,0,0,,FUCK I'M SO {\alpha&HFF&}FUCKED
+Dialogue: 0,0:00:38.86,0:00:39.67,Cap,,0,0,0,,FUCK I'M SO FUCKED
+Dialogue: 0,0:00:43.88,0:00:44.15,Cap,,0,0,0,,SO {\alpha&HFF&}HE {\alpha&HFF&}SEARCHED {\alpha&HFF&}FOR
+Dialogue: 0,0:00:44.15,0:00:44.38,Cap,,0,0,0,,SO HE {\alpha&HFF&}SEARCHED {\alpha&HFF&}FOR
+Dialogue: 0,0:00:44.38,0:00:44.65,Cap,,0,0,0,,SO HE SEARCHED {\alpha&HFF&}FOR
+Dialogue: 0,0:00:44.65,0:00:44.85,Cap,,0,0,0,,SO HE SEARCHED FOR
+Dialogue: 0,0:00:44.80,0:00:45.56,Cap,,0,0,0,,HELP {\alpha&HFF&}HIS {\alpha&HFF&}FRIEND {\alpha&HFF&}LEANED
+Dialogue: 0,0:00:45.56,0:00:45.79,Cap,,0,0,0,,HELP HIS {\alpha&HFF&}FRIEND {\alpha&HFF&}LEANED
+Dialogue: 0,0:00:45.79,0:00:46.09,Cap,,0,0,0,,HELP HIS FRIEND {\alpha&HFF&}LEANED
+Dialogue: 0,0:00:46.09,0:00:46.44,Cap,,0,0,0,,HELP HIS FRIEND LEANED
+Dialogue: 0,0:00:46.40,0:00:47.05,Cap,,0,0,0,,OVER
+Dialogue: 0,0:00:47.09,0:00:47.36,Cap,,0,0,0,,USE {\alpha&HFF&}CARNILE
+Dialogue: 0,0:00:47.36,0:00:47.99,Cap,,0,0,0,,USE {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}CARNILE{\r}
+Dialogue: 0,0:00:48.23,0:00:48.41,Cap,,0,0,0,,IT {\alpha&HFF&}WON'T {\alpha&HFF&}WRITE {\alpha&HFF&}IT
+Dialogue: 0,0:00:48.41,0:00:48.67,Cap,,0,0,0,,IT WON'T {\alpha&HFF&}WRITE {\alpha&HFF&}IT
+Dialogue: 0,0:00:48.67,0:00:48.93,Cap,,0,0,0,,IT WON'T WRITE {\alpha&HFF&}IT
+Dialogue: 0,0:00:48.93,0:00:49.13,Cap,,0,0,0,,IT WON'T WRITE IT
+Dialogue: 0,0:00:49.05,0:00:49.24,Cap,,0,0,0,,FOR {\alpha&HFF&}YOU
+Dialogue: 0,0:00:49.24,0:00:49.58,Cap,,0,0,0,,FOR YOU
+Dialogue: 0,0:00:49.82,0:00:50.00,Cap,,0,0,0,,IT {\alpha&HFF&}JUST {\alpha&HFF&}ASKS {\alpha&HFF&}YOU
+Dialogue: 0,0:00:50.00,0:00:50.22,Cap,,0,0,0,,IT JUST {\alpha&HFF&}ASKS {\alpha&HFF&}YOU
+Dialogue: 0,0:00:50.22,0:00:50.61,Cap,,0,0,0,,IT JUST ASKS {\alpha&HFF&}YOU
+Dialogue: 0,0:00:50.61,0:00:50.83,Cap,,0,0,0,,IT JUST ASKS YOU
+Dialogue: 0,0:00:50.77,0:00:51.64,Cap,,0,0,0,,{\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}QUESTIONS{\r}
+Dialogue: 0,0:00:51.85,0:00:52.08,Cap,,0,0,0,,THE {\alpha&HFF&}FIRST {\alpha&HFF&}QUESTION
+Dialogue: 0,0:00:52.08,0:00:52.39,Cap,,0,0,0,,THE FIRST {\alpha&HFF&}QUESTION
+Dialogue: 0,0:00:52.39,0:00:53.19,Cap,,0,0,0,,THE FIRST QUESTION
+Dialogue: 0,0:00:53.30,0:00:53.60,Cap,,0,0,0,,WHAT'S {\alpha&HFF&}SOMETHING {\alpha&HFF&}YOU {\alpha&HFF&}LOVE
+Dialogue: 0,0:00:53.60,0:00:53.99,Cap,,0,0,0,,WHAT'S SOMETHING {\alpha&HFF&}YOU {\alpha&HFF&}LOVE
+Dialogue: 0,0:00:53.99,0:00:54.21,Cap,,0,0,0,,WHAT'S SOMETHING YOU {\alpha&HFF&}LOVE
+Dialogue: 0,0:00:54.21,0:00:54.98,Cap,,0,0,0,,WHAT'S SOMETHING YOU {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}LOVE{\r}
+Dialogue: 0,0:00:55.13,0:00:55.51,Cap,,0,0,0,,VISHNU {\alpha&HFF&}THOUGHT {\alpha&HFF&}ABOUT {\alpha&HFF&}IT
+Dialogue: 0,0:00:55.51,0:00:55.74,Cap,,0,0,0,,VISHNU THOUGHT {\alpha&HFF&}ABOUT {\alpha&HFF&}IT
+Dialogue: 0,0:00:55.74,0:00:56.04,Cap,,0,0,0,,VISHNU THOUGHT ABOUT {\alpha&HFF&}IT
+Dialogue: 0,0:00:56.04,0:00:56.54,Cap,,0,0,0,,VISHNU THOUGHT ABOUT IT
+Dialogue: 0,0:00:56.65,0:00:56.96,Cap,,0,0,0,,THEN {\alpha&HFF&}HE {\alpha&HFF&}STARTED {\alpha&HFF&}TYPING
+Dialogue: 0,0:00:56.96,0:00:57.11,Cap,,0,0,0,,THEN HE {\alpha&HFF&}STARTED {\alpha&HFF&}TYPING
+Dialogue: 0,0:00:57.11,0:00:57.60,Cap,,0,0,0,,THEN HE STARTED {\alpha&HFF&}TYPING
+Dialogue: 0,0:00:57.60,0:00:58.14,Cap,,0,0,0,,THEN HE STARTED TYPING
+Dialogue: 0,0:00:58.25,0:00:58.56,Cap,,0,0,0,,AND {\alpha&HFF&}EVERY {\alpha&HFF&}WORD {\alpha&HFF&}WAS
+Dialogue: 0,0:00:58.56,0:00:59.01,Cap,,0,0,0,,AND EVERY {\alpha&HFF&}WORD {\alpha&HFF&}WAS
+Dialogue: 0,0:00:59.01,0:00:59.55,Cap,,0,0,0,,AND EVERY WORD {\alpha&HFF&}WAS
+Dialogue: 0,0:00:59.55,0:00:59.82,Cap,,0,0,0,,AND EVERY WORD WAS
+Dialogue: 0,0:00:59.78,0:01:00.64,Cap,,0,0,0,,HIS {\alpha&HFF&}FRIDAY
+Dialogue: 0,0:01:00.64,0:01:01.53,Cap,,0,0,0,,HIS FRIDAY
+Dialogue: 0,0:01:01.64,0:01:01.86,Cap,,0,0,0,,THE {\alpha&HFF&}ESSAY {\alpha&HFF&}CAME {\alpha&HFF&}BACK
+Dialogue: 0,0:01:01.86,0:01:02.24,Cap,,0,0,0,,THE ESSAY {\alpha&HFF&}CAME {\alpha&HFF&}BACK
+Dialogue: 0,0:01:02.24,0:01:02.62,Cap,,0,0,0,,THE ESSAY CAME {\alpha&HFF&}BACK
+Dialogue: 0,0:01:02.62,0:01:03.36,Cap,,0,0,0,,THE ESSAY CAME BACK
+Dialogue: 0,0:01:03.31,0:01:04.65,Cap,,0,0,0,,{\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}96{\r}
+Dialogue: 0,0:01:04.66,0:01:05.04,Cap,,0,0,0,,FUCK {\alpha&HFF&}YEAH
+Dialogue: 0,0:01:05.04,0:01:06.07,Cap,,0,0,0,,FUCK YEAH
+Dialogue: 0,0:01:06.29,0:01:06.74,Cap,,0,0,0,,VISHNU {\alpha&HFF&}HANDED {\alpha&HFF&}HIS {\alpha&HFF&}MOTHER
+Dialogue: 0,0:01:06.74,0:01:07.12,Cap,,0,0,0,,VISHNU HANDED {\alpha&HFF&}HIS {\alpha&HFF&}MOTHER
+Dialogue: 0,0:01:07.12,0:01:07.28,Cap,,0,0,0,,VISHNU HANDED HIS {\alpha&HFF&}MOTHER
+Dialogue: 0,0:01:07.28,0:01:07.63,Cap,,0,0,0,,VISHNU HANDED HIS MOTHER
+Dialogue: 0,0:01:07.58,0:01:07.85,Cap,,0,0,0,,THE {\alpha&HFF&}ESSAY
+Dialogue: 0,0:01:07.85,0:01:08.39,Cap,,0,0,0,,THE ESSAY
+Dialogue: 0,0:01:08.50,0:01:08.84,Cap,,0,0,0,,THE {\alpha&HFF&}TOPIC {\alpha&HFF&}WAS {\alpha&HFF&}SOMETHING
+Dialogue: 0,0:01:08.84,0:01:09.11,Cap,,0,0,0,,THE TOPIC {\alpha&HFF&}WAS {\alpha&HFF&}SOMETHING
+Dialogue: 0,0:01:09.11,0:01:09.45,Cap,,0,0,0,,THE TOPIC WAS {\alpha&HFF&}SOMETHING
+Dialogue: 0,0:01:09.45,0:01:09.76,Cap,,0,0,0,,THE TOPIC WAS SOMETHING
+Dialogue: 0,0:01:09.75,0:01:09.94,Cap,,0,0,0,,HE {\alpha&HFF&}LOVED
+Dialogue: 0,0:01:09.94,0:01:10.60,Cap,,0,0,0,,HE LOVED
+Dialogue: 0,0:01:10.71,0:01:10.86,Cap,,0,0,0,,IT {\alpha&HFF&}WAS {\alpha&HFF&}ABOUT {\alpha&HFF&}HER
+Dialogue: 0,0:01:10.86,0:01:11.01,Cap,,0,0,0,,IT WAS {\alpha&HFF&}ABOUT {\alpha&HFF&}HER
+Dialogue: 0,0:01:11.01,0:01:11.32,Cap,,0,0,0,,IT WAS ABOUT {\alpha&HFF&}HER
+Dialogue: 0,0:01:11.32,0:01:11.52,Cap,,0,0,0,,IT WAS ABOUT HER
+Dialogue: 0,0:01:11.47,0:01:11.77,Cap,,0,0,0,,CHICKEN {\alpha&HFF&}CURRY
+Dialogue: 0,0:01:11.77,0:01:12.43,Cap,,0,0,0,,CHICKEN {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}CURRY{\r}
+Dialogue: 0,0:01:12.64,0:01:12.87,Cap,,0,0,0,,SHE {\alpha&HFF&}READ {\alpha&HFF&}IT {\alpha&HFF&}TWICE
+Dialogue: 0,0:01:12.87,0:01:13.14,Cap,,0,0,0,,SHE READ {\alpha&HFF&}IT {\alpha&HFF&}TWICE
+Dialogue: 0,0:01:13.14,0:01:13.37,Cap,,0,0,0,,SHE READ IT {\alpha&HFF&}TWICE
+Dialogue: 0,0:01:13.37,0:01:14.10,Cap,,0,0,0,,SHE READ IT TWICE
+Dialogue: 0,0:01:14.17,0:01:14.47,Cap,,0,0,0,,THEN {\alpha&HFF&}SHE {\alpha&HFF&}SERVED {\alpha&HFF&}HIM
+Dialogue: 0,0:01:14.47,0:01:14.70,Cap,,0,0,0,,THEN SHE {\alpha&HFF&}SERVED {\alpha&HFF&}HIM
+Dialogue: 0,0:01:14.70,0:01:14.93,Cap,,0,0,0,,THEN SHE SERVED {\alpha&HFF&}HIM
+Dialogue: 0,0:01:14.93,0:01:15.13,Cap,,0,0,0,,THEN SHE SERVED HIM
+Dialogue: 0,0:01:15.08,0:01:15.31,Cap,,0,0,0,,A {\alpha&HFF&}DOUBLE {\alpha&HFF&}PORTION
+Dialogue: 0,0:01:15.31,0:01:15.61,Cap,,0,0,0,,A DOUBLE {\alpha&HFF&}PORTION
+Dialogue: 0,0:01:15.61,0:01:16.31,Cap,,0,0,0,,A DOUBLE PORTION
+Dialogue: 0,0:01:16.38,0:01:16.68,Cap,,0,0,0,,TURNS {\alpha&HFF&}OUT {\alpha&HFF&}THE {\alpha&HFF&}CURRY
+Dialogue: 0,0:01:16.68,0:01:16.98,Cap,,0,0,0,,TURNS OUT {\alpha&HFF&}THE {\alpha&HFF&}CURRY
+Dialogue: 0,0:01:16.98,0:01:17.14,Cap,,0,0,0,,TURNS OUT THE {\alpha&HFF&}CURRY
+Dialogue: 0,0:01:17.14,0:01:17.49,Cap,,0,0,0,,TURNS OUT THE {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}CURRY{\r}
+Dialogue: 0,0:01:17.44,0:01:17.75,Cap,,0,0,0,,WASN'T {\alpha&HFF&}JUST {\alpha&HFF&}ON {\alpha&HFF&}THE
+Dialogue: 0,0:01:17.75,0:01:17.94,Cap,,0,0,0,,WASN'T JUST {\alpha&HFF&}ON {\alpha&HFF&}THE
+Dialogue: 0,0:01:17.94,0:01:18.05,Cap,,0,0,0,,WASN'T JUST ON {\alpha&HFF&}THE
+Dialogue: 0,0:01:18.05,0:01:18.25,Cap,,0,0,0,,WASN'T JUST ON THE
+Dialogue: 0,0:01:18.43,0:01:18.81,Cap,,0,0,0,,LINE {\alpha&HFF&}THE {\alpha&HFF&}CURRY {\alpha&HFF&}WAS
+Dialogue: 0,0:01:18.81,0:01:19.04,Cap,,0,0,0,,LINE THE {\alpha&HFF&}CURRY {\alpha&HFF&}WAS
+Dialogue: 0,0:01:19.04,0:01:19.50,Cap,,0,0,0,,LINE THE {\c&H3FD2FF&\fscx100\fscy100\t(0,120,\fscx115\fscy115)}CURRY{\r} {\alpha&HFF&}WAS
+Dialogue: 0,0:01:19.50,0:01:19.85,Cap,,0,0,0,,LINE THE {\c&H3FD2FF&}CURRY{\r} WAS
+Dialogue: 0,0:01:19.80,0:01:20.03,Cap,,0,0,0,,THE {\alpha&HFF&}ESSAY
+Dialogue: 0,0:01:20.03,0:01:20.76,Cap,,0,0,0,,THE ESSAY
+Dialogue: 0,0:01:20.77,0:01:21.61,Cap,,0,0,0,,FUCK {\alpha&HFF&}THIS {\alpha&HFF&}IS {\alpha&HFF&}SO
+Dialogue: 0,0:01:21.61,0:01:22.22,Cap,,0,0,0,,FUCK THIS {\alpha&HFF&}IS {\alpha&HFF&}SO
+Dialogue: 0,0:01:22.22,0:01:22.98,Cap,,0,0,0,,FUCK THIS IS {\alpha&HFF&}SO
+Dialogue: 0,0:01:22.98,0:01:23.56,Cap,,0,0,0,,FUCK THIS IS SO
+Dialogue: 0,0:01:23.59,0:01:24.62,Cap,,0,0,0,,GOOD
+Dialogue: 1,0:00:00.05,0:00:01.55,Title,,0,0,0,,{\fad(120,150)}UNDER 94 = NO CURRY
+Dialogue: 1,0:00:06.72,0:00:08.22,Title,,0,0,0,,{\fad(120,150)}100 POINT ESSAY, DUE FRIDAY
+Dialogue: 1,0:00:12.56,0:00:14.06,Title,,0,0,0,,{\fad(120,150)}TOPIC: SOMETHING YOU LOVE
+Dialogue: 1,0:00:20.80,0:00:22.30,Title,,0,0,0,,{\fad(120,150)}HIS MOM WAS VERY CLEAR
+Dialogue: 1,0:00:31.11,0:00:32.61,Title,,0,0,0,,{\fad(120,150)}THE PAGE: BLANK
+Dialogue: 1,0:00:43.80,0:00:45.30,Title,,0,0,0,,{\fad(120,150)}HIS FRIEND: "USE CARNILE"
+Dialogue: 1,0:01:00.56,0:01:02.06,Title,,0,0,0,,{\fad(120,150)}FRIDAY. THE GRADE COMES BACK
+Dialogue: 1,0:01:12.56,0:01:14.06,Title,,0,0,0,,{\fad(120,150)}THE CURRY WAS THE ESSAY.

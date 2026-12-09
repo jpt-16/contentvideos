@@ -1,0 +1,1678 @@
+{
+ "groups": [
+  {
+   "text": "IN VISHNU'S HOUSE THERE",
+   "start": 0.136,
+   "end": 1.235,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "IN",
+     "start": 0.136,
+     "end": 0.145,
+     "key": false
+    },
+    {
+     "w": "VISHNU'S",
+     "start": 0.221,
+     "end": 0.678,
+     "key": false
+    },
+    {
+     "w": "HOUSE",
+     "start": 0.83,
+     "end": 0.983,
+     "key": false
+    },
+    {
+     "w": "THERE",
+     "start": 1.059,
+     "end": 1.135,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "IS ONE RULE",
+   "start": 1.288,
+   "end": 2.53,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "IS",
+     "start": 1.288,
+     "end": 1.44,
+     "key": false
+    },
+    {
+     "w": "ONE",
+     "start": 1.516,
+     "end": 1.669,
+     "key": false
+    },
+    {
+     "w": "RULE",
+     "start": 1.745,
+     "end": 2.43,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "GET BELOW A 94",
+   "start": 2.507,
+   "end": 3.978,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "GET",
+     "start": 2.507,
+     "end": 2.659,
+     "key": false
+    },
+    {
+     "w": "BELOW",
+     "start": 2.773,
+     "end": 2.888,
+     "key": false
+    },
+    {
+     "w": "A",
+     "start": 2.926,
+     "end": 2.964,
+     "key": false
+    },
+    {
+     "w": "94",
+     "start": 3.04,
+     "end": 3.878,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "AND MAMA THROWS AWAY",
+   "start": 3.954,
+   "end": 5.121,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "AND",
+     "start": 3.954,
+     "end": 4.03,
+     "key": false
+    },
+    {
+     "w": "MAMA",
+     "start": 4.132,
+     "end": 4.335,
+     "key": false
+    },
+    {
+     "w": "THROWS",
+     "start": 4.45,
+     "end": 4.564,
+     "key": false
+    },
+    {
+     "w": "AWAY",
+     "start": 4.64,
+     "end": 5.021,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "ALL THE CURRY IN",
+   "start": 5.097,
+   "end": 5.807,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "ALL",
+     "start": 5.097,
+     "end": 5.25,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 5.326,
+     "end": 5.402,
+     "key": false
+    },
+    {
+     "w": "CURRY",
+     "start": 5.44,
+     "end": 5.63,
+     "key": true
+    },
+    {
+     "w": "IN",
+     "start": 5.669,
+     "end": 5.707,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THE HOUSE",
+   "start": 5.783,
+   "end": 6.569,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 5.783,
+     "end": 5.859,
+     "key": false
+    },
+    {
+     "w": "HOUSE",
+     "start": 6.05,
+     "end": 6.469,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "TODAY HIS TEACHER ANNOUNCED",
+   "start": 6.805,
+   "end": 7.84,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "TODAY",
+     "start": 6.805,
+     "end": 6.826,
+     "key": false
+    },
+    {
+     "w": "HIS",
+     "start": 6.902,
+     "end": 6.979,
+     "key": false
+    },
+    {
+     "w": "TEACHER",
+     "start": 7.055,
+     "end": 7.283,
+     "key": false
+    },
+    {
+     "w": "ANNOUNCED",
+     "start": 7.359,
+     "end": 7.74,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "A 100 POINT ESSAY",
+   "start": 7.969,
+   "end": 9.44,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "A",
+     "start": 7.969,
+     "end": 8.007,
+     "key": false
+    },
+    {
+     "w": "100",
+     "start": 8.045,
+     "end": 8.502,
+     "key": true
+    },
+    {
+     "w": "POINT",
+     "start": 8.617,
+     "end": 8.731,
+     "key": false
+    },
+    {
+     "w": "ESSAY",
+     "start": 8.807,
+     "end": 9.34,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "DUE FRIDAY",
+   "start": 9.417,
+   "end": 10.329,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "DUE",
+     "start": 9.417,
+     "end": 9.493,
+     "key": false
+    },
+    {
+     "w": "FRIDAY",
+     "start": 9.569,
+     "end": 10.229,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THE TOPIC",
+   "start": 10.28,
+   "end": 11.155,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 10.28,
+     "end": 10.331,
+     "key": false
+    },
+    {
+     "w": "TOPIC",
+     "start": 10.674,
+     "end": 11.055,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "SOMETHING YOU LOVE",
+   "start": 11.093,
+   "end": 12.412,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "SOMETHING",
+     "start": 11.093,
+     "end": 11.474,
+     "key": false
+    },
+    {
+     "w": "YOU",
+     "start": 11.55,
+     "end": 11.702,
+     "key": false
+    },
+    {
+     "w": "LOVE",
+     "start": 11.779,
+     "end": 12.312,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "VISHNU DID THE MATH",
+   "start": 12.648,
+   "end": 14.234,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "VISHNU",
+     "start": 12.648,
+     "end": 13.029,
+     "key": false
+    },
+    {
+     "w": "DID",
+     "start": 13.182,
+     "end": 13.334,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 13.41,
+     "end": 13.486,
+     "key": false
+    },
+    {
+     "w": "MATH",
+     "start": 13.677,
+     "end": 14.134,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "ANYTHING UNDER A 94",
+   "start": 14.401,
+   "end": 16.177,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "ANYTHING",
+     "start": 14.401,
+     "end": 14.782,
+     "key": false
+    },
+    {
+     "w": "UNDER",
+     "start": 14.858,
+     "end": 15.086,
+     "key": false
+    },
+    {
+     "w": "A",
+     "start": 15.124,
+     "end": 15.162,
+     "key": false
+    },
+    {
+     "w": "94",
+     "start": 15.239,
+     "end": 16.077,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "MEANT MAMA THROWS AWAY",
+   "start": 16.115,
+   "end": 17.548,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "MEANT",
+     "start": 16.115,
+     "end": 16.382,
+     "key": false
+    },
+    {
+     "w": "MAMA",
+     "start": 16.458,
+     "end": 16.762,
+     "key": false
+    },
+    {
+     "w": "THROWS",
+     "start": 16.877,
+     "end": 16.991,
+     "key": false
+    },
+    {
+     "w": "AWAY",
+     "start": 17.067,
+     "end": 17.448,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "EVERY BIT OF CURRY",
+   "start": 17.524,
+   "end": 18.539,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "EVERY",
+     "start": 17.524,
+     "end": 17.905,
+     "key": false
+    },
+    {
+     "w": "BIT",
+     "start": 17.982,
+     "end": 18.058,
+     "key": false
+    },
+    {
+     "w": "OF",
+     "start": 18.134,
+     "end": 18.21,
+     "key": false
+    },
+    {
+     "w": "CURRY",
+     "start": 18.286,
+     "end": 18.439,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "IN THE HOUSE",
+   "start": 18.515,
+   "end": 19.377,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "IN",
+     "start": 18.515,
+     "end": 18.591,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 18.629,
+     "end": 18.667,
+     "key": false
+    },
+    {
+     "w": "HOUSE",
+     "start": 18.743,
+     "end": 19.277,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "OH FUCK",
+   "start": 19.403,
+   "end": 20.646,
+   "speaker": "VISHNU",
+   "words": [
+    {
+     "w": "OH",
+     "start": 19.403,
+     "end": 19.746,
+     "key": false
+    },
+    {
+     "w": "FUCK",
+     "start": 19.86,
+     "end": 20.546,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "HIS MOTHER WAS VERY",
+   "start": 20.882,
+   "end": 22.354,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "HIS",
+     "start": 20.882,
+     "end": 21.111,
+     "key": false
+    },
+    {
+     "w": "MOTHER",
+     "start": 21.187,
+     "end": 21.568,
+     "key": false
+    },
+    {
+     "w": "WAS",
+     "start": 21.72,
+     "end": 21.873,
+     "key": false
+    },
+    {
+     "w": "VERY",
+     "start": 21.949,
+     "end": 22.254,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "CLEAR",
+   "start": 22.33,
+   "end": 22.887,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "CLEAR",
+     "start": 22.33,
+     "end": 22.787,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "94 OR HIGHER",
+   "start": 22.947,
+   "end": 24.484,
+   "speaker": "MAMA",
+   "words": [
+    {
+     "w": "94",
+     "start": 22.947,
+     "end": 23.577,
+     "key": true
+    },
+    {
+     "w": "OR",
+     "start": 23.666,
+     "end": 23.765,
+     "key": false
+    },
+    {
+     "w": "HIGHER",
+     "start": 23.854,
+     "end": 24.384,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "OR EVERY POT OF",
+   "start": 24.749,
+   "end": 25.745,
+   "speaker": "MAMA",
+   "words": [
+    {
+     "w": "OR",
+     "start": 24.749,
+     "end": 24.948,
+     "key": false
+    },
+    {
+     "w": "EVERY",
+     "start": 25.059,
+     "end": 25.269,
+     "key": false
+    },
+    {
+     "w": "POT",
+     "start": 25.314,
+     "end": 25.523,
+     "key": false
+    },
+    {
+     "w": "OF",
+     "start": 25.578,
+     "end": 25.645,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "CURRY IN THIS HOUSE",
+   "start": 25.734,
+   "end": 26.796,
+   "speaker": "MAMA",
+   "words": [
+    {
+     "w": "CURRY",
+     "start": 25.734,
+     "end": 25.998,
+     "key": true
+    },
+    {
+     "w": "IN",
+     "start": 26.032,
+     "end": 26.098,
+     "key": false
+    },
+    {
+     "w": "THIS",
+     "start": 26.142,
+     "end": 26.286,
+     "key": false
+    },
+    {
+     "w": "HOUSE",
+     "start": 26.341,
+     "end": 26.696,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "GOES IN THE TRASH",
+   "start": 26.739,
+   "end": 27.957,
+   "speaker": "MAMA",
+   "words": [
+    {
+     "w": "GOES",
+     "start": 26.739,
+     "end": 26.95,
+     "key": false
+    },
+    {
+     "w": "IN",
+     "start": 26.994,
+     "end": 27.06,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 27.104,
+     "end": 27.182,
+     "key": false
+    },
+    {
+     "w": "TRASH",
+     "start": 27.215,
+     "end": 27.857,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "VISHNU STARED AT THE",
+   "start": 31.193,
+   "end": 32.284,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "VISHNU",
+     "start": 31.193,
+     "end": 31.498,
+     "key": false
+    },
+    {
+     "w": "STARED",
+     "start": 31.574,
+     "end": 31.955,
+     "key": false
+    },
+    {
+     "w": "AT",
+     "start": 31.993,
+     "end": 32.031,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 32.107,
+     "end": 32.184,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "BLANK PAGE",
+   "start": 32.336,
+   "end": 33.198,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "BLANK",
+     "start": 32.336,
+     "end": 32.488,
+     "key": false
+    },
+    {
+     "w": "PAGE",
+     "start": 32.679,
+     "end": 33.098,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THE PAGE STARED BACK",
+   "start": 33.327,
+   "end": 35.027,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 33.327,
+     "end": 33.403,
+     "key": false
+    },
+    {
+     "w": "PAGE",
+     "start": 33.479,
+     "end": 33.784,
+     "key": false
+    },
+    {
+     "w": "STARED",
+     "start": 33.86,
+     "end": 34.165,
+     "key": false
+    },
+    {
+     "w": "BACK",
+     "start": 34.317,
+     "end": 34.927,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "ALL HE COULD THINK",
+   "start": 35.003,
+   "end": 35.788,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "ALL",
+     "start": 35.003,
+     "end": 35.155,
+     "key": false
+    },
+    {
+     "w": "HE",
+     "start": 35.231,
+     "end": 35.307,
+     "key": false
+    },
+    {
+     "w": "COULD",
+     "start": 35.384,
+     "end": 35.46,
+     "key": false
+    },
+    {
+     "w": "THINK",
+     "start": 35.536,
+     "end": 35.688,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "ABOUT WAS NAAN",
+   "start": 35.765,
+   "end": 37.16,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "ABOUT",
+     "start": 35.765,
+     "end": 36.069,
+     "key": false
+    },
+    {
+     "w": "WAS",
+     "start": 36.184,
+     "end": 36.298,
+     "key": false
+    },
+    {
+     "w": "NAAN",
+     "start": 36.374,
+     "end": 37.06,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "FUCK I'M SO FUCKED",
+   "start": 37.186,
+   "end": 39.648,
+   "speaker": "VISHNU",
+   "words": [
+    {
+     "w": "FUCK",
+     "start": 37.186,
+     "end": 37.72,
+     "key": false
+    },
+    {
+     "w": "I'M",
+     "start": 37.948,
+     "end": 38.253,
+     "key": false
+    },
+    {
+     "w": "SO",
+     "start": 38.329,
+     "end": 38.71,
+     "key": false
+    },
+    {
+     "w": "FUCKED",
+     "start": 38.862,
+     "end": 39.548,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "SO HE SEARCHED FOR",
+   "start": 43.884,
+   "end": 44.822,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "SO",
+     "start": 43.884,
+     "end": 44.037,
+     "key": false
+    },
+    {
+     "w": "HE",
+     "start": 44.151,
+     "end": 44.265,
+     "key": false
+    },
+    {
+     "w": "SEARCHED",
+     "start": 44.379,
+     "end": 44.57,
+     "key": false
+    },
+    {
+     "w": "FOR",
+     "start": 44.646,
+     "end": 44.722,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "HELP HIS FRIEND LEANED",
+   "start": 44.798,
+   "end": 46.422,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "HELP",
+     "start": 44.798,
+     "end": 45.332,
+     "key": false
+    },
+    {
+     "w": "HIS",
+     "start": 45.56,
+     "end": 45.713,
+     "key": false
+    },
+    {
+     "w": "FRIEND",
+     "start": 45.789,
+     "end": 46.018,
+     "key": false
+    },
+    {
+     "w": "LEANED",
+     "start": 46.094,
+     "end": 46.322,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "OVER",
+   "start": 46.398,
+   "end": 47.032,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "OVER",
+     "start": 46.398,
+     "end": 46.932,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "USE CARNILE",
+   "start": 47.092,
+   "end": 47.966,
+   "speaker": "ARJUN",
+   "words": [
+    {
+     "w": "USE",
+     "start": 47.092,
+     "end": 47.324,
+     "key": false
+    },
+    {
+     "w": "CARNILE",
+     "start": 47.358,
+     "end": 47.866,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "IT WON'T WRITE IT",
+   "start": 48.231,
+   "end": 49.094,
+   "speaker": "ARJUN",
+   "words": [
+    {
+     "w": "IT",
+     "start": 48.231,
+     "end": 48.363,
+     "key": false
+    },
+    {
+     "w": "WON'T",
+     "start": 48.408,
+     "end": 48.629,
+     "key": false
+    },
+    {
+     "w": "WRITE",
+     "start": 48.673,
+     "end": 48.894,
+     "key": false
+    },
+    {
+     "w": "IT",
+     "start": 48.927,
+     "end": 48.994,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "FOR YOU",
+   "start": 49.049,
+   "end": 49.559,
+   "speaker": "ARJUN",
+   "words": [
+    {
+     "w": "FOR",
+     "start": 49.049,
+     "end": 49.171,
+     "key": false
+    },
+    {
+     "w": "YOU",
+     "start": 49.237,
+     "end": 49.459,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "IT JUST ASKS YOU",
+   "start": 49.823,
+   "end": 50.807,
+   "speaker": "ARJUN",
+   "words": [
+    {
+     "w": "IT",
+     "start": 49.823,
+     "end": 49.944,
+     "key": false
+    },
+    {
+     "w": "JUST",
+     "start": 50.0,
+     "end": 50.155,
+     "key": false
+    },
+    {
+     "w": "ASKS",
+     "start": 50.222,
+     "end": 50.553,
+     "key": false
+    },
+    {
+     "w": "YOU",
+     "start": 50.608,
+     "end": 50.707,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "QUESTIONS",
+   "start": 50.774,
+   "end": 51.615,
+   "speaker": "ARJUN",
+   "words": [
+    {
+     "w": "QUESTIONS",
+     "start": 50.774,
+     "end": 51.515,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "THE FIRST QUESTION",
+   "start": 51.851,
+   "end": 53.17,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 51.851,
+     "end": 52.004,
+     "key": false
+    },
+    {
+     "w": "FIRST",
+     "start": 52.08,
+     "end": 52.308,
+     "key": false
+    },
+    {
+     "w": "QUESTION",
+     "start": 52.385,
+     "end": 53.07,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "WHAT'S SOMETHING YOU LOVE",
+   "start": 53.299,
+   "end": 54.961,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "WHAT'S",
+     "start": 53.299,
+     "end": 53.527,
+     "key": false
+    },
+    {
+     "w": "SOMETHING",
+     "start": 53.604,
+     "end": 53.908,
+     "key": false
+    },
+    {
+     "w": "YOU",
+     "start": 53.985,
+     "end": 54.137,
+     "key": false
+    },
+    {
+     "w": "LOVE",
+     "start": 54.213,
+     "end": 54.861,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "VISHNU THOUGHT ABOUT IT",
+   "start": 55.127,
+   "end": 56.523,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "VISHNU",
+     "start": 55.127,
+     "end": 55.432,
+     "key": false
+    },
+    {
+     "w": "THOUGHT",
+     "start": 55.508,
+     "end": 55.661,
+     "key": false
+    },
+    {
+     "w": "ABOUT",
+     "start": 55.737,
+     "end": 55.965,
+     "key": false
+    },
+    {
+     "w": "IT",
+     "start": 56.042,
+     "end": 56.423,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THEN HE STARTED TYPING",
+   "start": 56.651,
+   "end": 58.123,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THEN",
+     "start": 56.651,
+     "end": 56.804,
+     "key": false
+    },
+    {
+     "w": "HE",
+     "start": 56.956,
+     "end": 57.032,
+     "key": false
+    },
+    {
+     "w": "STARTED",
+     "start": 57.108,
+     "end": 57.413,
+     "key": false
+    },
+    {
+     "w": "TYPING",
+     "start": 57.604,
+     "end": 58.023,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "AND EVERY WORD WAS",
+   "start": 58.251,
+   "end": 59.799,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "AND",
+     "start": 58.251,
+     "end": 58.48,
+     "key": false
+    },
+    {
+     "w": "EVERY",
+     "start": 58.556,
+     "end": 58.861,
+     "key": false
+    },
+    {
+     "w": "WORD",
+     "start": 59.013,
+     "end": 59.47,
+     "key": false
+    },
+    {
+     "w": "WAS",
+     "start": 59.546,
+     "end": 59.699,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "HIS FRIDAY",
+   "start": 59.775,
+   "end": 61.506,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "HIS",
+     "start": 59.775,
+     "end": 60.308,
+     "key": false
+    },
+    {
+     "w": "FRIDAY",
+     "start": 60.644,
+     "end": 61.406,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THE ESSAY CAME BACK",
+   "start": 61.635,
+   "end": 63.335,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 61.635,
+     "end": 61.787,
+     "key": false
+    },
+    {
+     "w": "ESSAY",
+     "start": 61.863,
+     "end": 62.168,
+     "key": false
+    },
+    {
+     "w": "CAME",
+     "start": 62.244,
+     "end": 62.473,
+     "key": false
+    },
+    {
+     "w": "BACK",
+     "start": 62.625,
+     "end": 63.235,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "96",
+   "start": 63.311,
+   "end": 64.63,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "96",
+     "start": 63.311,
+     "end": 64.53,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "FUCK YEAH",
+   "start": 64.656,
+   "end": 66.051,
+   "speaker": "VISHNU",
+   "words": [
+    {
+     "w": "FUCK",
+     "start": 64.656,
+     "end": 64.961,
+     "key": false
+    },
+    {
+     "w": "YEAH",
+     "start": 65.037,
+     "end": 65.951,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "VISHNU HANDED HIS MOTHER",
+   "start": 66.287,
+   "end": 67.606,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "VISHNU",
+     "start": 66.287,
+     "end": 66.668,
+     "key": false
+    },
+    {
+     "w": "HANDED",
+     "start": 66.744,
+     "end": 67.049,
+     "key": false
+    },
+    {
+     "w": "HIS",
+     "start": 67.125,
+     "end": 67.201,
+     "key": false
+    },
+    {
+     "w": "MOTHER",
+     "start": 67.278,
+     "end": 67.506,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THE ESSAY",
+   "start": 67.582,
+   "end": 68.368,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 67.582,
+     "end": 67.659,
+     "key": false
+    },
+    {
+     "w": "ESSAY",
+     "start": 67.849,
+     "end": 68.268,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THE TOPIC WAS SOMETHING",
+   "start": 68.497,
+   "end": 69.74,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 68.497,
+     "end": 68.649,
+     "key": false
+    },
+    {
+     "w": "TOPIC",
+     "start": 68.84,
+     "end": 69.03,
+     "key": false
+    },
+    {
+     "w": "WAS",
+     "start": 69.106,
+     "end": 69.259,
+     "key": false
+    },
+    {
+     "w": "SOMETHING",
+     "start": 69.449,
+     "end": 69.64,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "HE LOVED",
+   "start": 69.754,
+   "end": 70.578,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "HE",
+     "start": 69.754,
+     "end": 69.868,
+     "key": false
+    },
+    {
+     "w": "LOVED",
+     "start": 69.944,
+     "end": 70.478,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "IT WAS ABOUT HER",
+   "start": 70.706,
+   "end": 71.492,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "IT",
+     "start": 70.706,
+     "end": 70.782,
+     "key": false
+    },
+    {
+     "w": "WAS",
+     "start": 70.859,
+     "end": 70.935,
+     "key": false
+    },
+    {
+     "w": "ABOUT",
+     "start": 71.011,
+     "end": 71.24,
+     "key": false
+    },
+    {
+     "w": "HER",
+     "start": 71.316,
+     "end": 71.392,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "CHICKEN CURRY",
+   "start": 71.468,
+   "end": 72.406,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "CHICKEN",
+     "start": 71.468,
+     "end": 71.697,
+     "key": false
+    },
+    {
+     "w": "CURRY",
+     "start": 71.773,
+     "end": 72.306,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "SHE READ IT TWICE",
+   "start": 72.642,
+   "end": 74.076,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "SHE",
+     "start": 72.642,
+     "end": 72.795,
+     "key": false
+    },
+    {
+     "w": "READ",
+     "start": 72.871,
+     "end": 73.023,
+     "key": false
+    },
+    {
+     "w": "IT",
+     "start": 73.137,
+     "end": 73.252,
+     "key": false
+    },
+    {
+     "w": "TWICE",
+     "start": 73.366,
+     "end": 73.976,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THEN SHE SERVED HIM",
+   "start": 74.166,
+   "end": 75.104,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THEN",
+     "start": 74.166,
+     "end": 74.395,
+     "key": false
+    },
+    {
+     "w": "SHE",
+     "start": 74.471,
+     "end": 74.623,
+     "key": false
+    },
+    {
+     "w": "SERVED",
+     "start": 74.699,
+     "end": 74.852,
+     "key": false
+    },
+    {
+     "w": "HIM",
+     "start": 74.928,
+     "end": 75.004,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "A DOUBLE PORTION",
+   "start": 75.08,
+   "end": 76.285,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "A",
+     "start": 75.08,
+     "end": 75.233,
+     "key": false
+    },
+    {
+     "w": "DOUBLE",
+     "start": 75.309,
+     "end": 75.537,
+     "key": false
+    },
+    {
+     "w": "PORTION",
+     "start": 75.614,
+     "end": 76.185,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "TURNS OUT THE CURRY",
+   "start": 76.376,
+   "end": 77.466,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "TURNS",
+     "start": 76.376,
+     "end": 76.642,
+     "key": false
+    },
+    {
+     "w": "OUT",
+     "start": 76.68,
+     "end": 76.909,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 76.985,
+     "end": 77.061,
+     "key": false
+    },
+    {
+     "w": "CURRY",
+     "start": 77.137,
+     "end": 77.366,
+     "key": true
+    }
+   ]
+  },
+  {
+   "text": "WASN'T JUST ON THE",
+   "start": 77.442,
+   "end": 78.228,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "WASN'T",
+     "start": 77.442,
+     "end": 77.671,
+     "key": false
+    },
+    {
+     "w": "JUST",
+     "start": 77.747,
+     "end": 77.899,
+     "key": false
+    },
+    {
+     "w": "ON",
+     "start": 77.937,
+     "end": 77.976,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 78.052,
+     "end": 78.128,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "LINE THE CURRY WAS",
+   "start": 78.433,
+   "end": 79.828,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "LINE",
+     "start": 78.433,
+     "end": 78.776,
+     "key": false
+    },
+    {
+     "w": "THE",
+     "start": 78.814,
+     "end": 78.966,
+     "key": false
+    },
+    {
+     "w": "CURRY",
+     "start": 79.042,
+     "end": 79.423,
+     "key": true
+    },
+    {
+     "w": "WAS",
+     "start": 79.499,
+     "end": 79.728,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "THE ESSAY",
+   "start": 79.804,
+   "end": 80.742,
+   "speaker": "NARRATOR",
+   "words": [
+    {
+     "w": "THE",
+     "start": 79.804,
+     "end": 79.956,
+     "key": false
+    },
+    {
+     "w": "ESSAY",
+     "start": 80.033,
+     "end": 80.642,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "FUCK THIS IS SO",
+   "start": 80.768,
+   "end": 83.535,
+   "speaker": "VISHNU",
+   "words": [
+    {
+     "w": "FUCK",
+     "start": 80.768,
+     "end": 81.416,
+     "key": false
+    },
+    {
+     "w": "THIS",
+     "start": 81.606,
+     "end": 81.911,
+     "key": false
+    },
+    {
+     "w": "IS",
+     "start": 82.216,
+     "end": 82.597,
+     "key": false
+    },
+    {
+     "w": "SO",
+     "start": 82.978,
+     "end": 83.435,
+     "key": false
+    }
+   ]
+  },
+  {
+   "text": "GOOD",
+   "start": 83.587,
+   "end": 84.602,
+   "speaker": "VISHNU",
+   "words": [
+    {
+     "w": "GOOD",
+     "start": 83.587,
+     "end": 84.502,
+     "key": false
+    }
+   ]
+  }
+ ],
+ "title_cards": {
+  "1": "UNDER 94 = NO CURRY",
+  "2": "100 POINT ESSAY, DUE FRIDAY",
+  "3": "TOPIC: SOMETHING YOU LOVE",
+  "4": "HIS MOM WAS VERY CLEAR",
+  "6": "THE PAGE: BLANK",
+  "8": "HIS FRIEND: \"USE CARNILE\"",
+  "10": "FRIDAY. THE GRADE COMES BACK",
+  "12": "THE CURRY WAS THE ESSAY."
+ }
+}

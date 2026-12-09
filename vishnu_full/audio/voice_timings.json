@@ -1,0 +1,1241 @@
+{
+ "estimated": false,
+ "lines": {
+  "s01_n": {
+   "id": "s01_n",
+   "shot": 1,
+   "speaker": "NARRATOR",
+   "text": "In Vishnu's house there is one rule: get below a ninety-four, and Mama throws away all the curry in the house.",
+   "file": "audio/voice/s01_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.151,
+   "dur": 6.374,
+   "start": 0.06,
+   "end": 6.469,
+   "words": [
+    {
+     "w": "IN",
+     "start": 0.136,
+     "end": 0.145
+    },
+    {
+     "w": "VISHNU'S",
+     "start": 0.221,
+     "end": 0.678
+    },
+    {
+     "w": "HOUSE",
+     "start": 0.83,
+     "end": 0.983
+    },
+    {
+     "w": "THERE",
+     "start": 1.059,
+     "end": 1.135
+    },
+    {
+     "w": "IS",
+     "start": 1.288,
+     "end": 1.44
+    },
+    {
+     "w": "ONE",
+     "start": 1.516,
+     "end": 1.669
+    },
+    {
+     "w": "RULE:",
+     "start": 1.745,
+     "end": 2.43
+    },
+    {
+     "w": "GET",
+     "start": 2.507,
+     "end": 2.659
+    },
+    {
+     "w": "BELOW",
+     "start": 2.773,
+     "end": 2.888
+    },
+    {
+     "w": "A",
+     "start": 2.926,
+     "end": 2.964
+    },
+    {
+     "w": "94,",
+     "start": 3.04,
+     "end": 3.878
+    },
+    {
+     "w": "AND",
+     "start": 3.954,
+     "end": 4.03
+    },
+    {
+     "w": "MAMA",
+     "start": 4.132,
+     "end": 4.335
+    },
+    {
+     "w": "THROWS",
+     "start": 4.45,
+     "end": 4.564
+    },
+    {
+     "w": "AWAY",
+     "start": 4.64,
+     "end": 5.021
+    },
+    {
+     "w": "ALL",
+     "start": 5.097,
+     "end": 5.25
+    },
+    {
+     "w": "THE",
+     "start": 5.326,
+     "end": 5.402
+    },
+    {
+     "w": "CURRY",
+     "start": 5.44,
+     "end": 5.63
+    },
+    {
+     "w": "IN",
+     "start": 5.669,
+     "end": 5.707
+    },
+    {
+     "w": "THE",
+     "start": 5.783,
+     "end": 5.859
+    },
+    {
+     "w": "HOUSE.",
+     "start": 6.05,
+     "end": 6.469
+    }
+   ]
+  },
+  "s02_n": {
+   "id": "s02_n",
+   "shot": 2,
+   "speaker": "NARRATOR",
+   "text": "Today his teacher announced a one hundred point essay, due Friday. The topic: something you love.",
+   "file": "audio/voice/s02_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.298,
+   "dur": 5.538,
+   "start": 0.06,
+   "end": 5.643,
+   "words": [
+    {
+     "w": "TODAY",
+     "start": 0.136,
+     "end": 0.157
+    },
+    {
+     "w": "HIS",
+     "start": 0.233,
+     "end": 0.31
+    },
+    {
+     "w": "TEACHER",
+     "start": 0.386,
+     "end": 0.614
+    },
+    {
+     "w": "ANNOUNCED",
+     "start": 0.69,
+     "end": 1.071
+    },
+    {
+     "w": "A",
+     "start": 1.3,
+     "end": 1.338
+    },
+    {
+     "w": "100",
+     "start": 1.376,
+     "end": 1.833
+    },
+    {
+     "w": "POINT",
+     "start": 1.948,
+     "end": 2.062
+    },
+    {
+     "w": "ESSAY,",
+     "start": 2.138,
+     "end": 2.671
+    },
+    {
+     "w": "DUE",
+     "start": 2.748,
+     "end": 2.824
+    },
+    {
+     "w": "FRIDAY.",
+     "start": 2.9,
+     "end": 3.56
+    },
+    {
+     "w": "THE",
+     "start": 3.611,
+     "end": 3.662
+    },
+    {
+     "w": "TOPIC:",
+     "start": 4.005,
+     "end": 4.386
+    },
+    {
+     "w": "SOMETHING",
+     "start": 4.424,
+     "end": 4.805
+    },
+    {
+     "w": "YOU",
+     "start": 4.881,
+     "end": 5.033
+    },
+    {
+     "w": "LOVE.",
+     "start": 5.11,
+     "end": 5.643
+    }
+   ]
+  },
+  "s03_n": {
+   "id": "s03_n",
+   "shot": 3,
+   "speaker": "NARRATOR",
+   "text": "Vishnu did the math. Anything under a ninety-four meant Mama throws away every bit of curry in the house.",
+   "file": "audio/voice/s03_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.16,
+   "dur": 6.664,
+   "start": 0.06,
+   "end": 6.765,
+   "words": [
+    {
+     "w": "VISHNU",
+     "start": 0.136,
+     "end": 0.517
+    },
+    {
+     "w": "DID",
+     "start": 0.67,
+     "end": 0.822
+    },
+    {
+     "w": "THE",
+     "start": 0.898,
+     "end": 0.974
+    },
+    {
+     "w": "MATH.",
+     "start": 1.165,
+     "end": 1.622
+    },
+    {
+     "w": "ANYTHING",
+     "start": 1.889,
+     "end": 2.27
+    },
+    {
+     "w": "UNDER",
+     "start": 2.346,
+     "end": 2.574
+    },
+    {
+     "w": "A",
+     "start": 2.612,
+     "end": 2.65
+    },
+    {
+     "w": "94",
+     "start": 2.727,
+     "end": 3.565
+    },
+    {
+     "w": "MEANT",
+     "start": 3.603,
+     "end": 3.87
+    },
+    {
+     "w": "MAMA",
+     "start": 3.946,
+     "end": 4.25
+    },
+    {
+     "w": "THROWS",
+     "start": 4.365,
+     "end": 4.479
+    },
+    {
+     "w": "AWAY",
+     "start": 4.555,
+     "end": 4.936
+    },
+    {
+     "w": "EVERY",
+     "start": 5.012,
+     "end": 5.393
+    },
+    {
+     "w": "BIT",
+     "start": 5.47,
+     "end": 5.546
+    },
+    {
+     "w": "OF",
+     "start": 5.622,
+     "end": 5.698
+    },
+    {
+     "w": "CURRY",
+     "start": 5.774,
+     "end": 5.927
+    },
+    {
+     "w": "IN",
+     "start": 6.003,
+     "end": 6.079
+    },
+    {
+     "w": "THE",
+     "start": 6.117,
+     "end": 6.155
+    },
+    {
+     "w": "HOUSE.",
+     "start": 6.231,
+     "end": 6.765
+    }
+   ]
+  },
+  "s03_v": {
+   "id": "s03_v",
+   "shot": 3,
+   "speaker": "VISHNU",
+   "text": "Oh, fuck.",
+   "file": "audio/voice/s03_v.mp3",
+   "speed": 1.05,
+   "voice_id": "dAuRQBHDxe62y6tH8IBb",
+   "voice_name": "Rohan/Rutik - Energetic & Young",
+   "trim": 0.48,
+   "dur": 1.259,
+   "start": 6.815,
+   "end": 8.034,
+   "words": [
+    {
+     "w": "OH,",
+     "start": 6.891,
+     "end": 7.234
+    },
+    {
+     "w": "FUCK.",
+     "start": 7.348,
+     "end": 8.034
+    }
+   ]
+  },
+  "s04_n": {
+   "id": "s04_n",
+   "shot": 4,
+   "speaker": "NARRATOR",
+   "text": "His mother was very clear.",
+   "file": "audio/voice/s04_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.0,
+   "dur": 2.164,
+   "start": 0.06,
+   "end": 2.041,
+   "words": [
+    {
+     "w": "HIS",
+     "start": 0.136,
+     "end": 0.365
+    },
+    {
+     "w": "MOTHER",
+     "start": 0.441,
+     "end": 0.822
+    },
+    {
+     "w": "WAS",
+     "start": 0.974,
+     "end": 1.127
+    },
+    {
+     "w": "VERY",
+     "start": 1.203,
+     "end": 1.508
+    },
+    {
+     "w": "CLEAR.",
+     "start": 1.584,
+     "end": 2.041
+    }
+   ]
+  },
+  "s04_m": {
+   "id": "s04_m",
+   "shot": 4,
+   "speaker": "MAMA",
+   "text": "Ninety-four or higher, or every pot of curry in this house goes in the trash.",
+   "file": "audio/voice/s04_m.mp3",
+   "speed": 1.05,
+   "voice_id": "QCzL5yD6UcwZgNMhRj6G",
+   "voice_name": "Jyothi - Warm, Clear Indian English",
+   "trim": 0.0,
+   "dur": 4.951,
+   "start": 2.201,
+   "end": 7.111,
+   "words": [
+    {
+     "w": "94",
+     "start": 2.201,
+     "end": 2.831
+    },
+    {
+     "w": "OR",
+     "start": 2.92,
+     "end": 3.019
+    },
+    {
+     "w": "HIGHER,",
+     "start": 3.108,
+     "end": 3.638
+    },
+    {
+     "w": "OR",
+     "start": 4.003,
+     "end": 4.202
+    },
+    {
+     "w": "EVERY",
+     "start": 4.313,
+     "end": 4.523
+    },
+    {
+     "w": "POT",
+     "start": 4.568,
+     "end": 4.777
+    },
+    {
+     "w": "OF",
+     "start": 4.832,
+     "end": 4.899
+    },
+    {
+     "w": "CURRY",
+     "start": 4.988,
+     "end": 5.252
+    },
+    {
+     "w": "IN",
+     "start": 5.286,
+     "end": 5.352
+    },
+    {
+     "w": "THIS",
+     "start": 5.396,
+     "end": 5.54
+    },
+    {
+     "w": "HOUSE",
+     "start": 5.595,
+     "end": 5.95
+    },
+    {
+     "w": "GOES",
+     "start": 5.993,
+     "end": 6.204
+    },
+    {
+     "w": "IN",
+     "start": 6.248,
+     "end": 6.314
+    },
+    {
+     "w": "THE",
+     "start": 6.358,
+     "end": 6.436
+    },
+    {
+     "w": "TRASH.",
+     "start": 6.469,
+     "end": 7.111
+    }
+   ]
+  },
+  "s06_n": {
+   "id": "s06_n",
+   "shot": 6,
+   "speaker": "NARRATOR",
+   "text": "Vishnu stared at the blank page. The page stared back. All he could think about was naan.",
+   "file": "audio/voice/s06_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.08,
+   "dur": 5.895,
+   "start": 0.06,
+   "end": 6.003,
+   "words": [
+    {
+     "w": "VISHNU",
+     "start": 0.136,
+     "end": 0.441
+    },
+    {
+     "w": "STARED",
+     "start": 0.517,
+     "end": 0.898
+    },
+    {
+     "w": "AT",
+     "start": 0.936,
+     "end": 0.974
+    },
+    {
+     "w": "THE",
+     "start": 1.05,
+     "end": 1.127
+    },
+    {
+     "w": "BLANK",
+     "start": 1.279,
+     "end": 1.431
+    },
+    {
+     "w": "PAGE.",
+     "start": 1.622,
+     "end": 2.041
+    },
+    {
+     "w": "THE",
+     "start": 2.27,
+     "end": 2.346
+    },
+    {
+     "w": "PAGE",
+     "start": 2.422,
+     "end": 2.727
+    },
+    {
+     "w": "STARED",
+     "start": 2.803,
+     "end": 3.108
+    },
+    {
+     "w": "BACK.",
+     "start": 3.26,
+     "end": 3.87
+    },
+    {
+     "w": "ALL",
+     "start": 3.946,
+     "end": 4.098
+    },
+    {
+     "w": "HE",
+     "start": 4.174,
+     "end": 4.25
+    },
+    {
+     "w": "COULD",
+     "start": 4.327,
+     "end": 4.403
+    },
+    {
+     "w": "THINK",
+     "start": 4.479,
+     "end": 4.631
+    },
+    {
+     "w": "ABOUT",
+     "start": 4.708,
+     "end": 5.012
+    },
+    {
+     "w": "WAS",
+     "start": 5.127,
+     "end": 5.241
+    },
+    {
+     "w": "NAAN.",
+     "start": 5.317,
+     "end": 6.003
+    }
+   ]
+  },
+  "s06_v": {
+   "id": "s06_v",
+   "shot": 6,
+   "speaker": "VISHNU",
+   "text": "Fuck. I'm so fucked.",
+   "file": "audio/voice/s06_v.mp3",
+   "speed": 1.05,
+   "voice_id": "dAuRQBHDxe62y6tH8IBb",
+   "voice_name": "Rohan/Rutik - Energetic & Young",
+   "trim": 0.24,
+   "dur": 2.483,
+   "start": 6.053,
+   "end": 8.491,
+   "words": [
+    {
+     "w": "FUCK.",
+     "start": 6.129,
+     "end": 6.663
+    },
+    {
+     "w": "I'M",
+     "start": 6.891,
+     "end": 7.196
+    },
+    {
+     "w": "SO",
+     "start": 7.272,
+     "end": 7.653
+    },
+    {
+     "w": "FUCKED.",
+     "start": 7.805,
+     "end": 8.491
+    }
+   ]
+  },
+  "s08_n": {
+   "id": "s08_n",
+   "shot": 8,
+   "speaker": "NARRATOR",
+   "text": "So he searched for help. His friend leaned over.",
+   "file": "audio/voice/s08_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.32,
+   "dur": 3.079,
+   "start": 0.06,
+   "end": 3.184,
+   "words": [
+    {
+     "w": "SO",
+     "start": 0.136,
+     "end": 0.289
+    },
+    {
+     "w": "HE",
+     "start": 0.403,
+     "end": 0.517
+    },
+    {
+     "w": "SEARCHED",
+     "start": 0.631,
+     "end": 0.822
+    },
+    {
+     "w": "FOR",
+     "start": 0.898,
+     "end": 0.974
+    },
+    {
+     "w": "HELP.",
+     "start": 1.05,
+     "end": 1.584
+    },
+    {
+     "w": "HIS",
+     "start": 1.812,
+     "end": 1.965
+    },
+    {
+     "w": "FRIEND",
+     "start": 2.041,
+     "end": 2.27
+    },
+    {
+     "w": "LEANED",
+     "start": 2.346,
+     "end": 2.574
+    },
+    {
+     "w": "OVER.",
+     "start": 2.65,
+     "end": 3.184
+    }
+   ]
+  },
+  "s08_a": {
+   "id": "s08_a",
+   "shot": 8,
+   "speaker": "ARJUN",
+   "text": "Use Carnile. It won't write it for you. It just asks you questions.",
+   "file": "audio/voice/s08_a.mp3",
+   "speed": 1.05,
+   "voice_id": "WnqpigFkjCBYOKILKQaa",
+   "voice_name": "Shivam - A Young Indian Accent",
+   "trim": 0.0,
+   "dur": 4.453,
+   "start": 3.344,
+   "end": 7.767,
+   "words": [
+    {
+     "w": "USE",
+     "start": 3.344,
+     "end": 3.576
+    },
+    {
+     "w": "CARNILE.",
+     "start": 3.61,
+     "end": 4.118
+    },
+    {
+     "w": "IT",
+     "start": 4.483,
+     "end": 4.615
+    },
+    {
+     "w": "WON'T",
+     "start": 4.66,
+     "end": 4.881
+    },
+    {
+     "w": "WRITE",
+     "start": 4.925,
+     "end": 5.146
+    },
+    {
+     "w": "IT",
+     "start": 5.179,
+     "end": 5.246
+    },
+    {
+     "w": "FOR",
+     "start": 5.301,
+     "end": 5.423
+    },
+    {
+     "w": "YOU.",
+     "start": 5.489,
+     "end": 5.711
+    },
+    {
+     "w": "IT",
+     "start": 6.075,
+     "end": 6.196
+    },
+    {
+     "w": "JUST",
+     "start": 6.252,
+     "end": 6.407
+    },
+    {
+     "w": "ASKS",
+     "start": 6.474,
+     "end": 6.805
+    },
+    {
+     "w": "YOU",
+     "start": 6.86,
+     "end": 6.959
+    },
+    {
+     "w": "QUESTIONS.",
+     "start": 7.026,
+     "end": 7.767
+    }
+   ]
+  },
+  "s09_n": {
+   "id": "s09_n",
+   "shot": 9,
+   "speaker": "NARRATOR",
+   "text": "The first question: what's something you love? Vishnu thought about it. Then he started typing. And every word was his.",
+   "file": "audio/voice/s09_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.01,
+   "dur": 8.474,
+   "start": 0.06,
+   "end": 8.593,
+   "words": [
+    {
+     "w": "THE",
+     "start": 0.136,
+     "end": 0.289
+    },
+    {
+     "w": "FIRST",
+     "start": 0.365,
+     "end": 0.593
+    },
+    {
+     "w": "QUESTION:",
+     "start": 0.67,
+     "end": 1.355
+    },
+    {
+     "w": "WHAT'S",
+     "start": 1.584,
+     "end": 1.812
+    },
+    {
+     "w": "SOMETHING",
+     "start": 1.889,
+     "end": 2.193
+    },
+    {
+     "w": "YOU",
+     "start": 2.27,
+     "end": 2.422
+    },
+    {
+     "w": "LOVE?",
+     "start": 2.498,
+     "end": 3.146
+    },
+    {
+     "w": "VISHNU",
+     "start": 3.412,
+     "end": 3.717
+    },
+    {
+     "w": "THOUGHT",
+     "start": 3.793,
+     "end": 3.946
+    },
+    {
+     "w": "ABOUT",
+     "start": 4.022,
+     "end": 4.25
+    },
+    {
+     "w": "IT.",
+     "start": 4.327,
+     "end": 4.708
+    },
+    {
+     "w": "THEN",
+     "start": 4.936,
+     "end": 5.089
+    },
+    {
+     "w": "HE",
+     "start": 5.241,
+     "end": 5.317
+    },
+    {
+     "w": "STARTED",
+     "start": 5.393,
+     "end": 5.698
+    },
+    {
+     "w": "TYPING.",
+     "start": 5.889,
+     "end": 6.308
+    },
+    {
+     "w": "AND",
+     "start": 6.536,
+     "end": 6.765
+    },
+    {
+     "w": "EVERY",
+     "start": 6.841,
+     "end": 7.146
+    },
+    {
+     "w": "WORD",
+     "start": 7.298,
+     "end": 7.755
+    },
+    {
+     "w": "WAS",
+     "start": 7.831,
+     "end": 7.984
+    },
+    {
+     "w": "HIS.",
+     "start": 8.06,
+     "end": 8.593
+    }
+   ]
+  },
+  "s10_n": {
+   "id": "s10_n",
+   "shot": 10,
+   "speaker": "NARRATOR",
+   "text": "Friday. The essay came back. Ninety-six.",
+   "file": "audio/voice/s10_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.16,
+   "dur": 3.928,
+   "start": 0.06,
+   "end": 4.022,
+   "words": [
+    {
+     "w": "FRIDAY.",
+     "start": 0.136,
+     "end": 0.898
+    },
+    {
+     "w": "THE",
+     "start": 1.127,
+     "end": 1.279
+    },
+    {
+     "w": "ESSAY",
+     "start": 1.355,
+     "end": 1.66
+    },
+    {
+     "w": "CAME",
+     "start": 1.736,
+     "end": 1.965
+    },
+    {
+     "w": "BACK.",
+     "start": 2.117,
+     "end": 2.727
+    },
+    {
+     "w": "96.",
+     "start": 2.803,
+     "end": 4.022
+    }
+   ]
+  },
+  "s10_v": {
+   "id": "s10_v",
+   "shot": 10,
+   "speaker": "VISHNU",
+   "text": "Fuck yeah!",
+   "file": "audio/voice/s10_v.mp3",
+   "speed": 1.05,
+   "voice_id": "dAuRQBHDxe62y6tH8IBb",
+   "voice_name": "Rohan/Rutik - Energetic & Young",
+   "trim": 0.16,
+   "dur": 1.415,
+   "start": 4.072,
+   "end": 5.443,
+   "words": [
+    {
+     "w": "FUCK",
+     "start": 4.148,
+     "end": 4.453
+    },
+    {
+     "w": "YEAH!",
+     "start": 4.529,
+     "end": 5.443
+    }
+   ]
+  },
+  "s11_n": {
+   "id": "s11_n",
+   "shot": 11,
+   "speaker": "NARRATOR",
+   "text": "Vishnu handed his mother the essay. The topic was something he loved. It was about her chicken curry.",
+   "file": "audio/voice/s11_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.08,
+   "dur": 6.044,
+   "start": 0.06,
+   "end": 6.155,
+   "words": [
+    {
+     "w": "VISHNU",
+     "start": 0.136,
+     "end": 0.517
+    },
+    {
+     "w": "HANDED",
+     "start": 0.593,
+     "end": 0.898
+    },
+    {
+     "w": "HIS",
+     "start": 0.974,
+     "end": 1.05
+    },
+    {
+     "w": "MOTHER",
+     "start": 1.127,
+     "end": 1.355
+    },
+    {
+     "w": "THE",
+     "start": 1.431,
+     "end": 1.508
+    },
+    {
+     "w": "ESSAY.",
+     "start": 1.698,
+     "end": 2.117
+    },
+    {
+     "w": "THE",
+     "start": 2.346,
+     "end": 2.498
+    },
+    {
+     "w": "TOPIC",
+     "start": 2.689,
+     "end": 2.879
+    },
+    {
+     "w": "WAS",
+     "start": 2.955,
+     "end": 3.108
+    },
+    {
+     "w": "SOMETHING",
+     "start": 3.298,
+     "end": 3.489
+    },
+    {
+     "w": "HE",
+     "start": 3.603,
+     "end": 3.717
+    },
+    {
+     "w": "LOVED.",
+     "start": 3.793,
+     "end": 4.327
+    },
+    {
+     "w": "IT",
+     "start": 4.555,
+     "end": 4.631
+    },
+    {
+     "w": "WAS",
+     "start": 4.708,
+     "end": 4.784
+    },
+    {
+     "w": "ABOUT",
+     "start": 4.86,
+     "end": 5.089
+    },
+    {
+     "w": "HER",
+     "start": 5.165,
+     "end": 5.241
+    },
+    {
+     "w": "CHICKEN",
+     "start": 5.317,
+     "end": 5.546
+    },
+    {
+     "w": "CURRY.",
+     "start": 5.622,
+     "end": 6.155
+    }
+   ]
+  },
+  "s12_n": {
+   "id": "s12_n",
+   "shot": 12,
+   "speaker": "NARRATOR",
+   "text": "She read it twice. Then she served him a double portion. Turns out the curry wasn't just on the line. The curry was the essay.",
+   "file": "audio/voice/s12_n.mp3",
+   "speed": 1.05,
+   "voice_id": "vxQ7rMGzpcpx92JgtzKr",
+   "voice_name": "Jatin - Vibrant StoryTeller",
+   "trim": 0.16,
+   "dur": 8.033,
+   "start": 0.06,
+   "end": 8.136,
+   "words": [
+    {
+     "w": "SHE",
+     "start": 0.136,
+     "end": 0.289
+    },
+    {
+     "w": "READ",
+     "start": 0.365,
+     "end": 0.517
+    },
+    {
+     "w": "IT",
+     "start": 0.631,
+     "end": 0.746
+    },
+    {
+     "w": "TWICE.",
+     "start": 0.86,
+     "end": 1.47
+    },
+    {
+     "w": "THEN",
+     "start": 1.66,
+     "end": 1.889
+    },
+    {
+     "w": "SHE",
+     "start": 1.965,
+     "end": 2.117
+    },
+    {
+     "w": "SERVED",
+     "start": 2.193,
+     "end": 2.346
+    },
+    {
+     "w": "HIM",
+     "start": 2.422,
+     "end": 2.498
+    },
+    {
+     "w": "A",
+     "start": 2.574,
+     "end": 2.727
+    },
+    {
+     "w": "DOUBLE",
+     "start": 2.803,
+     "end": 3.031
+    },
+    {
+     "w": "PORTION.",
+     "start": 3.108,
+     "end": 3.679
+    },
+    {
+     "w": "TURNS",
+     "start": 3.87,
+     "end": 4.136
+    },
+    {
+     "w": "OUT",
+     "start": 4.174,
+     "end": 4.403
+    },
+    {
+     "w": "THE",
+     "start": 4.479,
+     "end": 4.555
+    },
+    {
+     "w": "CURRY",
+     "start": 4.631,
+     "end": 4.86
+    },
+    {
+     "w": "WASN'T",
+     "start": 4.936,
+     "end": 5.165
+    },
+    {
+     "w": "JUST",
+     "start": 5.241,
+     "end": 5.393
+    },
+    {
+     "w": "ON",
+     "start": 5.431,
+     "end": 5.47
+    },
+    {
+     "w": "THE",
+     "start": 5.546,
+     "end": 5.622
+    },
+    {
+     "w": "LINE.",
+     "start": 5.927,
+     "end": 6.27
+    },
+    {
+     "w": "THE",
+     "start": 6.308,
+     "end": 6.46
+    },
+    {
+     "w": "CURRY",
+     "start": 6.536,
+     "end": 6.917
+    },
+    {
+     "w": "WAS",
+     "start": 6.993,
+     "end": 7.222
+    },
+    {
+     "w": "THE",
+     "start": 7.298,
+     "end": 7.45
+    },
+    {
+     "w": "ESSAY.",
+     "start": 7.527,
+     "end": 8.136
+    }
+   ]
+  },
+  "s12_v": {
+   "id": "s12_v",
+   "shot": 12,
+   "speaker": "VISHNU",
+   "text": "Fuck, this is so good.",
+   "file": "audio/voice/s12_v.mp3",
+   "speed": 1.05,
+   "voice_id": "dAuRQBHDxe62y6tH8IBb",
+   "voice_name": "Rohan/Rutik - Energetic & Young",
+   "trim": 1.76,
+   "dur": 3.847,
+   "start": 8.186,
+   "end": 11.996,
+   "words": [
+    {
+     "w": "FUCK,",
+     "start": 8.262,
+     "end": 8.91
+    },
+    {
+     "w": "THIS",
+     "start": 9.1,
+     "end": 9.405
+    },
+    {
+     "w": "IS",
+     "start": 9.71,
+     "end": 10.091
+    },
+    {
+     "w": "SO",
+     "start": 10.472,
+     "end": 10.929
+    },
+    {
+     "w": "GOOD.",
+     "start": 11.081,
+     "end": 11.996
+    }
+   ]
+  }
+ }
+}
