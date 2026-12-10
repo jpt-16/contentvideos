@@ -16,7 +16,7 @@ NOTES / HONESTY
 FOLDERS
  keyframes/  stills          audio/voice, voice_track.wav, voice_timings.json   audio/sfx + sfx_cues.json
  captions/   ass, srt, json  src/  kf.py (Blender), shared/, textures.py, build_*.py   textures/  generated PNGs
- SCRIPT.md, shot_list.csv, render_all.sh
+ SCRIPT.md, shot_list.csv, render_all.sh, AGENT_INSTRUCTIONS.md (paste to the rendering agent)
 
 RE-RENDER STILLS
  sh render_all.sh          (Blender in PATH, or: pip install bpy and run src/kf.py with that python: python src/kf.py -- all out 1.0)
