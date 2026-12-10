@@ -1,0 +1,16 @@
+{"note":"Cue = shot (see shot_list.csv). Times are approximate offsets inside the shot; adjust to taste.",
+"cues":[
+{"shot":1,"sfx":"room_whirr","word":"WHIRRR"},
+{"shot":2,"sfx":"phone_vibrate","word":""},{"shot":2,"sfx":"boom","word":"BOOM"},
+{"shot":3,"sfx":"marker_squeak","word":"SQUEEEAK"},
+{"shot":4,"sfx":"chomp","word":"CHOMP"},{"shot":4,"sfx":"gulp","word":"GULP"},
+{"shot":5,"sfx":"glug","word":"GLUG GLUG"},{"shot":5,"sfx":"balloon_creak","word":"CREEEAK"},
+{"shot":6,"sfx":"crash","word":"CRASH!"},{"shot":6,"sfx":"mug_drop","word":""},
+{"shot":7,"sfx":"keyboard_typing","word":""},
+{"shot":8,"sfx":"keyboard_typing","word":""},{"shot":8,"sfx":"fire_whoosh","word":"FWOOM!"},
+{"shot":9,"sfx":"whoosh_3","word":"WHOOOSH"},{"shot":9,"sfx":"sonic_boom","word":"BOOM"},
+{"shot":10,"sfx":"paper_slide","word":""},{"shot":10,"sfx":"tear_plink","word":""},
+{"shot":11,"sfx":"ding","word":""},{"shot":11,"sfx":"confetti","word":""},{"shot":11,"sfx":"cheer","word":""},{"shot":11,"sfx":"joy_scream","word":""},{"shot":11,"sfx":"boom","word":"BOOM"}],
+"cut_whooshes":["whoosh_1","whoosh_2","whoosh_3"],
+"unused_but_provided":["hungover_groan","printer"],
+"end_tag":"BARELY PASSING"}

@@ -47,14 +47,34 @@ def build_person(name='Brian', spec=None, origin=(0, 0, 0), yaw=0):
     blob((0, 0, 1.50), (0.30, 0.30, 0.34), skin, sub=2, parent=P)
     for s in (-1, 1): blob((s*0.152, 0.005, 1.49), (0.04, 0.05, 0.075), skin2, sub=1, parent=P)
     blob((0, -0.152, 1.47), (0.05, 0.05, 0.06), skin2, sub=1, parent=P)
+    ey = sp.get('eyes', 'normal'); bs = sp.get('brow_s', 1.0)
     for s in (-1, 1):
-        blob((s*0.065, -0.135, 1.53), (0.07, 0.03, 0.075), white, sub=1, parent=P)
-        blob((s*0.065, -0.150, 1.53), (0.034, 0.02, 0.04), dark, sub=1, parent=P)
-        box((s*0.068, -0.140, 1.595), (0.085, 0.02, 0.018), brow, rot=(0, 0, s*-6), parent=P)
-    xs = [-0.066 + i*0.022 for i in range(7)]
-    for i in range(6):
-        x0, x1 = xs[i], xs[i+1]; z0 = 1.372 + 7*x0*x0; z1 = 1.372 + 7*x1*x1
-        box(((x0+x1)/2, -0.1475, (z0+z1)/2), (0.026, 0.015, 0.014), dark, rot=(0, -math.degrees(math.atan2(z1-z0, x1-x0)), 0), parent=P)
+        if ey == 'pop':   # eyes on springs
+            for i in range(5): box((s*0.065, -0.14 - i*0.018, 1.53), (0.035 - i*0.003, 0.012, 0.035 - i*0.003), dark, parent=P)
+            blob((s*0.065, -0.245, 1.53), (0.15, 0.13, 0.15), white, sub=2, parent=P); blob((s*0.065, -0.318, 1.53), (0.05, 0.03, 0.06), dark, sub=1, parent=P)
+        else:
+            sz = 1.0 if ey != 'wide' else 1.35
+            blob((s*0.065, -0.135, 1.53), (0.07*sz, 0.03, 0.075*sz), white, sub=1, parent=P)
+            ox, oz = ((-0.016*s, 0.014) if ey == 'roll' and s < 0 else (0.016*s*-1 if ey == 'roll' else 0, -0.014 if ey == 'roll' else 0))
+            blob((s*0.065 + ox, -0.150, 1.53 + oz), (0.034, 0.02, 0.04), dark, sub=1, parent=P)
+        box((s*0.068, -0.140, 1.595 + sp.get('brow_up', 0)), (0.085*bs, 0.02, 0.018*bs), brow, rot=(0, 0, s*sp.get('brow_rot', -6)), parent=P)
+    mo = sp.get('mouth', 'smile')
+    if mo == 'smile':
+        xs = [-0.066 + i*0.022 for i in range(7)]
+        for i in range(6):
+            x0, x1 = xs[i], xs[i+1]; z0 = 1.372 + 7*x0*x0; z1 = 1.372 + 7*x1*x1
+            box(((x0+x1)/2, -0.1475, (z0+z1)/2), (0.026, 0.015, 0.014), dark, rot=(0, -math.degrees(math.atan2(z1-z0, x1-x0)), 0), parent=P)
+    elif mo in ('open', 'wide'):
+        w_, h_ = (0.07, 0.07) if mo == 'open' else (0.10, 0.12)
+        blob((0, -0.146, 1.385 - (0.0 if mo == 'open' else 0.02)), (w_, 0.03, h_), M('mouth', '#5a1620', .6), sub=1, parent=P)
+    elif mo == 'flat':
+        box((0, -0.1475, 1.382), (0.07, 0.015, 0.014), dark, parent=P)
+    elif mo == 'frown':
+        xs = [-0.066 + i*0.022 for i in range(7)]
+        for i in range(6):
+            x0, x1 = xs[i], xs[i+1]; z0 = 1.372 - 5*x0*x0; z1 = 1.372 - 5*x1*x1
+            box(((x0+x1)/2, -0.1475, (z0+z1)/2), (0.026, 0.015, 0.014), dark, rot=(0, -math.degrees(math.atan2(z1-z0, x1-x0)), 0), parent=P)
+    if sp.get('mustache'): box((0, -0.152, 1.425), (0.11, 0.02, 0.03), M('must', sp['mustache']), parent=P)
     bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, location=(0, 0.012, 1.59)); h = bpy.context.object
     h.scale = (0.164, 0.168, 0.125); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     bm = bmesh.new(); bm.from_mesh(h.data); bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z < 0.0], context='VERTS'); bm.to_mesh(h.data); bm.free()
@@ -64,11 +84,13 @@ def build_person(name='Brian', spec=None, origin=(0, 0, 0), yaw=0):
             box((x, -0.142, 1.645 - abs(x)*0.1), (0.072, 0.03, 0.06 + (0.012 if i % 2 else 0)), hair, rot=(10, 0, 0), parent=P)
         for s_ in (-1, 1): box((s_*0.152, 0.01, 1.585), (0.03, 0.17, 0.12), hair, parent=P)
         box((0, 0.145, 1.56), (0.29, 0.03, 0.17), hair, parent=P); box((0.04, -0.01, 1.72), (0.035, 0.05, 0.06), hair, rot=(0, 0, 28), parent=P)
-    else:  # short / ponytail: side + back blocks, small fringe
+    elif sp['style'] == 'bald': pass
+    else:  # short / ponytail / bun: side + back blocks, small fringe
         for s_ in (-1, 1): box((s_*0.152, 0.01, 1.58), (0.03, 0.17, 0.11), hair, parent=P)
         box((0, 0.145, 1.54), (0.29, 0.03, 0.20), hair, parent=P)
         box((0, -0.15, 1.65), (0.26, 0.03, 0.045), hair, parent=P)
         if sp['style'] == 'ponytail': box((0, 0.20, 1.50), (0.07, 0.07, 0.26), hair, rot=(15, 0, 0), parent=P)
+        if sp['style'] == 'bun': blob((0, 0.10, 1.74), (0.15, 0.15, 0.13), hair, sub=2, parent=P)
     if sp['glasses']:
         for s in (-1, 1):
             bpy.ops.mesh.primitive_torus_add(major_radius=0.038, minor_radius=0.006, major_segments=8, minor_segments=4, location=(s*0.065, -0.162, 1.525), rotation=(math.pi/2, 0, 0))
