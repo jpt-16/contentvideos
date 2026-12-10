@@ -1,671 +1,671 @@
 {
- "tempo": 1.0733,
+ "tempo": 1.085,
  "total": 45.0,
  "lines": [
   {
    "line": 1,
    "start": 0.0,
-   "end": 2.978,
+   "end": 2.872,
    "words": [
     {
      "text": "You're",
      "start": 0.0,
-     "end": 0.224
+     "end": 0.221
     },
     {
      "text": "so",
-     "start": 0.298,
-     "end": 0.522
+     "start": 0.295,
+     "end": 0.516
     },
     {
      "text": "fucking",
-     "start": 0.578,
-     "end": 0.876
+     "start": 0.571,
+     "end": 0.866
     },
     {
      "text": "hungover",
-     "start": 0.95,
-     "end": 1.472
+     "start": 0.94,
+     "end": 1.456
     },
     {
      "text": "the",
-     "start": 1.547,
-     "end": 1.696
+     "start": 1.53,
+     "end": 1.677
     },
     {
      "text": "room",
-     "start": 1.752,
-     "end": 1.975
+     "start": 1.733,
+     "end": 1.954
     },
     {
      "text": "is",
-     "start": 2.05,
-     "end": 2.199
+     "start": 2.028,
+     "end": 2.175
     },
     {
      "text": "spinning.",
-     "start": 2.273,
-     "end": 2.944
+     "start": 2.249,
+     "end": 2.839
     }
    ]
   },
   {
    "line": 2,
-   "start": 2.978,
-   "end": 8.484,
+   "start": 2.872,
+   "end": 8.317,
    "words": [
     {
      "text": "Then",
-     "start": 2.978,
-     "end": 3.201
+     "start": 2.872,
+     "end": 3.093
     },
     {
      "text": "your",
-     "start": 3.276,
-     "end": 3.425
+     "start": 3.167,
+     "end": 3.241
     },
     {
      "text": "phone",
-     "start": 3.499,
-     "end": 3.723
+     "start": 3.314,
+     "end": 3.535
     },
     {
      "text": "buzzes.",
-     "start": 3.835,
-     "end": 4.394
+     "start": 3.609,
+     "end": 4.273
     },
     {
      "text": "Barelypassingbrian",
-     "start": 4.45,
-     "end": 5.419
+     "start": 4.328,
+     "end": 5.36
     },
     {
      "text": "just",
-     "start": 5.493,
-     "end": 5.568
+     "start": 5.434,
+     "end": 5.508
     },
     {
      "text": "got",
-     "start": 5.642,
-     "end": 5.717
+     "start": 5.582,
+     "end": 5.655
     },
     {
      "text": "a",
-     "start": 5.791,
-     "end": 5.866
+     "start": 5.729,
+     "end": 5.803
     },
     {
      "text": "fucking",
-     "start": 5.94,
-     "end": 6.238
+     "start": 5.877,
+     "end": 6.171
     },
     {
      "text": "3",
-     "start": 6.294,
-     "end": 6.518
+     "start": 6.227,
+     "end": 6.448
     },
     {
      "text": "percent",
-     "start": 6.574,
-     "end": 7.021
+     "start": 6.522,
+     "end": 6.964
     },
     {
      "text": "on",
-     "start": 7.096,
-     "end": 7.17
+     "start": 7.001,
+     "end": 7.038
     },
     {
      "text": "his",
-     "start": 7.226,
-     "end": 7.338
+     "start": 7.093,
+     "end": 7.204
     },
     {
      "text": "fucking",
-     "start": 7.394,
-     "end": 7.692
+     "start": 7.259,
+     "end": 7.554
     },
     {
      "text": "essay.",
-     "start": 7.766,
-     "end": 8.512
+     "start": 7.628,
+     "end": 8.365
     }
    ]
   },
   {
    "line": 3,
-   "start": 8.484,
-   "end": 11.699,
+   "start": 8.317,
+   "end": 11.309,
    "words": [
     {
      "text": "So",
-     "start": 8.484,
-     "end": 8.708
+     "start": 8.317,
+     "end": 8.538
     },
     {
      "text": "barelypassingbrian",
-     "start": 8.764,
-     "end": 9.882
+     "start": 8.593,
+     "end": 9.699
     },
     {
      "text": "fixes",
-     "start": 9.938,
-     "end": 10.236
+     "start": 9.755,
+     "end": 10.05
     },
     {
      "text": "it.",
-     "start": 10.311,
-     "end": 10.646
+     "start": 10.123,
+     "end": 10.345
     },
     {
      "text": "With",
-     "start": 10.702,
-     "end": 10.851
+     "start": 10.4,
+     "end": 10.547
     },
     {
      "text": "a",
-     "start": 10.888,
-     "end": 10.925
+     "start": 10.584,
+     "end": 10.621
     },
     {
      "text": "Sharpie.",
-     "start": 10.981,
-     "end": 11.727
+     "start": 10.695,
+     "end": 11.358
     }
    ]
   },
   {
    "line": 4,
-   "start": 11.699,
-   "end": 15.332,
+   "start": 11.309,
+   "end": 15.21,
    "words": [
     {
      "text": "The",
-     "start": 11.699,
-     "end": 11.774
+     "start": 11.309,
+     "end": 11.456
     },
     {
      "text": "teacher",
-     "start": 11.848,
-     "end": 12.147
+     "start": 11.53,
+     "end": 11.825
     },
     {
      "text": "notices.",
-     "start": 12.221,
-     "end": 12.892
+     "start": 11.899,
+     "end": 12.562
     },
     {
      "text": "So",
-     "start": 12.948,
-     "end": 13.171
+     "start": 12.618,
+     "end": 12.839
     },
     {
      "text": "barelypassingbrian",
-     "start": 13.227,
-     "end": 14.271
+     "start": 12.894,
+     "end": 14.148
     },
     {
      "text": "eats",
-     "start": 14.327,
-     "end": 14.55
+     "start": 14.221,
+     "end": 14.442
     },
     {
      "text": "the",
-     "start": 14.588,
-     "end": 14.625
+     "start": 14.479,
+     "end": 14.516
     },
     {
      "text": "paper.",
-     "start": 14.699,
-     "end": 15.37
+     "start": 14.59,
+     "end": 15.254
     }
    ]
   },
   {
    "line": 5,
-   "start": 15.332,
-   "end": 18.693,
+   "start": 15.21,
+   "end": 18.757,
    "words": [
     {
      "text": "To",
-     "start": 15.332,
-     "end": 15.481
+     "start": 15.21,
+     "end": 15.357
     },
     {
      "text": "dissolve",
-     "start": 15.556,
-     "end": 15.854
+     "start": 15.394,
+     "end": 15.8
     },
     {
      "text": "the",
-     "start": 15.891,
-     "end": 15.928
+     "start": 15.837,
+     "end": 15.874
     },
     {
      "text": "evidence,",
-     "start": 16.003,
-     "end": 16.674
+     "start": 15.929,
+     "end": 16.592
     },
     {
      "text": "he",
-     "start": 16.748,
-     "end": 16.823
+     "start": 16.666,
+     "end": 16.74
     },
     {
      "text": "drinks",
-     "start": 16.86,
-     "end": 17.121
+     "start": 16.777,
+     "end": 17.035
     },
     {
      "text": "a",
-     "start": 17.158,
-     "end": 17.195
+     "start": 17.072,
+     "end": 17.109
     },
     {
      "text": "gallon",
-     "start": 17.251,
-     "end": 17.55
+     "start": 17.164,
+     "end": 17.459
     },
     {
      "text": "of",
-     "start": 17.624,
-     "end": 17.699
+     "start": 17.533,
+     "end": 17.68
     },
     {
      "text": "orange",
-     "start": 17.773,
-     "end": 18.071
+     "start": 17.754,
+     "end": 18.049
     },
     {
      "text": "juice.",
-     "start": 18.146,
-     "end": 18.742
+     "start": 18.122,
+     "end": 18.786
     }
    ]
   },
   {
    "line": 6,
-   "start": 18.693,
-   "end": 21.817,
+   "start": 18.757,
+   "end": 21.972,
    "words": [
     {
      "text": "He",
-     "start": 18.693,
-     "end": 18.842
+     "start": 18.757,
+     "end": 18.979
     },
     {
      "text": "floats",
-     "start": 18.917,
-     "end": 19.215
+     "start": 19.034,
+     "end": 19.255
     },
     {
      "text": "through",
-     "start": 19.29,
-     "end": 19.364
+     "start": 19.329,
+     "end": 19.403
     },
     {
      "text": "the",
-     "start": 19.401,
-     "end": 19.439
+     "start": 19.439,
+     "end": 19.476
     },
     {
      "text": "ceiling",
-     "start": 19.495,
-     "end": 19.867
+     "start": 19.532,
+     "end": 19.9
     },
     {
      "text": "straight",
-     "start": 19.923,
-     "end": 20.296
+     "start": 19.956,
+     "end": 20.398
     },
     {
      "text": "into",
-     "start": 20.37,
-     "end": 20.52
+     "start": 20.472,
+     "end": 20.619
     },
     {
      "text": "the",
-     "start": 20.594,
-     "end": 20.631
+     "start": 20.693,
+     "end": 20.767
     },
     {
      "text": "principal's",
-     "start": 20.669,
-     "end": 21.116
+     "start": 20.84,
+     "end": 21.283
     },
     {
      "text": "office.",
-     "start": 21.19,
-     "end": 21.861
+     "start": 21.357,
+     "end": 22.02
     }
    ]
   },
   {
    "line": 7,
-   "start": 21.817,
-   "end": 28.503,
+   "start": 21.972,
+   "end": 28.581,
    "words": [
     {
      "text": "The",
-     "start": 21.817,
-     "end": 21.892
+     "start": 21.972,
+     "end": 22.046
     },
     {
      "text": "principal",
-     "start": 21.966,
-     "end": 22.339
+     "start": 22.119,
+     "end": 22.488
     },
     {
      "text": "says",
-     "start": 22.413,
-     "end": 22.637
+     "start": 22.562,
+     "end": 22.857
     },
     {
      "text": "write",
-     "start": 22.693,
-     "end": 22.842
+     "start": 22.912,
+     "end": 23.06
     },
     {
      "text": "it",
-     "start": 22.879,
-     "end": 22.916
+     "start": 23.133,
+     "end": 23.207
     },
     {
      "text": "again.",
-     "start": 22.991,
-     "end": 23.587
+     "start": 23.262,
+     "end": 23.668
     },
     {
      "text": "So",
-     "start": 23.643,
-     "end": 23.867
+     "start": 23.723,
+     "end": 23.944
     },
     {
      "text": "barelypassingbrian",
-     "start": 23.923,
-     "end": 24.966
+     "start": 24.0,
+     "end": 25.032
     },
     {
      "text": "opens",
-     "start": 25.041,
-     "end": 25.339
+     "start": 25.087,
+     "end": 25.272
     },
     {
      "text": "Carnile.",
-     "start": 25.413,
-     "end": 26.084
+     "start": 25.345,
+     "end": 26.009
     },
     {
      "text": "What's",
-     "start": 26.14,
-     "end": 26.289
+     "start": 26.064,
+     "end": 26.285
     },
     {
      "text": "something",
-     "start": 26.345,
-     "end": 26.494
+     "start": 26.341,
+     "end": 26.488
     },
     {
      "text": "you",
-     "start": 26.569,
-     "end": 26.792
+     "start": 26.544,
+     "end": 26.654
     },
     {
      "text": "actually",
-     "start": 26.848,
-     "end": 27.072
+     "start": 26.728,
+     "end": 27.097
     },
     {
      "text": "know",
-     "start": 27.146,
-     "end": 27.221
+     "start": 27.17,
+     "end": 27.244
     },
     {
      "text": "about?",
-     "start": 27.295,
-     "end": 27.668
+     "start": 27.318,
+     "end": 27.686
     },
     {
      "text": "Sandwiches.",
-     "start": 27.724,
-     "end": 28.544
+     "start": 27.742,
+     "end": 28.627
     }
    ]
   },
   {
    "line": 8,
-   "start": 28.503,
-   "end": 33.876,
+   "start": 28.581,
+   "end": 33.916,
    "words": [
     {
      "text": "So",
-     "start": 28.503,
-     "end": 28.726
+     "start": 28.581,
+     "end": 28.803
     },
     {
      "text": "barelypassingbrian",
-     "start": 28.782,
-     "end": 29.975
+     "start": 28.858,
+     "end": 30.111
     },
     {
      "text": "writes",
-     "start": 30.049,
-     "end": 30.347
+     "start": 30.167,
+     "end": 30.351
     },
     {
      "text": "five",
-     "start": 30.403,
-     "end": 30.701
+     "start": 30.425,
+     "end": 30.72
     },
     {
      "text": "pages",
-     "start": 30.776,
-     "end": 31.223
+     "start": 30.775,
+     "end": 31.144
     },
     {
      "text": "about",
-     "start": 31.335,
-     "end": 31.447
+     "start": 31.199,
+     "end": 31.31
     },
     {
      "text": "a",
-     "start": 31.484,
-     "end": 31.521
+     "start": 31.383,
+     "end": 31.457
     },
     {
      "text": "sandwich.",
-     "start": 31.596,
-     "end": 32.304
+     "start": 31.512,
+     "end": 32.25
     },
     {
      "text": "His",
      "start": 32.36,
-     "end": 32.509
+     "end": 32.471
     },
     {
      "text": "keyboard",
-     "start": 32.583,
-     "end": 32.956
+     "start": 32.545,
+     "end": 32.913
     },
     {
      "text": "catches",
-     "start": 33.012,
-     "end": 33.198
+     "start": 32.969,
+     "end": 33.227
     },
     {
      "text": "fire.",
-     "start": 33.254,
-     "end": 33.925
+     "start": 33.3,
+     "end": 33.964
     }
    ]
   },
   {
    "line": 9,
-   "start": 33.876,
-   "end": 37.839,
+   "start": 33.916,
+   "end": 37.817,
    "words": [
     {
      "text": "He",
-     "start": 33.876,
-     "end": 34.026
+     "start": 33.916,
+     "end": 34.063
     },
     {
      "text": "turns",
-     "start": 34.1,
-     "end": 34.349
+     "start": 34.119,
+     "end": 34.291
     },
     {
      "text": "it",
-     "start": 34.373,
-     "end": 34.398
+     "start": 34.315,
+     "end": 34.34
     },
     {
      "text": "in",
-     "start": 34.473,
-     "end": 34.622
+     "start": 34.414,
+     "end": 34.561
     },
     {
      "text": "at",
-     "start": 34.696,
-     "end": 34.771
+     "start": 34.635,
+     "end": 34.708
     },
     {
      "text": "the",
-     "start": 34.808,
-     "end": 34.845
+     "start": 34.782,
+     "end": 34.856
     },
     {
      "text": "speed",
-     "start": 34.901,
-     "end": 35.199
+     "start": 34.911,
+     "end": 35.206
     },
     {
      "text": "of",
-     "start": 35.237,
-     "end": 35.274
+     "start": 35.243,
+     "end": 35.28
     },
     {
      "text": "sound.",
-     "start": 35.33,
-     "end": 35.926
+     "start": 35.335,
+     "end": 35.925
     },
     {
      "text": "The",
-     "start": 35.982,
-     "end": 36.057
+     "start": 35.98,
+     "end": 36.054
     },
     {
      "text": "teacher's",
-     "start": 36.131,
-     "end": 36.504
+     "start": 36.128,
+     "end": 36.497
     },
     {
      "text": "hair",
-     "start": 36.56,
-     "end": 36.709
+     "start": 36.552,
+     "end": 36.699
     },
     {
      "text": "blows",
-     "start": 36.765,
-     "end": 37.137
+     "start": 36.773,
+     "end": 37.142
     },
     {
      "text": "back.",
-     "start": 37.212,
-     "end": 37.883
+     "start": 37.197,
+     "end": 37.861
     }
    ]
   },
   {
    "line": 10,
-   "start": 37.839,
-   "end": 41.347,
+   "start": 37.817,
+   "end": 41.187,
    "words": [
     {
      "text": "She",
-     "start": 37.839,
-     "end": 37.988
+     "start": 37.817,
+     "end": 38.038
     },
     {
      "text": "reads",
-     "start": 38.062,
-     "end": 38.211
+     "start": 38.112,
+     "end": 38.333
     },
     {
      "text": "it",
-     "start": 38.286,
-     "end": 38.36
+     "start": 38.407,
+     "end": 38.481
     },
     {
      "text": "twice.",
-     "start": 38.435,
-     "end": 39.143
+     "start": 38.554,
+     "end": 39.07
     },
     {
      "text": "A",
-     "start": 39.199,
-     "end": 39.273
+     "start": 39.126,
+     "end": 39.199
     },
     {
      "text": "single",
-     "start": 39.348,
-     "end": 39.646
+     "start": 39.255,
+     "end": 39.55
     },
     {
      "text": "tear.",
-     "start": 39.721,
-     "end": 40.354
+     "start": 39.623,
+     "end": 40.14
     },
     {
      "text": "She",
-     "start": 40.41,
-     "end": 40.559
+     "start": 40.195,
+     "end": 40.342
     },
     {
      "text": "stands",
-     "start": 40.634,
-     "end": 40.932
+     "start": 40.416,
+     "end": 40.711
     },
     {
      "text": "up.",
-     "start": 41.006,
-     "end": 41.379
+     "start": 40.785,
+     "end": 41.227
     }
    ]
   },
   {
    "line": 11,
-   "start": 41.347,
+   "start": 41.187,
    "end": 45.0,
    "words": [
     {
      "text": "Sixty-one.",
-     "start": 41.347,
-     "end": 42.092
+     "start": 41.187,
+     "end": 42.182
     },
     {
      "text": "Barelypassingbrian",
-     "start": 42.148,
-     "end": 43.341
+     "start": 42.237,
+     "end": 43.417
     },
     {
      "text": "is",
-     "start": 43.415,
-     "end": 43.49
+     "start": 43.491,
+     "end": 43.564
     },
     {
      "text": "a",
-     "start": 43.564,
-     "end": 43.714
+     "start": 43.62,
+     "end": 43.73
     },
     {
      "text": "fucking",
-     "start": 43.788,
-     "end": 44.086
+     "start": 43.804,
+     "end": 44.099
     },
     {
      "text": "genius.",
-     "start": 44.142,
-     "end": 45.037
+     "start": 44.154,
+     "end": 45.039
     }
    ]
   }

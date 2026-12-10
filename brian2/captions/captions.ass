@@ -10,54 +10,54 @@ Style: Cap,Inter ExtraBold,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,
 
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
-Dialogue: 0,0:00:00.00,0:00:00.95,Cap,,0,0,0,,YOU'RE SO FUCKING
-Dialogue: 0,0:00:00.95,0:00:02.05,Cap,,0,0,0,,HUNGOVER THE ROOM
-Dialogue: 0,0:00:02.05,0:00:02.98,Cap,,0,0,0,,IS SPINNING
-Dialogue: 0,0:00:02.98,0:00:03.83,Cap,,0,0,0,,THEN YOUR PHONE
-Dialogue: 0,0:00:03.83,0:00:04.45,Cap,,0,0,0,,BUZZES
-Dialogue: 0,0:00:04.45,0:00:05.49,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
-Dialogue: 0,0:00:05.49,0:00:05.94,Cap,,0,0,0,,JUST GOT A
-Dialogue: 0,0:00:05.94,0:00:07.10,Cap,,0,0,0,,FUCKING {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}3{\c&HFFFFFF&} {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}PERCENT{\c&HFFFFFF&}
-Dialogue: 0,0:00:07.10,0:00:07.77,Cap,,0,0,0,,ON HIS FUCKING
-Dialogue: 0,0:00:07.77,0:00:08.48,Cap,,0,0,0,,ESSAY
-Dialogue: 0,0:00:08.48,0:00:09.94,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
-Dialogue: 0,0:00:09.94,0:00:10.70,Cap,,0,0,0,,FIXES IT
-Dialogue: 0,0:00:10.70,0:00:11.70,Cap,,0,0,0,,WITH A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SHARPIE{\c&HFFFFFF&}
-Dialogue: 0,0:00:11.70,0:00:12.95,Cap,,0,0,0,,THE TEACHER NOTICES
-Dialogue: 0,0:00:12.95,0:00:14.33,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
-Dialogue: 0,0:00:14.33,0:00:15.33,Cap,,0,0,0,,EATS THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}PAPER{\c&HFFFFFF&}
-Dialogue: 0,0:00:15.33,0:00:16.00,Cap,,0,0,0,,TO DISSOLVE THE
-Dialogue: 0,0:00:16.00,0:00:16.75,Cap,,0,0,0,,EVIDENCE
-Dialogue: 0,0:00:16.75,0:00:17.25,Cap,,0,0,0,,HE DRINKS A
-Dialogue: 0,0:00:17.25,0:00:18.15,Cap,,0,0,0,,GALLON OF {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ORANGE{\c&HFFFFFF&}
-Dialogue: 0,0:00:18.15,0:00:18.69,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}JUICE{\c&HFFFFFF&}
-Dialogue: 0,0:00:18.69,0:00:19.40,Cap,,0,0,0,,HE FLOATS THROUGH
-Dialogue: 0,0:00:19.40,0:00:20.37,Cap,,0,0,0,,THE CEILING STRAIGHT
-Dialogue: 0,0:00:20.37,0:00:21.19,Cap,,0,0,0,,INTO THE PRINCIPAL'S
-Dialogue: 0,0:00:21.19,0:00:21.82,Cap,,0,0,0,,OFFICE
-Dialogue: 0,0:00:21.82,0:00:22.69,Cap,,0,0,0,,THE PRINCIPAL SAYS
-Dialogue: 0,0:00:22.69,0:00:23.64,Cap,,0,0,0,,WRITE IT AGAIN
-Dialogue: 0,0:00:23.64,0:00:25.04,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
-Dialogue: 0,0:00:25.04,0:00:26.14,Cap,,0,0,0,,OPENS {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}CARNILE{\c&HFFFFFF&}
-Dialogue: 0,0:00:26.14,0:00:26.57,Cap,,0,0,0,,WHAT'S SOMETHING
-Dialogue: 0,0:00:26.57,0:00:27.30,Cap,,0,0,0,,YOU ACTUALLY KNOW
-Dialogue: 0,0:00:27.30,0:00:27.72,Cap,,0,0,0,,ABOUT?
-Dialogue: 0,0:00:27.72,0:00:28.50,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SANDWICHES{\c&HFFFFFF&}
-Dialogue: 0,0:00:28.50,0:00:30.05,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
-Dialogue: 0,0:00:30.05,0:00:31.34,Cap,,0,0,0,,WRITES FIVE PAGES
-Dialogue: 0,0:00:31.34,0:00:32.36,Cap,,0,0,0,,ABOUT A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SANDWICH{\c&HFFFFFF&}
-Dialogue: 0,0:00:32.36,0:00:33.25,Cap,,0,0,0,,HIS KEYBOARD CATCHES
-Dialogue: 0,0:00:33.25,0:00:33.88,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FIRE{\c&HFFFFFF&}
-Dialogue: 0,0:00:33.88,0:00:34.47,Cap,,0,0,0,,HE TURNS IT
-Dialogue: 0,0:00:34.47,0:00:34.90,Cap,,0,0,0,,IN AT THE
-Dialogue: 0,0:00:34.90,0:00:35.98,Cap,,0,0,0,,SPEED OF SOUND
+Dialogue: 0,0:00:00.00,0:00:00.94,Cap,,0,0,0,,YOU'RE SO FUCKING
+Dialogue: 0,0:00:00.94,0:00:02.03,Cap,,0,0,0,,HUNGOVER THE ROOM
+Dialogue: 0,0:00:02.03,0:00:02.87,Cap,,0,0,0,,IS SPINNING
+Dialogue: 0,0:00:02.87,0:00:03.61,Cap,,0,0,0,,THEN YOUR PHONE
+Dialogue: 0,0:00:03.61,0:00:04.33,Cap,,0,0,0,,BUZZES
+Dialogue: 0,0:00:04.33,0:00:05.43,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.43,0:00:05.88,Cap,,0,0,0,,JUST GOT A
+Dialogue: 0,0:00:05.88,0:00:07.00,Cap,,0,0,0,,FUCKING {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}3{\c&HFFFFFF&} {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}PERCENT{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.00,0:00:07.63,Cap,,0,0,0,,ON HIS FUCKING
+Dialogue: 0,0:00:07.63,0:00:08.32,Cap,,0,0,0,,ESSAY
+Dialogue: 0,0:00:08.32,0:00:09.76,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.76,0:00:10.40,Cap,,0,0,0,,FIXES IT
+Dialogue: 0,0:00:10.40,0:00:11.31,Cap,,0,0,0,,WITH A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SHARPIE{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.31,0:00:12.62,Cap,,0,0,0,,THE TEACHER NOTICES
+Dialogue: 0,0:00:12.62,0:00:14.22,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.22,0:00:15.21,Cap,,0,0,0,,EATS THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}PAPER{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.21,0:00:15.93,Cap,,0,0,0,,TO DISSOLVE THE
+Dialogue: 0,0:00:15.93,0:00:16.67,Cap,,0,0,0,,EVIDENCE
+Dialogue: 0,0:00:16.67,0:00:17.16,Cap,,0,0,0,,HE DRINKS A
+Dialogue: 0,0:00:17.16,0:00:18.12,Cap,,0,0,0,,GALLON OF {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ORANGE{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.12,0:00:18.76,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}JUICE{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.76,0:00:19.44,Cap,,0,0,0,,HE FLOATS THROUGH
+Dialogue: 0,0:00:19.44,0:00:20.47,Cap,,0,0,0,,THE CEILING STRAIGHT
+Dialogue: 0,0:00:20.47,0:00:21.36,Cap,,0,0,0,,INTO THE PRINCIPAL'S
+Dialogue: 0,0:00:21.36,0:00:21.97,Cap,,0,0,0,,OFFICE
+Dialogue: 0,0:00:21.97,0:00:22.91,Cap,,0,0,0,,THE PRINCIPAL SAYS
+Dialogue: 0,0:00:22.91,0:00:23.72,Cap,,0,0,0,,WRITE IT AGAIN
+Dialogue: 0,0:00:23.72,0:00:25.09,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.09,0:00:26.06,Cap,,0,0,0,,OPENS {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}CARNILE{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.06,0:00:26.54,Cap,,0,0,0,,WHAT'S SOMETHING
+Dialogue: 0,0:00:26.54,0:00:27.32,Cap,,0,0,0,,YOU ACTUALLY KNOW
+Dialogue: 0,0:00:27.32,0:00:27.74,Cap,,0,0,0,,ABOUT?
+Dialogue: 0,0:00:27.74,0:00:28.58,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SANDWICHES{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.58,0:00:30.17,Cap,,0,0,0,,SO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.17,0:00:31.20,Cap,,0,0,0,,WRITES FIVE PAGES
+Dialogue: 0,0:00:31.20,0:00:32.36,Cap,,0,0,0,,ABOUT A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SANDWICH{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.36,0:00:33.30,Cap,,0,0,0,,HIS KEYBOARD CATCHES
+Dialogue: 0,0:00:33.30,0:00:33.92,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FIRE{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.92,0:00:34.41,Cap,,0,0,0,,HE TURNS IT
+Dialogue: 0,0:00:34.41,0:00:34.91,Cap,,0,0,0,,IN AT THE
+Dialogue: 0,0:00:34.91,0:00:35.98,Cap,,0,0,0,,SPEED OF SOUND
 Dialogue: 0,0:00:35.98,0:00:36.77,Cap,,0,0,0,,THE TEACHER'S HAIR
-Dialogue: 0,0:00:36.77,0:00:37.84,Cap,,0,0,0,,BLOWS BACK
-Dialogue: 0,0:00:37.84,0:00:38.44,Cap,,0,0,0,,SHE READS IT
-Dialogue: 0,0:00:38.44,0:00:39.20,Cap,,0,0,0,,TWICE
-Dialogue: 0,0:00:39.20,0:00:40.41,Cap,,0,0,0,,A SINGLE TEAR
-Dialogue: 0,0:00:40.41,0:00:41.35,Cap,,0,0,0,,SHE STANDS UP
-Dialogue: 0,0:00:41.35,0:00:42.15,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SIXTY-ONE{\c&HFFFFFF&}
-Dialogue: 0,0:00:42.15,0:00:43.41,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
-Dialogue: 0,0:00:43.41,0:00:44.14,Cap,,0,0,0,,IS A FUCKING
-Dialogue: 0,0:00:44.14,0:00:45.00,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GENIUS{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.77,0:00:37.82,Cap,,0,0,0,,BLOWS BACK
+Dialogue: 0,0:00:37.82,0:00:38.55,Cap,,0,0,0,,SHE READS IT
+Dialogue: 0,0:00:38.55,0:00:39.13,Cap,,0,0,0,,TWICE
+Dialogue: 0,0:00:39.13,0:00:40.20,Cap,,0,0,0,,A SINGLE TEAR
+Dialogue: 0,0:00:40.20,0:00:41.19,Cap,,0,0,0,,SHE STANDS UP
+Dialogue: 0,0:00:41.19,0:00:42.24,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SIXTY-ONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.24,0:00:43.49,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.49,0:00:44.15,Cap,,0,0,0,,IS A FUCKING
+Dialogue: 0,0:00:44.15,0:00:45.00,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GENIUS{\c&HFFFFFF&}

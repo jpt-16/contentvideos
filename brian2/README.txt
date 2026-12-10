@@ -7,7 +7,7 @@ WHAT THIS IS
 
 NOTES / HONESTY
  - SCRIPT.md was not in the original upload; it is RECONSTRUCTED word for word from the shot table.
- - Voice: ElevenLabs "Carter" (eleven_v4), tightened to exactly 45.000 s, first word at 0.000 s.
+ - Voice: ElevenLabs "Tom T" (deeper adult, eleven_v4; the first Carter version is kept in audio/voice_carter + voice_track_carter.wav), tightened to exactly 45.000 s, first word at 0.000 s.
  - SFX in audio/sfx are simple procedural placeholders (src/build_sfx.py), not studio sounds. Replace freely.
  - Captions: captions/captions.ass (burn in with ffmpeg) + .srt + .json. Comic words (BOOM, CHOMP...) and the end tag
    "BARELY PASSING" are listed in audio/sfx_cues.json; they are NOT drawn on the stills.
