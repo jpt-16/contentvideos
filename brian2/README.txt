@@ -1,4 +1,4 @@
-[AI-assisted] barelypassingbrian Video 1 "3 percent" - 45 s - KEYFRAME PACK (stills, not the rendered video)
+[AI-assisted] barelypassingbrian Video 1 "3 percent" - now 36 s (fast voice; was 45 s) - KEYFRAME PACK (stills, not the rendered video)
 
 WHAT THIS IS
  30 vertical 1080x1920 keyframe stills (keyframes/k01a ... k11b; contact sheet in keyframes/), plus everything a
@@ -7,7 +7,7 @@ WHAT THIS IS
 
 NOTES / HONESTY
  - SCRIPT.md was not in the original upload; it is RECONSTRUCTED word for word from the shot table.
- - Voice: ElevenLabs "Tom T" (deeper adult, eleven_v4; the first Carter version is kept in audio/voice_carter + voice_track_carter.wav), tightened to exactly 45.000 s, first word at 0.000 s.
+ - Voice: ElevenLabs "Tom T" (deeper adult, eleven_v4; the first Carter version is kept in audio/voice_carter + voice_track_carter.wav), sped up (~1.33x, gaps cut) to exactly 36.000 s for a fast semigenius pace; the slower 45 s cut is audio/voice_track_tomt_45s.wav, first word at 0.000 s.
  - SFX in audio/sfx are simple procedural placeholders (src/build_sfx.py), not studio sounds. Replace freely.
  - Captions: captions/captions.ass (burn in with ffmpeg) + .srt + .json. Comic words (BOOM, CHOMP...) and the end tag
    "BARELY PASSING" are listed in audio/sfx_cues.json; they are NOT drawn on the stills.

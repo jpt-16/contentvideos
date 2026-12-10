@@ -3,7 +3,7 @@ import subprocess, json, sys, os
 sys.path.insert(0, os.path.dirname(__file__))
 from voice_words import LINES
 A = os.path.join(os.path.dirname(__file__), '..', 'audio'); TARGET = float(sys.argv[1]) if len(sys.argv) > 1 else 45.0
-GAP_KEEP, PAD, TAIL = 0.06, 0.03, 0.05
+GAP_KEEP, PAD, TAIL = 0.04, 0.02, 0.04
 inputs, chains, concat_in, plan, t = [], [], [], [], 0.0   # t = running time before tempo
 lines_out = []
 for n, words in LINES.items():
@@ -23,7 +23,7 @@ for n, words in LINES.items():
         for (w, s, e) in ws: wl.append((w, t + (s - ps), t + (e - ps)))
         t += pe - ps
     lines_out.append(dict(line=n, start=line_start, end=t, words=wl))
-tempo = min(1.15, max(1.0, t / TARGET))
+tempo = min(1.6, max(1.0, t / TARGET))
 fc = ';'.join(chains) + ';' + ''.join(concat_in) + f'concat=n={len(concat_in)}:v=0:a=1,atempo={tempo:.4f}[o]'
 out = os.path.join(A, 'voice_track.wav')
 subprocess.check_call(['ffmpeg', '-v', 'error', '-y'] + inputs + ['-filter_complex', fc, '-map', '[o]', '-ar', '48000', '-ac', '1', out])
