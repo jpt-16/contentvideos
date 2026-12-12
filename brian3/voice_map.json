@@ -1,0 +1,9 @@
+{
+  "voice": "Tom T",
+  "voice_id": "z9ufmAxoBpIqk9CP5CTR",
+  "model_id": "eleven_v4",
+  "reason": "Reused the same ElevenLabs voice as Video 1 to save credits (as requested). One take per line (generations_count 1), no retries. All three videos use the same narrator.",
+  "post_processing": "Per-line silence trimmed (gaps > 0.12 s compressed to 0.04 s), concatenated, sped up with ffmpeg atempo so each video is exactly 45.0 s; first word at 0.000 s.",
+  "lines_per_video": 10,
+  "sfx_source": "ElevenLabs sound-effect generations (46 files, audio/sfx/*.mp3), one take each."
+}

@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,Inter ExtraBold,88,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,470,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.96,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.96,0:00:02.02,Cap,,0,0,0,,HAS NINETY {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.02,0:00:03.02,Cap,,0,0,0,,SECONDS UNTIL HIS
+Dialogue: 0,0:00:03.02,0:00:03.84,Cap,,0,0,0,,FINAL AND HIS
+Dialogue: 0,0:00:03.84,0:00:05.04,Cap,,0,0,0,,STOMACH JUST DECLARED
+Dialogue: 0,0:00:05.04,0:00:05.47,Cap,,0,0,0,,WAR
+Dialogue: 0,0:00:05.47,0:00:06.11,Cap,,0,0,0,,HE LOCKS THE
+Dialogue: 0,0:00:06.11,0:00:06.55,Cap,,0,0,0,,STALL
+Dialogue: 0,0:00:06.55,0:00:07.27,Cap,,0,0,0,,THE LOCK COMES
+Dialogue: 0,0:00:07.27,0:00:07.83,Cap,,0,0,0,,OFF IN HIS
+Dialogue: 0,0:00:07.83,0:00:08.59,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GODDAMN{\c&HFFFFFF&} HAND
+Dialogue: 0,0:00:08.59,0:00:09.46,Cap,,0,0,0,,THEN THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}TOILET{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.46,0:00:10.42,Cap,,0,0,0,,STARTS {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GLOWING{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.42,0:00:11.42,Cap,,0,0,0,,AND IT FLUSHES
+Dialogue: 0,0:00:11.42,0:00:11.97,Cap,,0,0,0,,UPWARD
+Dialogue: 0,0:00:11.97,0:00:12.93,Cap,,0,0,0,,WHAT THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.93,0:00:13.76,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.76,0:00:14.71,Cap,,0,0,0,,GETS SUCKED THROUGH
+Dialogue: 0,0:00:14.71,0:00:15.59,Cap,,0,0,0,,EVERY {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SHITTY{\c&HFFFFFF&} PIPE
+Dialogue: 0,0:00:15.59,0:00:16.46,Cap,,0,0,0,,IN THE SCHOOL
+Dialogue: 0,0:00:16.46,0:00:17.12,Cap,,0,0,0,,HE LANDS IN
+Dialogue: 0,0:00:17.12,0:00:17.96,Cap,,0,0,0,,THE LUNCH LADY'S
+Dialogue: 0,0:00:17.96,0:00:18.80,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&} {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SOUP{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.80,0:00:19.42,Cap,,0,0,0,,SHE IS NOT
+Dialogue: 0,0:00:19.42,0:00:20.08,Cap,,0,0,0,,SURPRISED
+Dialogue: 0,0:00:20.08,0:00:20.95,Cap,,0,0,0,,THE EXAM STARTS
+Dialogue: 0,0:00:20.95,0:00:21.77,Cap,,0,0,0,,IN TEN {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.77,0:00:22.36,Cap,,0,0,0,,SECONDS
+Dialogue: 0,0:00:22.36,0:00:23.32,Cap,,0,0,0,,BARELYPASSINGBRIAN'S
+Dialogue: 0,0:00:23.32,0:00:24.10,Cap,,0,0,0,,PHONE IS FULL
+Dialogue: 0,0:00:24.10,0:00:24.73,Cap,,0,0,0,,OF {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SOUP{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.73,0:00:25.47,Cap,,0,0,0,,A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FISH{\c&HFFFFFF&} FALLS
+Dialogue: 0,0:00:25.47,0:00:25.88,Cap,,0,0,0,,OUT
+Dialogue: 0,0:00:25.88,0:00:26.47,Cap,,0,0,0,,A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FISH{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.47,0:00:27.30,Cap,,0,0,0,,THE JANITOR IS
+Dialogue: 0,0:00:27.30,0:00:28.27,Cap,,0,0,0,,THE FINAL {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.27,0:00:28.73,Cap,,0,0,0,,BOSS
+Dialogue: 0,0:00:28.73,0:00:29.46,Cap,,0,0,0,,HE WANTS HIS
+Dialogue: 0,0:00:29.46,0:00:30.20,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SOUP{\c&HFFFFFF&} BACK
+Dialogue: 0,0:00:30.20,0:00:30.87,Cap,,0,0,0,,SO HE SURFS
+Dialogue: 0,0:00:30.87,0:00:31.54,Cap,,0,0,0,,THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SOUP{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.54,0:00:32.61,Cap,,0,0,0,,DOWN THE HALLWAY
+Dialogue: 0,0:00:32.61,0:00:33.41,Cap,,0,0,0,,LIKE A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.41,0:00:34.13,Cap,,0,0,0,,MOTORCYCLE
+Dialogue: 0,0:00:34.13,0:00:34.85,Cap,,0,0,0,,HE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SLIDES{\c&HFFFFFF&} INTO
+Dialogue: 0,0:00:34.85,0:00:35.44,Cap,,0,0,0,,HIS SEAT AS
+Dialogue: 0,0:00:35.44,0:00:36.32,Cap,,0,0,0,,THE BELL RINGS
+Dialogue: 0,0:00:36.32,0:00:37.16,Cap,,0,0,0,,THE TEACHER LOOKS
+Dialogue: 0,0:00:37.16,0:00:37.99,Cap,,0,0,0,,AT THE PUDDLE
+Dialogue: 0,0:00:37.99,0:00:38.51,Cap,,0,0,0,,AT HIM
+Dialogue: 0,0:00:38.51,0:00:39.23,Cap,,0,0,0,,AT THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.23,0:00:39.71,Cap,,0,0,0,,PUDDLE
+Dialogue: 0,0:00:39.71,0:00:40.41,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SIXTY-TWO{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.41,0:00:41.40,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.40,0:00:42.20,Cap,,0,0,0,,IS A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.20,0:00:42.80,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GENIUS{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.80,0:00:43.50,Cap,,0,0,0,,OH {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SHIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.50,0:00:45.00,Cap,,0,0,0,,THE TOILET'S {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GLOWING{\c&HFFFFFF&}

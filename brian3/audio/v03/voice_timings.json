@@ -1,0 +1,813 @@
+{
+ "video": "v03",
+ "total": 45.0,
+ "tempo": 1.273,
+ "note": "word times are estimated proportionally inside each line (ElevenLabs line audio was re-cut/sped up); line start/end are exact.",
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 5.571,
+   "text": "Barelypassingbrian's group project is due in one fucking hour. His entire group is on a plane. To fucking Hawaii.",
+   "words": [
+    {
+     "text": "Barelypassingbrian's",
+     "start": 0.0,
+     "end": 0.83
+    },
+    {
+     "text": "group",
+     "start": 0.83,
+     "end": 1.106
+    },
+    {
+     "text": "project",
+     "start": 1.106,
+     "end": 1.462
+    },
+    {
+     "text": "is",
+     "start": 1.462,
+     "end": 1.62
+    },
+    {
+     "text": "due",
+     "start": 1.62,
+     "end": 1.818
+    },
+    {
+     "text": "in",
+     "start": 1.818,
+     "end": 1.976
+    },
+    {
+     "text": "one",
+     "start": 1.976,
+     "end": 2.173
+    },
+    {
+     "text": "fucking",
+     "start": 2.173,
+     "end": 2.529
+    },
+    {
+     "text": "hour.",
+     "start": 2.529,
+     "end": 2.924
+    },
+    {
+     "text": "His",
+     "start": 2.924,
+     "end": 3.122
+    },
+    {
+     "text": "entire",
+     "start": 3.122,
+     "end": 3.438
+    },
+    {
+     "text": "group",
+     "start": 3.438,
+     "end": 3.714
+    },
+    {
+     "text": "is",
+     "start": 3.714,
+     "end": 3.872
+    },
+    {
+     "text": "on",
+     "start": 3.872,
+     "end": 4.03
+    },
+    {
+     "text": "a",
+     "start": 4.03,
+     "end": 4.149
+    },
+    {
+     "text": "plane.",
+     "start": 4.149,
+     "end": 4.583
+    },
+    {
+     "text": "To",
+     "start": 4.583,
+     "end": 4.742
+    },
+    {
+     "text": "fucking",
+     "start": 4.742,
+     "end": 5.097
+    },
+    {
+     "text": "Hawaii.",
+     "start": 5.097,
+     "end": 5.571
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.571,
+   "end": 9.005,
+   "text": "His group chat says: lol u got this. Fuck you, Chad.",
+   "words": [
+    {
+     "text": "His",
+     "start": 5.571,
+     "end": 5.824
+    },
+    {
+     "text": "group",
+     "start": 5.824,
+     "end": 6.177
+    },
+    {
+     "text": "chat",
+     "start": 6.177,
+     "end": 6.48
+    },
+    {
+     "text": "says:",
+     "start": 6.48,
+     "end": 6.783
+    },
+    {
+     "text": "lol",
+     "start": 6.783,
+     "end": 7.035
+    },
+    {
+     "text": "u",
+     "start": 7.035,
+     "end": 7.187
+    },
+    {
+     "text": "got",
+     "start": 7.187,
+     "end": 7.439
+    },
+    {
+     "text": "this.",
+     "start": 7.439,
+     "end": 7.944
+    },
+    {
+     "text": "Fuck",
+     "start": 7.944,
+     "end": 8.247
+    },
+    {
+     "text": "you,",
+     "start": 8.247,
+     "end": 8.5
+    },
+    {
+     "text": "Chad.",
+     "start": 8.5,
+     "end": 9.005
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.005,
+   "end": 12.495,
+   "text": "So he chases the fucking plane. Down the runway. While typing.",
+   "words": [
+    {
+     "text": "So",
+     "start": 9.005,
+     "end": 9.173
+    },
+    {
+     "text": "he",
+     "start": 9.173,
+     "end": 9.341
+    },
+    {
+     "text": "chases",
+     "start": 9.341,
+     "end": 9.677
+    },
+    {
+     "text": "the",
+     "start": 9.677,
+     "end": 9.888
+    },
+    {
+     "text": "fucking",
+     "start": 9.888,
+     "end": 10.266
+    },
+    {
+     "text": "plane.",
+     "start": 10.266,
+     "end": 10.729
+    },
+    {
+     "text": "Down",
+     "start": 10.729,
+     "end": 10.981
+    },
+    {
+     "text": "the",
+     "start": 10.981,
+     "end": 11.191
+    },
+    {
+     "text": "runway.",
+     "start": 11.191,
+     "end": 11.696
+    },
+    {
+     "text": "While",
+     "start": 11.696,
+     "end": 11.991
+    },
+    {
+     "text": "typing.",
+     "start": 11.991,
+     "end": 12.495
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.495,
+   "end": 16.763,
+   "text": "He climbs into the cockpit. The pilot is also in his group. He has also done jack shit.",
+   "words": [
+    {
+     "text": "He",
+     "start": 12.495,
+     "end": 12.644
+    },
+    {
+     "text": "climbs",
+     "start": 12.644,
+     "end": 12.941
+    },
+    {
+     "text": "into",
+     "start": 12.941,
+     "end": 13.163
+    },
+    {
+     "text": "the",
+     "start": 13.163,
+     "end": 13.349
+    },
+    {
+     "text": "cockpit.",
+     "start": 13.349,
+     "end": 13.831
+    },
+    {
+     "text": "The",
+     "start": 13.831,
+     "end": 14.017
+    },
+    {
+     "text": "pilot",
+     "start": 14.017,
+     "end": 14.277
+    },
+    {
+     "text": "is",
+     "start": 14.277,
+     "end": 14.425
+    },
+    {
+     "text": "also",
+     "start": 14.425,
+     "end": 14.648
+    },
+    {
+     "text": "in",
+     "start": 14.648,
+     "end": 14.796
+    },
+    {
+     "text": "his",
+     "start": 14.796,
+     "end": 14.982
+    },
+    {
+     "text": "group.",
+     "start": 14.982,
+     "end": 15.39
+    },
+    {
+     "text": "He",
+     "start": 15.39,
+     "end": 15.539
+    },
+    {
+     "text": "has",
+     "start": 15.539,
+     "end": 15.724
+    },
+    {
+     "text": "also",
+     "start": 15.724,
+     "end": 15.947
+    },
+    {
+     "text": "done",
+     "start": 15.947,
+     "end": 16.17
+    },
+    {
+     "text": "jack",
+     "start": 16.17,
+     "end": 16.392
+    },
+    {
+     "text": "shit.",
+     "start": 16.392,
+     "end": 16.763
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 16.763,
+   "end": 21.167,
+   "text": "Turbulence flips the plane. Barelypassingbrian keeps typing. Upside the fuck down.",
+   "words": [
+    {
+     "text": "Turbulence",
+     "start": 16.763,
+     "end": 17.276
+    },
+    {
+     "text": "flips",
+     "start": 17.276,
+     "end": 17.576
+    },
+    {
+     "text": "the",
+     "start": 17.576,
+     "end": 17.79
+    },
+    {
+     "text": "plane.",
+     "start": 17.79,
+     "end": 18.26
+    },
+    {
+     "text": "Barelypassingbrian",
+     "start": 18.26,
+     "end": 19.115
+    },
+    {
+     "text": "keeps",
+     "start": 19.115,
+     "end": 19.414
+    },
+    {
+     "text": "typing.",
+     "start": 19.414,
+     "end": 19.927
+    },
+    {
+     "text": "Upside",
+     "start": 19.927,
+     "end": 20.27
+    },
+    {
+     "text": "the",
+     "start": 20.27,
+     "end": 20.483
+    },
+    {
+     "text": "fuck",
+     "start": 20.483,
+     "end": 20.74
+    },
+    {
+     "text": "down.",
+     "start": 20.74,
+     "end": 21.167
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 21.167,
+   "end": 26.214,
+   "text": "The group asks what the project is even about. Barelypassingbrian doesn't look up. That I did it, you assholes.",
+   "words": [
+    {
+     "text": "The",
+     "start": 21.167,
+     "end": 21.35
+    },
+    {
+     "text": "group",
+     "start": 21.35,
+     "end": 21.606
+    },
+    {
+     "text": "asks",
+     "start": 21.606,
+     "end": 21.826
+    },
+    {
+     "text": "what",
+     "start": 21.826,
+     "end": 22.045
+    },
+    {
+     "text": "the",
+     "start": 22.045,
+     "end": 22.228
+    },
+    {
+     "text": "project",
+     "start": 22.228,
+     "end": 22.557
+    },
+    {
+     "text": "is",
+     "start": 22.557,
+     "end": 22.703
+    },
+    {
+     "text": "even",
+     "start": 22.703,
+     "end": 22.923
+    },
+    {
+     "text": "about.",
+     "start": 22.923,
+     "end": 23.325
+    },
+    {
+     "text": "Barelypassingbrian",
+     "start": 23.325,
+     "end": 24.056
+    },
+    {
+     "text": "doesn't",
+     "start": 24.056,
+     "end": 24.349
+    },
+    {
+     "text": "look",
+     "start": 24.349,
+     "end": 24.568
+    },
+    {
+     "text": "up.",
+     "start": 24.568,
+     "end": 24.861
+    },
+    {
+     "text": "That",
+     "start": 24.861,
+     "end": 25.08
+    },
+    {
+     "text": "I",
+     "start": 25.08,
+     "end": 25.19
+    },
+    {
+     "text": "did",
+     "start": 25.19,
+     "end": 25.373
+    },
+    {
+     "text": "it,",
+     "start": 25.373,
+     "end": 25.519
+    },
+    {
+     "text": "you",
+     "start": 25.519,
+     "end": 25.702
+    },
+    {
+     "text": "assholes.",
+     "start": 25.702,
+     "end": 26.214
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.214,
+   "end": 31.27,
+   "text": "He builds forty fucking slides in four seconds. The plane speeds up. Everyone is pinned to their seats.",
+   "words": [
+    {
+     "text": "He",
+     "start": 26.214,
+     "end": 26.368
+    },
+    {
+     "text": "builds",
+     "start": 26.368,
+     "end": 26.677
+    },
+    {
+     "text": "forty",
+     "start": 26.677,
+     "end": 26.947
+    },
+    {
+     "text": "fucking",
+     "start": 26.947,
+     "end": 27.295
+    },
+    {
+     "text": "slides",
+     "start": 27.295,
+     "end": 27.604
+    },
+    {
+     "text": "in",
+     "start": 27.604,
+     "end": 27.758
+    },
+    {
+     "text": "four",
+     "start": 27.758,
+     "end": 27.989
+    },
+    {
+     "text": "seconds.",
+     "start": 27.989,
+     "end": 28.491
+    },
+    {
+     "text": "The",
+     "start": 28.491,
+     "end": 28.684
+    },
+    {
+     "text": "plane",
+     "start": 28.684,
+     "end": 28.954
+    },
+    {
+     "text": "speeds",
+     "start": 28.954,
+     "end": 29.263
+    },
+    {
+     "text": "up.",
+     "start": 29.263,
+     "end": 29.572
+    },
+    {
+     "text": "Everyone",
+     "start": 29.572,
+     "end": 29.958
+    },
+    {
+     "text": "is",
+     "start": 29.958,
+     "end": 30.112
+    },
+    {
+     "text": "pinned",
+     "start": 30.112,
+     "end": 30.421
+    },
+    {
+     "text": "to",
+     "start": 30.421,
+     "end": 30.575
+    },
+    {
+     "text": "their",
+     "start": 30.575,
+     "end": 30.846
+    },
+    {
+     "text": "seats.",
+     "start": 30.846,
+     "end": 31.27
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 31.27,
+   "end": 34.251,
+   "text": "The plane lands itself. Inside the fucking classroom.",
+   "words": [
+    {
+     "text": "The",
+     "start": 31.27,
+     "end": 31.489
+    },
+    {
+     "text": "plane",
+     "start": 31.489,
+     "end": 31.796
+    },
+    {
+     "text": "lands",
+     "start": 31.796,
+     "end": 32.103
+    },
+    {
+     "text": "itself.",
+     "start": 32.103,
+     "end": 32.629
+    },
+    {
+     "text": "Inside",
+     "start": 32.629,
+     "end": 32.98
+    },
+    {
+     "text": "the",
+     "start": 32.98,
+     "end": 33.199
+    },
+    {
+     "text": "fucking",
+     "start": 33.199,
+     "end": 33.593
+    },
+    {
+     "text": "classroom.",
+     "start": 33.593,
+     "end": 34.251
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 34.251,
+   "end": 40.532,
+   "text": "Smoke clears. The group steps off the plane. We did great, they say. Barelypassingbrian presents alone. Motherfuckers.",
+   "words": [
+    {
+     "text": "Smoke",
+     "start": 34.251,
+     "end": 34.544
+    },
+    {
+     "text": "clears.",
+     "start": 34.544,
+     "end": 35.047
+    },
+    {
+     "text": "The",
+     "start": 35.047,
+     "end": 35.256
+    },
+    {
+     "text": "group",
+     "start": 35.256,
+     "end": 35.549
+    },
+    {
+     "text": "steps",
+     "start": 35.549,
+     "end": 35.842
+    },
+    {
+     "text": "off",
+     "start": 35.842,
+     "end": 36.052
+    },
+    {
+     "text": "the",
+     "start": 36.052,
+     "end": 36.261
+    },
+    {
+     "text": "plane.",
+     "start": 36.261,
+     "end": 36.722
+    },
+    {
+     "text": "We",
+     "start": 36.722,
+     "end": 36.889
+    },
+    {
+     "text": "did",
+     "start": 36.889,
+     "end": 37.098
+    },
+    {
+     "text": "great,",
+     "start": 37.098,
+     "end": 37.392
+    },
+    {
+     "text": "they",
+     "start": 37.392,
+     "end": 37.643
+    },
+    {
+     "text": "say.",
+     "start": 37.643,
+     "end": 38.02
+    },
+    {
+     "text": "Barelypassingbrian",
+     "start": 38.02,
+     "end": 38.857
+    },
+    {
+     "text": "presents",
+     "start": 38.857,
+     "end": 39.276
+    },
+    {
+     "text": "alone.",
+     "start": 39.276,
+     "end": 39.737
+    },
+    {
+     "text": "Motherfuckers.",
+     "start": 39.737,
+     "end": 40.532
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 40.532,
+   "end": 45.0,
+   "text": "The group gets an A. Barelypassingbrian gets detention for boarding a fucking aircraft.",
+   "words": [
+    {
+     "text": "The",
+     "start": 40.532,
+     "end": 40.734
+    },
+    {
+     "text": "group",
+     "start": 40.734,
+     "end": 41.017
+    },
+    {
+     "text": "gets",
+     "start": 41.017,
+     "end": 41.259
+    },
+    {
+     "text": "an",
+     "start": 41.259,
+     "end": 41.42
+    },
+    {
+     "text": "A.",
+     "start": 41.42,
+     "end": 41.703
+    },
+    {
+     "text": "Barelypassingbrian",
+     "start": 41.703,
+     "end": 42.51
+    },
+    {
+     "text": "gets",
+     "start": 42.51,
+     "end": 42.752
+    },
+    {
+     "text": "detention",
+     "start": 42.752,
+     "end": 43.196
+    },
+    {
+     "text": "for",
+     "start": 43.196,
+     "end": 43.397
+    },
+    {
+     "text": "boarding",
+     "start": 43.397,
+     "end": 43.801
+    },
+    {
+     "text": "a",
+     "start": 43.801,
+     "end": 43.922
+    },
+    {
+     "text": "fucking",
+     "start": 43.922,
+     "end": 44.285
+    },
+    {
+     "text": "aircraft.",
+     "start": 44.285,
+     "end": 44.85
+    }
+   ]
+  }
+ ]
+}

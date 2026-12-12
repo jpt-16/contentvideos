@@ -1,0 +1,848 @@
+{
+ "video": "v02",
+ "total": 45.0,
+ "tempo": 1.402,
+ "note": "word times are estimated proportionally inside each line (ElevenLabs line audio was re-cut/sped up); line start/end are exact.",
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 5.349,
+   "text": "The substitute is a nine-foot fucking robot. Wrong answer deletes your desk. Kevin is now in the goddamn ceiling.",
+   "words": [
+    {
+     "text": "The",
+     "start": 0.0,
+     "end": 0.19
+    },
+    {
+     "text": "substitute",
+     "start": 0.19,
+     "end": 0.645
+    },
+    {
+     "text": "is",
+     "start": 0.645,
+     "end": 0.797
+    },
+    {
+     "text": "a",
+     "start": 0.797,
+     "end": 0.911
+    },
+    {
+     "text": "nine-foot",
+     "start": 0.911,
+     "end": 1.29
+    },
+    {
+     "text": "fucking",
+     "start": 1.29,
+     "end": 1.631
+    },
+    {
+     "text": "robot.",
+     "start": 1.631,
+     "end": 2.049
+    },
+    {
+     "text": "Wrong",
+     "start": 2.049,
+     "end": 2.314
+    },
+    {
+     "text": "answer",
+     "start": 2.314,
+     "end": 2.618
+    },
+    {
+     "text": "deletes",
+     "start": 2.618,
+     "end": 2.959
+    },
+    {
+     "text": "your",
+     "start": 2.959,
+     "end": 3.187
+    },
+    {
+     "text": "desk.",
+     "start": 3.187,
+     "end": 3.566
+    },
+    {
+     "text": "Kevin",
+     "start": 3.566,
+     "end": 3.832
+    },
+    {
+     "text": "is",
+     "start": 3.832,
+     "end": 3.984
+    },
+    {
+     "text": "now",
+     "start": 3.984,
+     "end": 4.173
+    },
+    {
+     "text": "in",
+     "start": 4.173,
+     "end": 4.325
+    },
+    {
+     "text": "the",
+     "start": 4.325,
+     "end": 4.515
+    },
+    {
+     "text": "goddamn",
+     "start": 4.515,
+     "end": 4.856
+    },
+    {
+     "text": "ceiling.",
+     "start": 4.856,
+     "end": 5.349
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.349,
+   "end": 9.081,
+   "text": "Barelypassingbrian. What is the capital of France? Uh. France? Fuck.",
+   "words": [
+    {
+     "text": "Barelypassingbrian.",
+     "start": 5.349,
+     "end": 6.302
+    },
+    {
+     "text": "What",
+     "start": 6.302,
+     "end": 6.54
+    },
+    {
+     "text": "is",
+     "start": 6.54,
+     "end": 6.699
+    },
+    {
+     "text": "the",
+     "start": 6.699,
+     "end": 6.898
+    },
+    {
+     "text": "capital",
+     "start": 6.898,
+     "end": 7.255
+    },
+    {
+     "text": "of",
+     "start": 7.255,
+     "end": 7.414
+    },
+    {
+     "text": "France?",
+     "start": 7.414,
+     "end": 7.89
+    },
+    {
+     "text": "Uh.",
+     "start": 7.89,
+     "end": 8.208
+    },
+    {
+     "text": "France?",
+     "start": 8.208,
+     "end": 8.684
+    },
+    {
+     "text": "Fuck.",
+     "start": 8.684,
+     "end": 9.081
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.081,
+   "end": 12.478,
+   "text": "His desk is gone. His chair is gone. He is sitting on a fucking pencil.",
+   "words": [
+    {
+     "text": "His",
+     "start": 9.081,
+     "end": 9.258
+    },
+    {
+     "text": "desk",
+     "start": 9.258,
+     "end": 9.471
+    },
+    {
+     "text": "is",
+     "start": 9.471,
+     "end": 9.612
+    },
+    {
+     "text": "gone.",
+     "start": 9.612,
+     "end": 9.966
+    },
+    {
+     "text": "His",
+     "start": 9.966,
+     "end": 10.143
+    },
+    {
+     "text": "chair",
+     "start": 10.143,
+     "end": 10.391
+    },
+    {
+     "text": "is",
+     "start": 10.391,
+     "end": 10.532
+    },
+    {
+     "text": "gone.",
+     "start": 10.532,
+     "end": 10.886
+    },
+    {
+     "text": "He",
+     "start": 10.886,
+     "end": 11.027
+    },
+    {
+     "text": "is",
+     "start": 11.027,
+     "end": 11.169
+    },
+    {
+     "text": "sitting",
+     "start": 11.169,
+     "end": 11.487
+    },
+    {
+     "text": "on",
+     "start": 11.487,
+     "end": 11.629
+    },
+    {
+     "text": "a",
+     "start": 11.629,
+     "end": 11.735
+    },
+    {
+     "text": "fucking",
+     "start": 11.735,
+     "end": 12.054
+    },
+    {
+     "text": "pencil.",
+     "start": 12.054,
+     "end": 12.478
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.478,
+   "end": 16.996,
+   "text": "Then the robot grows a third arm. It's holding a fraction. A spinning, murderous fraction. Shit.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 12.478,
+     "end": 12.699
+    },
+    {
+     "text": "the",
+     "start": 12.699,
+     "end": 12.882
+    },
+    {
+     "text": "robot",
+     "start": 12.882,
+     "end": 13.139
+    },
+    {
+     "text": "grows",
+     "start": 13.139,
+     "end": 13.396
+    },
+    {
+     "text": "a",
+     "start": 13.396,
+     "end": 13.507
+    },
+    {
+     "text": "third",
+     "start": 13.507,
+     "end": 13.764
+    },
+    {
+     "text": "arm.",
+     "start": 13.764,
+     "end": 14.094
+    },
+    {
+     "text": "It's",
+     "start": 14.094,
+     "end": 14.278
+    },
+    {
+     "text": "holding",
+     "start": 14.278,
+     "end": 14.608
+    },
+    {
+     "text": "a",
+     "start": 14.608,
+     "end": 14.719
+    },
+    {
+     "text": "fraction.",
+     "start": 14.719,
+     "end": 15.233
+    },
+    {
+     "text": "A",
+     "start": 15.233,
+     "end": 15.343
+    },
+    {
+     "text": "spinning,",
+     "start": 15.343,
+     "end": 15.71
+    },
+    {
+     "text": "murderous",
+     "start": 15.71,
+     "end": 16.114
+    },
+    {
+     "text": "fraction.",
+     "start": 16.114,
+     "end": 16.628
+    },
+    {
+     "text": "Shit.",
+     "start": 16.628,
+     "end": 16.996
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 16.996,
+   "end": 20.506,
+   "text": "Barelypassingbrian runs like hell. The robot does not use fucking doors.",
+   "words": [
+    {
+     "text": "Barelypassingbrian",
+     "start": 16.996,
+     "end": 17.776
+    },
+    {
+     "text": "runs",
+     "start": 17.776,
+     "end": 18.01
+    },
+    {
+     "text": "like",
+     "start": 18.01,
+     "end": 18.244
+    },
+    {
+     "text": "hell.",
+     "start": 18.244,
+     "end": 18.634
+    },
+    {
+     "text": "The",
+     "start": 18.634,
+     "end": 18.829
+    },
+    {
+     "text": "robot",
+     "start": 18.829,
+     "end": 19.102
+    },
+    {
+     "text": "does",
+     "start": 19.102,
+     "end": 19.336
+    },
+    {
+     "text": "not",
+     "start": 19.336,
+     "end": 19.531
+    },
+    {
+     "text": "use",
+     "start": 19.531,
+     "end": 19.726
+    },
+    {
+     "text": "fucking",
+     "start": 19.726,
+     "end": 20.077
+    },
+    {
+     "text": "doors.",
+     "start": 20.077,
+     "end": 20.506
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 20.506,
+   "end": 26.066,
+   "text": "The robot wants five fucking paragraphs on the American Revolution. In two seconds. All barelypassingbrian knows is tacos.",
+   "words": [
+    {
+     "text": "The",
+     "start": 20.506,
+     "end": 20.691
+    },
+    {
+     "text": "robot",
+     "start": 20.691,
+     "end": 20.951
+    },
+    {
+     "text": "wants",
+     "start": 20.951,
+     "end": 21.21
+    },
+    {
+     "text": "five",
+     "start": 21.21,
+     "end": 21.432
+    },
+    {
+     "text": "fucking",
+     "start": 21.432,
+     "end": 21.766
+    },
+    {
+     "text": "paragraphs",
+     "start": 21.766,
+     "end": 22.211
+    },
+    {
+     "text": "on",
+     "start": 22.211,
+     "end": 22.359
+    },
+    {
+     "text": "the",
+     "start": 22.359,
+     "end": 22.544
+    },
+    {
+     "text": "American",
+     "start": 22.544,
+     "end": 22.915
+    },
+    {
+     "text": "Revolution.",
+     "start": 22.915,
+     "end": 23.508
+    },
+    {
+     "text": "In",
+     "start": 23.508,
+     "end": 23.656
+    },
+    {
+     "text": "two",
+     "start": 23.656,
+     "end": 23.842
+    },
+    {
+     "text": "seconds.",
+     "start": 23.842,
+     "end": 24.324
+    },
+    {
+     "text": "All",
+     "start": 24.324,
+     "end": 24.509
+    },
+    {
+     "text": "barelypassingbrian",
+     "start": 24.509,
+     "end": 25.25
+    },
+    {
+     "text": "knows",
+     "start": 25.25,
+     "end": 25.51
+    },
+    {
+     "text": "is",
+     "start": 25.51,
+     "end": 25.658
+    },
+    {
+     "text": "tacos.",
+     "start": 25.658,
+     "end": 26.066
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.066,
+   "end": 30.272,
+   "text": "So he writes about the Boston Taco Party. Five pages. Of pure fucking tacos.",
+   "words": [
+    {
+     "text": "So",
+     "start": 26.066,
+     "end": 26.234
+    },
+    {
+     "text": "he",
+     "start": 26.234,
+     "end": 26.402
+    },
+    {
+     "text": "writes",
+     "start": 26.402,
+     "end": 26.739
+    },
+    {
+     "text": "about",
+     "start": 26.739,
+     "end": 27.033
+    },
+    {
+     "text": "the",
+     "start": 27.033,
+     "end": 27.244
+    },
+    {
+     "text": "Boston",
+     "start": 27.244,
+     "end": 27.58
+    },
+    {
+     "text": "Taco",
+     "start": 27.58,
+     "end": 27.832
+    },
+    {
+     "text": "Party.",
+     "start": 27.832,
+     "end": 28.295
+    },
+    {
+     "text": "Five",
+     "start": 28.295,
+     "end": 28.548
+    },
+    {
+     "text": "pages.",
+     "start": 28.548,
+     "end": 29.01
+    },
+    {
+     "text": "Of",
+     "start": 29.01,
+     "end": 29.178
+    },
+    {
+     "text": "pure",
+     "start": 29.178,
+     "end": 29.431
+    },
+    {
+     "text": "fucking",
+     "start": 29.431,
+     "end": 29.809
+    },
+    {
+     "text": "tacos.",
+     "start": 29.809,
+     "end": 30.272
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 30.272,
+   "end": 33.749,
+   "text": "The robot reads it. Its eyes start spinning. Error: too fucking delicious.",
+   "words": [
+    {
+     "text": "The",
+     "start": 30.272,
+     "end": 30.455
+    },
+    {
+     "text": "robot",
+     "start": 30.455,
+     "end": 30.711
+    },
+    {
+     "text": "reads",
+     "start": 30.711,
+     "end": 30.968
+    },
+    {
+     "text": "it.",
+     "start": 30.968,
+     "end": 31.26
+    },
+    {
+     "text": "Its",
+     "start": 31.26,
+     "end": 31.443
+    },
+    {
+     "text": "eyes",
+     "start": 31.443,
+     "end": 31.663
+    },
+    {
+     "text": "start",
+     "start": 31.663,
+     "end": 31.919
+    },
+    {
+     "text": "spinning.",
+     "start": 31.919,
+     "end": 32.432
+    },
+    {
+     "text": "Error:",
+     "start": 32.432,
+     "end": 32.688
+    },
+    {
+     "text": "too",
+     "start": 32.688,
+     "end": 32.871
+    },
+    {
+     "text": "fucking",
+     "start": 32.871,
+     "end": 33.2
+    },
+    {
+     "text": "delicious.",
+     "start": 33.2,
+     "end": 33.749
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 33.749,
+   "end": 39.558,
+   "text": "The robot's head launches into fucking space. Every desk comes back. Kevin lands in his seat. He is wearing a sombrero. Nobody asked.",
+   "words": [
+    {
+     "text": "The",
+     "start": 33.749,
+     "end": 33.919
+    },
+    {
+     "text": "robot's",
+     "start": 33.919,
+     "end": 34.191
+    },
+    {
+     "text": "head",
+     "start": 34.191,
+     "end": 34.395
+    },
+    {
+     "text": "launches",
+     "start": 34.395,
+     "end": 34.735
+    },
+    {
+     "text": "into",
+     "start": 34.735,
+     "end": 34.938
+    },
+    {
+     "text": "fucking",
+     "start": 34.938,
+     "end": 35.244
+    },
+    {
+     "text": "space.",
+     "start": 35.244,
+     "end": 35.618
+    },
+    {
+     "text": "Every",
+     "start": 35.618,
+     "end": 35.855
+    },
+    {
+     "text": "desk",
+     "start": 35.855,
+     "end": 36.059
+    },
+    {
+     "text": "comes",
+     "start": 36.059,
+     "end": 36.297
+    },
+    {
+     "text": "back.",
+     "start": 36.297,
+     "end": 36.637
+    },
+    {
+     "text": "Kevin",
+     "start": 36.637,
+     "end": 36.874
+    },
+    {
+     "text": "lands",
+     "start": 36.874,
+     "end": 37.112
+    },
+    {
+     "text": "in",
+     "start": 37.112,
+     "end": 37.248
+    },
+    {
+     "text": "his",
+     "start": 37.248,
+     "end": 37.418
+    },
+    {
+     "text": "seat.",
+     "start": 37.418,
+     "end": 37.757
+    },
+    {
+     "text": "He",
+     "start": 37.757,
+     "end": 37.893
+    },
+    {
+     "text": "is",
+     "start": 37.893,
+     "end": 38.029
+    },
+    {
+     "text": "wearing",
+     "start": 38.029,
+     "end": 38.335
+    },
+    {
+     "text": "a",
+     "start": 38.335,
+     "end": 38.437
+    },
+    {
+     "text": "sombrero.",
+     "start": 38.437,
+     "end": 38.912
+    },
+    {
+     "text": "Nobody",
+     "start": 38.912,
+     "end": 39.184
+    },
+    {
+     "text": "asked.",
+     "start": 39.184,
+     "end": 39.558
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 39.558,
+   "end": 45.0,
+   "text": "Sixty-one. Barelypassingbrian is a fucking genius. Tomorrow's sub is a twelve-foot robot. Oh, shit.",
+   "words": [
+    {
+     "text": "Sixty-one.",
+     "start": 39.558,
+     "end": 40.165
+    },
+    {
+     "text": "Barelypassingbrian",
+     "start": 40.165,
+     "end": 41.033
+    },
+    {
+     "text": "is",
+     "start": 41.033,
+     "end": 41.206
+    },
+    {
+     "text": "a",
+     "start": 41.206,
+     "end": 41.336
+    },
+    {
+     "text": "fucking",
+     "start": 41.336,
+     "end": 41.727
+    },
+    {
+     "text": "genius.",
+     "start": 41.727,
+     "end": 42.247
+    },
+    {
+     "text": "Tomorrow's",
+     "start": 42.247,
+     "end": 42.724
+    },
+    {
+     "text": "sub",
+     "start": 42.724,
+     "end": 42.941
+    },
+    {
+     "text": "is",
+     "start": 42.941,
+     "end": 43.115
+    },
+    {
+     "text": "a",
+     "start": 43.115,
+     "end": 43.245
+    },
+    {
+     "text": "twelve-foot",
+     "start": 43.245,
+     "end": 43.766
+    },
+    {
+     "text": "robot.",
+     "start": 43.766,
+     "end": 44.243
+    },
+    {
+     "text": "Oh,",
+     "start": 44.243,
+     "end": 44.416
+    },
+    {
+     "text": "shit.",
+     "start": 44.416,
+     "end": 44.85
+    }
+   ]
+  }
+ ]
+}

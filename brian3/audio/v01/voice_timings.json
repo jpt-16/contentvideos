@@ -1,0 +1,763 @@
+{
+ "video": "v01",
+ "total": 45.0,
+ "tempo": 1.167,
+ "note": "word times are estimated proportionally inside each line (ElevenLabs line audio was re-cut/sped up); line start/end are exact.",
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 5.472,
+   "text": "Barelypassingbrian has ninety fucking seconds until his final and his stomach just declared war.",
+   "words": [
+    {
+     "text": "Barelypassingbrian",
+     "start": 0.0,
+     "end": 0.96
+    },
+    {
+     "text": "has",
+     "start": 0.96,
+     "end": 1.2
+    },
+    {
+     "text": "ninety",
+     "start": 1.2,
+     "end": 1.584
+    },
+    {
+     "text": "fucking",
+     "start": 1.584,
+     "end": 2.016
+    },
+    {
+     "text": "seconds",
+     "start": 2.016,
+     "end": 2.448
+    },
+    {
+     "text": "until",
+     "start": 2.448,
+     "end": 2.784
+    },
+    {
+     "text": "his",
+     "start": 2.784,
+     "end": 3.024
+    },
+    {
+     "text": "final",
+     "start": 3.024,
+     "end": 3.36
+    },
+    {
+     "text": "and",
+     "start": 3.36,
+     "end": 3.6
+    },
+    {
+     "text": "his",
+     "start": 3.6,
+     "end": 3.84
+    },
+    {
+     "text": "stomach",
+     "start": 3.84,
+     "end": 4.272
+    },
+    {
+     "text": "just",
+     "start": 4.272,
+     "end": 4.56
+    },
+    {
+     "text": "declared",
+     "start": 4.56,
+     "end": 5.04
+    },
+    {
+     "text": "war.",
+     "start": 5.04,
+     "end": 5.472
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.472,
+   "end": 8.594,
+   "text": "He locks the stall. The lock comes off in his goddamn hand.",
+   "words": [
+    {
+     "text": "He",
+     "start": 5.472,
+     "end": 5.633
+    },
+    {
+     "text": "locks",
+     "start": 5.633,
+     "end": 5.913
+    },
+    {
+     "text": "the",
+     "start": 5.913,
+     "end": 6.113
+    },
+    {
+     "text": "stall.",
+     "start": 6.113,
+     "end": 6.553
+    },
+    {
+     "text": "The",
+     "start": 6.553,
+     "end": 6.753
+    },
+    {
+     "text": "lock",
+     "start": 6.753,
+     "end": 6.993
+    },
+    {
+     "text": "comes",
+     "start": 6.993,
+     "end": 7.273
+    },
+    {
+     "text": "off",
+     "start": 7.273,
+     "end": 7.473
+    },
+    {
+     "text": "in",
+     "start": 7.473,
+     "end": 7.633
+    },
+    {
+     "text": "his",
+     "start": 7.633,
+     "end": 7.834
+    },
+    {
+     "text": "goddamn",
+     "start": 7.834,
+     "end": 8.194
+    },
+    {
+     "text": "hand.",
+     "start": 8.194,
+     "end": 8.594
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.594,
+   "end": 12.926,
+   "text": "Then the toilet starts glowing. And it flushes. Upward. What the fuck.",
+   "words": [
+    {
+     "text": "Then",
+     "start": 8.594,
+     "end": 8.867
+    },
+    {
+     "text": "the",
+     "start": 8.867,
+     "end": 9.095
+    },
+    {
+     "text": "toilet",
+     "start": 9.095,
+     "end": 9.46
+    },
+    {
+     "text": "starts",
+     "start": 9.46,
+     "end": 9.825
+    },
+    {
+     "text": "glowing.",
+     "start": 9.825,
+     "end": 10.418
+    },
+    {
+     "text": "And",
+     "start": 10.418,
+     "end": 10.646
+    },
+    {
+     "text": "it",
+     "start": 10.646,
+     "end": 10.828
+    },
+    {
+     "text": "flushes.",
+     "start": 10.828,
+     "end": 11.421
+    },
+    {
+     "text": "Upward.",
+     "start": 11.421,
+     "end": 11.968
+    },
+    {
+     "text": "What",
+     "start": 11.968,
+     "end": 12.242
+    },
+    {
+     "text": "the",
+     "start": 12.242,
+     "end": 12.47
+    },
+    {
+     "text": "fuck.",
+     "start": 12.47,
+     "end": 12.926
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.926,
+   "end": 16.458,
+   "text": "Barelypassingbrian gets sucked through every shitty pipe in the school.",
+   "words": [
+    {
+     "text": "Barelypassingbrian",
+     "start": 12.926,
+     "end": 13.757
+    },
+    {
+     "text": "gets",
+     "start": 13.757,
+     "end": 14.006
+    },
+    {
+     "text": "sucked",
+     "start": 14.006,
+     "end": 14.339
+    },
+    {
+     "text": "through",
+     "start": 14.339,
+     "end": 14.713
+    },
+    {
+     "text": "every",
+     "start": 14.713,
+     "end": 15.003
+    },
+    {
+     "text": "shitty",
+     "start": 15.003,
+     "end": 15.336
+    },
+    {
+     "text": "pipe",
+     "start": 15.336,
+     "end": 15.585
+    },
+    {
+     "text": "in",
+     "start": 15.585,
+     "end": 15.751
+    },
+    {
+     "text": "the",
+     "start": 15.751,
+     "end": 15.959
+    },
+    {
+     "text": "school.",
+     "start": 15.959,
+     "end": 16.458
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 16.458,
+   "end": 20.078,
+   "text": "He lands in the lunch lady's fucking soup. She is not surprised.",
+   "words": [
+    {
+     "text": "He",
+     "start": 16.458,
+     "end": 16.634
+    },
+    {
+     "text": "lands",
+     "start": 16.634,
+     "end": 16.943
+    },
+    {
+     "text": "in",
+     "start": 16.943,
+     "end": 17.12
+    },
+    {
+     "text": "the",
+     "start": 17.12,
+     "end": 17.341
+    },
+    {
+     "text": "lunch",
+     "start": 17.341,
+     "end": 17.65
+    },
+    {
+     "text": "lady's",
+     "start": 17.65,
+     "end": 17.959
+    },
+    {
+     "text": "fucking",
+     "start": 17.959,
+     "end": 18.356
+    },
+    {
+     "text": "soup.",
+     "start": 18.356,
+     "end": 18.798
+    },
+    {
+     "text": "She",
+     "start": 18.798,
+     "end": 19.018
+    },
+    {
+     "text": "is",
+     "start": 19.018,
+     "end": 19.195
+    },
+    {
+     "text": "not",
+     "start": 19.195,
+     "end": 19.416
+    },
+    {
+     "text": "surprised.",
+     "start": 19.416,
+     "end": 20.078
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 20.078,
+   "end": 26.47,
+   "text": "The exam starts in ten fucking seconds. Barelypassingbrian's phone is full of soup. A fish falls out. A fish!",
+   "words": [
+    {
+     "text": "The",
+     "start": 20.078,
+     "end": 20.306
+    },
+    {
+     "text": "exam",
+     "start": 20.306,
+     "end": 20.58
+    },
+    {
+     "text": "starts",
+     "start": 20.58,
+     "end": 20.945
+    },
+    {
+     "text": "in",
+     "start": 20.945,
+     "end": 21.128
+    },
+    {
+     "text": "ten",
+     "start": 21.128,
+     "end": 21.356
+    },
+    {
+     "text": "fucking",
+     "start": 21.356,
+     "end": 21.767
+    },
+    {
+     "text": "seconds.",
+     "start": 21.767,
+     "end": 22.361
+    },
+    {
+     "text": "Barelypassingbrian's",
+     "start": 22.361,
+     "end": 23.32
+    },
+    {
+     "text": "phone",
+     "start": 23.32,
+     "end": 23.639
+    },
+    {
+     "text": "is",
+     "start": 23.639,
+     "end": 23.822
+    },
+    {
+     "text": "full",
+     "start": 23.822,
+     "end": 24.096
+    },
+    {
+     "text": "of",
+     "start": 24.096,
+     "end": 24.279
+    },
+    {
+     "text": "soup.",
+     "start": 24.279,
+     "end": 24.735
+    },
+    {
+     "text": "A",
+     "start": 24.735,
+     "end": 24.872
+    },
+    {
+     "text": "fish",
+     "start": 24.872,
+     "end": 25.146
+    },
+    {
+     "text": "falls",
+     "start": 25.146,
+     "end": 25.466
+    },
+    {
+     "text": "out.",
+     "start": 25.466,
+     "end": 25.877
+    },
+    {
+     "text": "A",
+     "start": 25.877,
+     "end": 26.014
+    },
+    {
+     "text": "fish!",
+     "start": 26.014,
+     "end": 26.47
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.47,
+   "end": 30.202,
+   "text": "The janitor is the final fucking boss. He wants his soup back.",
+   "words": [
+    {
+     "text": "The",
+     "start": 26.47,
+     "end": 26.701
+    },
+    {
+     "text": "janitor",
+     "start": 26.701,
+     "end": 27.115
+    },
+    {
+     "text": "is",
+     "start": 27.115,
+     "end": 27.3
+    },
+    {
+     "text": "the",
+     "start": 27.3,
+     "end": 27.53
+    },
+    {
+     "text": "final",
+     "start": 27.53,
+     "end": 27.852
+    },
+    {
+     "text": "fucking",
+     "start": 27.852,
+     "end": 28.267
+    },
+    {
+     "text": "boss.",
+     "start": 28.267,
+     "end": 28.728
+    },
+    {
+     "text": "He",
+     "start": 28.728,
+     "end": 28.912
+    },
+    {
+     "text": "wants",
+     "start": 28.912,
+     "end": 29.234
+    },
+    {
+     "text": "his",
+     "start": 29.234,
+     "end": 29.465
+    },
+    {
+     "text": "soup",
+     "start": 29.465,
+     "end": 29.741
+    },
+    {
+     "text": "back.",
+     "start": 29.741,
+     "end": 30.202
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 30.202,
+   "end": 34.129,
+   "text": "So he surfs the soup. Down the hallway. Like a fucking motorcycle.",
+   "words": [
+    {
+     "text": "So",
+     "start": 30.202,
+     "end": 30.38
+    },
+    {
+     "text": "he",
+     "start": 30.38,
+     "end": 30.559
+    },
+    {
+     "text": "surfs",
+     "start": 30.559,
+     "end": 30.871
+    },
+    {
+     "text": "the",
+     "start": 30.871,
+     "end": 31.094
+    },
+    {
+     "text": "soup.",
+     "start": 31.094,
+     "end": 31.541
+    },
+    {
+     "text": "Down",
+     "start": 31.541,
+     "end": 31.808
+    },
+    {
+     "text": "the",
+     "start": 31.808,
+     "end": 32.031
+    },
+    {
+     "text": "hallway.",
+     "start": 32.031,
+     "end": 32.612
+    },
+    {
+     "text": "Like",
+     "start": 32.612,
+     "end": 32.879
+    },
+    {
+     "text": "a",
+     "start": 32.879,
+     "end": 33.013
+    },
+    {
+     "text": "fucking",
+     "start": 33.013,
+     "end": 33.415
+    },
+    {
+     "text": "motorcycle.",
+     "start": 33.415,
+     "end": 34.129
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 34.129,
+   "end": 39.706,
+   "text": "He slides into his seat as the bell rings. The teacher looks at the puddle. At him. At the fucking puddle.",
+   "words": [
+    {
+     "text": "He",
+     "start": 34.129,
+     "end": 34.288
+    },
+    {
+     "text": "slides",
+     "start": 34.288,
+     "end": 34.607
+    },
+    {
+     "text": "into",
+     "start": 34.607,
+     "end": 34.846
+    },
+    {
+     "text": "his",
+     "start": 34.846,
+     "end": 35.045
+    },
+    {
+     "text": "seat",
+     "start": 35.045,
+     "end": 35.284
+    },
+    {
+     "text": "as",
+     "start": 35.284,
+     "end": 35.443
+    },
+    {
+     "text": "the",
+     "start": 35.443,
+     "end": 35.642
+    },
+    {
+     "text": "bell",
+     "start": 35.642,
+     "end": 35.881
+    },
+    {
+     "text": "rings.",
+     "start": 35.881,
+     "end": 36.32
+    },
+    {
+     "text": "The",
+     "start": 36.32,
+     "end": 36.519
+    },
+    {
+     "text": "teacher",
+     "start": 36.519,
+     "end": 36.877
+    },
+    {
+     "text": "looks",
+     "start": 36.877,
+     "end": 37.156
+    },
+    {
+     "text": "at",
+     "start": 37.156,
+     "end": 37.316
+    },
+    {
+     "text": "the",
+     "start": 37.316,
+     "end": 37.515
+    },
+    {
+     "text": "puddle.",
+     "start": 37.515,
+     "end": 37.993
+    },
+    {
+     "text": "At",
+     "start": 37.993,
+     "end": 38.152
+    },
+    {
+     "text": "him.",
+     "start": 38.152,
+     "end": 38.511
+    },
+    {
+     "text": "At",
+     "start": 38.511,
+     "end": 38.67
+    },
+    {
+     "text": "the",
+     "start": 38.67,
+     "end": 38.869
+    },
+    {
+     "text": "fucking",
+     "start": 38.869,
+     "end": 39.228
+    },
+    {
+     "text": "puddle.",
+     "start": 39.228,
+     "end": 39.706
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 39.706,
+   "end": 45.0,
+   "text": "Sixty-two. Barelypassingbrian is a fucking genius. Oh shit. The toilet's glowing.",
+   "words": [
+    {
+     "text": "Sixty-two.",
+     "start": 39.706,
+     "end": 40.405
+    },
+    {
+     "text": "Barelypassingbrian",
+     "start": 40.405,
+     "end": 41.404
+    },
+    {
+     "text": "is",
+     "start": 41.404,
+     "end": 41.604
+    },
+    {
+     "text": "a",
+     "start": 41.604,
+     "end": 41.753
+    },
+    {
+     "text": "fucking",
+     "start": 41.753,
+     "end": 42.203
+    },
+    {
+     "text": "genius.",
+     "start": 42.203,
+     "end": 42.802
+    },
+    {
+     "text": "Oh",
+     "start": 42.802,
+     "end": 43.002
+    },
+    {
+     "text": "shit.",
+     "start": 43.002,
+     "end": 43.501
+    },
+    {
+     "text": "The",
+     "start": 43.501,
+     "end": 43.751
+    },
+    {
+     "text": "toilet's",
+     "start": 43.751,
+     "end": 44.201
+    },
+    {
+     "text": "glowing.",
+     "start": 44.201,
+     "end": 44.85
+    }
+   ]
+  }
+ ]
+}

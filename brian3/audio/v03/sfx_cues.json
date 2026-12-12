@@ -1,0 +1,204 @@
+{
+ "video": "v03",
+ "note": "comic SFX words are shown IN the 3D scene (not as captions). Times are suggested placements; the friend can nudge to the animation.",
+ "cues": [
+  {
+   "shot": 1,
+   "comic_word": "VROOOM",
+   "file": "audio/sfx/jet.mp3",
+   "at_s": 1.003,
+   "gain": 0.55
+  },
+  {
+   "shot": 1,
+   "comic_word": "AIR HORN",
+   "file": "audio/sfx/air_horn.mp3",
+   "at_s": 3.12,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": "PING",
+   "file": "audio/sfx/ping.mp3",
+   "at_s": 6.189,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": "RECORD SCRATCH",
+   "file": "audio/sfx/record_scratch.mp3",
+   "at_s": 7.494,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 5.521,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 3,
+   "comic_word": "VROOOM",
+   "file": "audio/sfx/jet.mp3",
+   "at_s": 9.633,
+   "gain": 0.55
+  },
+  {
+   "shot": 3,
+   "comic_word": "BICYCLE BELL",
+   "file": "audio/sfx/bike_bell.mp3",
+   "at_s": 10.959,
+   "gain": 0.55
+  },
+  {
+   "shot": 3,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 8.955,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 4,
+   "comic_word": "CLUNK",
+   "file": "audio/sfx/clunk.mp3",
+   "at_s": 13.263,
+   "gain": 0.55
+  },
+  {
+   "shot": 4,
+   "comic_word": "DUCK QUACK",
+   "file": "audio/sfx/quack.mp3",
+   "at_s": 14.885,
+   "gain": 0.55
+  },
+  {
+   "shot": 4,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 12.445,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 5,
+   "comic_word": "WHOOOSH",
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 17.556,
+   "gain": 0.55
+  },
+  {
+   "shot": 5,
+   "comic_word": "CARTOON SCREAM",
+   "file": "audio/sfx/scream.mp3",
+   "at_s": 19.229,
+   "gain": 0.55
+  },
+  {
+   "shot": 5,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 16.713,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 6,
+   "comic_word": "RECORD SCRATCH",
+   "file": "audio/sfx/record_scratch.mp3",
+   "at_s": 22.075,
+   "gain": 0.55
+  },
+  {
+   "shot": 6,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 21.117,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 7,
+   "comic_word": "ZZZOOOM",
+   "file": "audio/sfx/jet.mp3",
+   "at_s": 27.124,
+   "gain": 0.55
+  },
+  {
+   "shot": 7,
+   "comic_word": "LASER BEAM",
+   "file": "audio/sfx/laser.mp3",
+   "at_s": 29.045,
+   "gain": 0.55
+  },
+  {
+   "shot": 7,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 26.164,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 8,
+   "comic_word": "KABOOM",
+   "file": "audio/sfx/boom.mp3",
+   "at_s": 31.807,
+   "gain": 0.55
+  },
+  {
+   "shot": 8,
+   "comic_word": "CHICKEN CLUCKS",
+   "file": "audio/sfx/chicken_clucks.mp3",
+   "at_s": 32.939,
+   "gain": 0.55
+  },
+  {
+   "shot": 8,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 31.22,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 9,
+   "comic_word": "CLAP CLAP",
+   "file": "audio/sfx/clap_clap.mp3",
+   "at_s": 35.382,
+   "gain": 0.55
+  },
+  {
+   "shot": 9,
+   "comic_word": "SAD TROMBONE",
+   "file": "audio/sfx/sad_trombone.mp3",
+   "at_s": 37.768,
+   "gain": 0.55
+  },
+  {
+   "shot": 9,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 34.201,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 10,
+   "comic_word": "DING",
+   "file": "audio/sfx/ding.mp3",
+   "at_s": 41.336,
+   "gain": 0.55
+  },
+  {
+   "shot": 10,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 40.482,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  }
+ ]
+}

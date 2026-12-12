@@ -1,0 +1,218 @@
+{
+ "video": "v01",
+ "note": "comic SFX words are shown IN the 3D scene (not as captions). Times are suggested placements; the friend can nudge to the animation.",
+ "cues": [
+  {
+   "shot": 1,
+   "comic_word": "RRRRUMBLE",
+   "file": "audio/sfx/rumble.mp3",
+   "at_s": 0.985,
+   "gain": 0.55
+  },
+  {
+   "shot": 1,
+   "comic_word": "GOOSE HONK",
+   "file": "audio/sfx/goose_honk.mp3",
+   "at_s": 3.064,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": "SNAP",
+   "file": "audio/sfx/snap.mp3",
+   "at_s": 6.034,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": "BOING",
+   "file": "audio/sfx/boing.mp3",
+   "at_s": 7.22,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 5.422,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 3,
+   "comic_word": "WHOOOSH",
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 9.374,
+   "gain": 0.55
+  },
+  {
+   "shot": 3,
+   "comic_word": "DOLPHIN SQUEAK",
+   "file": "audio/sfx/dolphin.mp3",
+   "at_s": 11.02,
+   "gain": 0.55
+  },
+  {
+   "shot": 3,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 8.544,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 4,
+   "comic_word": "SLUUURP",
+   "file": "audio/sfx/sluurp.mp3",
+   "at_s": 13.562,
+   "gain": 0.55
+  },
+  {
+   "shot": 4,
+   "comic_word": "TROMBONE SLIDE",
+   "file": "audio/sfx/trombone_slide.mp3",
+   "at_s": 14.904,
+   "gain": 0.55
+  },
+  {
+   "shot": 4,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 12.876,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 5,
+   "comic_word": "SPLASH",
+   "file": "audio/sfx/splash.mp3",
+   "at_s": 17.11,
+   "gain": 0.55
+  },
+  {
+   "shot": 5,
+   "comic_word": "DUCK QUACK",
+   "file": "audio/sfx/quack.mp3",
+   "at_s": 18.485,
+   "gain": 0.55
+  },
+  {
+   "shot": 5,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 16.408,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 6,
+   "comic_word": "PLOP",
+   "file": "audio/sfx/plop.mp3",
+   "at_s": 21.229,
+   "gain": 0.55
+  },
+  {
+   "shot": 6,
+   "comic_word": "SAD TROMBONE",
+   "file": "audio/sfx/sad_trombone.mp3",
+   "at_s": 23.658,
+   "gain": 0.55
+  },
+  {
+   "shot": 6,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 20.028,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 7,
+   "comic_word": "CLANG",
+   "file": "audio/sfx/clang.mp3",
+   "at_s": 27.142,
+   "gain": 0.55
+  },
+  {
+   "shot": 7,
+   "comic_word": "BOSS MUSIC STAB",
+   "file": "audio/sfx/boss_stab.mp3",
+   "at_s": 28.56,
+   "gain": 0.55
+  },
+  {
+   "shot": 7,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 26.42,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 8,
+   "comic_word": "SPLOOOSH",
+   "file": "audio/sfx/sploosh.mp3",
+   "at_s": 30.909,
+   "gain": 0.55
+  },
+  {
+   "shot": 8,
+   "comic_word": "AIR HORN",
+   "file": "audio/sfx/air_horn.mp3",
+   "at_s": 32.401,
+   "gain": 0.55
+  },
+  {
+   "shot": 8,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 30.152,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 9,
+   "comic_word": "SKRRREEEE",
+   "file": "audio/sfx/skid.mp3",
+   "at_s": 35.133,
+   "gain": 0.55
+  },
+  {
+   "shot": 9,
+   "comic_word": "CARTOON GULP",
+   "file": "audio/sfx/gulp.mp3",
+   "at_s": 37.252,
+   "gain": 0.55
+  },
+  {
+   "shot": 9,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 34.079,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 10,
+   "comic_word": "CONFETTI CHEER",
+   "file": "audio/sfx/cheer_confetti.mp3",
+   "at_s": 40.659,
+   "gain": 0.55
+  },
+  {
+   "shot": 10,
+   "comic_word": "DING",
+   "file": "audio/sfx/ding.mp3",
+   "at_s": 42.671,
+   "gain": 0.55
+  },
+  {
+   "shot": 10,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 39.656,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  }
+ ]
+}

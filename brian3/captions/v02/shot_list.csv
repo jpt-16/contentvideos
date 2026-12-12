@@ -1,0 +1,11 @@
+shot,start_s,end_s,duration_s,frames_30fps,voice_line,keyframes,sfx
+shot_01,0.0,5.349,5.349,160,The substitute is a nine-foot fucking robot. Wrong answer deletes your desk. Kevin is now in the goddamn ceiling.,"v2_01a, v2_01b",zzap ZZZAP + squeaky_toy SQUEAKY TOY
+shot_02,5.349,9.081,3.732,112,Barelypassingbrian. What is the capital of France? Uh. France? Fuck.,"v2_02a, v2_02b",bzzzt BZZZT + scream CARTOON SCREAM
+shot_03,9.081,12.478,3.397,102,His desk is gone. His chair is gone. He is sitting on a fucking pencil.,"v2_03a, v2_03b",squeaky_toy SQUEAK + kazoo KAZOO
+shot_04,12.478,16.996,4.518,136,"Then the robot grows a third arm. It's holding a fraction. A spinning, murderous fraction. Shit.","v2_04a, v2_04b",buzzsaw WHIRRRR + rubber_chicken RUBBER CHICKEN
+shot_05,16.996,20.506,3.51,105,Barelypassingbrian runs like hell. The robot does not use fucking doors.,"v2_05a, v2_05b",crash CRASH! + bowling BOWLING STRIKE
+shot_06,20.506,26.066,5.56,167,The robot wants five fucking paragraphs on the American Revolution. In two seconds. All barelypassingbrian knows is tacos.,"v2_06a, v2_06b",bonk BONK + hamster_wheel HAMSTER WHEEL SQUEAK
+shot_07,26.066,30.272,4.206,126,So he writes about the Boston Taco Party. Five pages. Of pure fucking tacos.,"v2_07a, v2_07b",typing TYPE TYPE TYPE + mariachi MARIACHI TRUMPET
+shot_08,30.272,33.749,3.477,104,The robot reads it. Its eyes start spinning. Error: too fucking delicious.,"v2_08a, v2_08b",error_beeps BEEP BEEP BEEP + slot_jackpot SLOT MACHINE JACKPOT
+shot_09,33.749,39.558,5.809,174,The robot's head launches into fucking space. Every desk comes back. Kevin lands in his seat. He is wearing a sombrero. Nobody asked.,"v2_09a, v2_09b",boom BOOM + firework FIREWORK + cricket CRICKET CHIRP
+shot_10,39.558,45.0,5.442,163,"Sixty-one. Barelypassingbrian is a fucking genius. Tomorrow's sub is a twelve-foot robot. Oh, shit.","v2_10a, v2_10b, v2_tag",ding DING + boss_stab BOSS MUSIC STAB

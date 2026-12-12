@@ -1,0 +1,225 @@
+{
+ "video": "v02",
+ "note": "comic SFX words are shown IN the 3D scene (not as captions). Times are suggested placements; the friend can nudge to the animation.",
+ "cues": [
+  {
+   "shot": 1,
+   "comic_word": "ZZZAP",
+   "file": "audio/sfx/zzap.mp3",
+   "at_s": 0.963,
+   "gain": 0.55
+  },
+  {
+   "shot": 1,
+   "comic_word": "SQUEAKY TOY",
+   "file": "audio/sfx/squeaky_toy.mp3",
+   "at_s": 2.995,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": "BZZZT",
+   "file": "audio/sfx/bzzzt.mp3",
+   "at_s": 6.021,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": "CARTOON SCREAM",
+   "file": "audio/sfx/scream.mp3",
+   "at_s": 7.439,
+   "gain": 0.55
+  },
+  {
+   "shot": 2,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 5.299,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 3,
+   "comic_word": "SQUEAK",
+   "file": "audio/sfx/squeaky_toy.mp3",
+   "at_s": 9.692,
+   "gain": 0.55
+  },
+  {
+   "shot": 3,
+   "comic_word": "KAZOO",
+   "file": "audio/sfx/kazoo.mp3",
+   "at_s": 10.983,
+   "gain": 0.55
+  },
+  {
+   "shot": 3,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 9.031,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 4,
+   "comic_word": "WHIRRRR",
+   "file": "audio/sfx/buzzsaw.mp3",
+   "at_s": 13.291,
+   "gain": 0.55
+  },
+  {
+   "shot": 4,
+   "comic_word": "RUBBER CHICKEN",
+   "file": "audio/sfx/rubber_chicken.mp3",
+   "at_s": 15.008,
+   "gain": 0.55
+  },
+  {
+   "shot": 4,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 12.428,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 5,
+   "comic_word": "CRASH!",
+   "file": "audio/sfx/crash.mp3",
+   "at_s": 17.628,
+   "gain": 0.55
+  },
+  {
+   "shot": 5,
+   "comic_word": "BOWLING STRIKE",
+   "file": "audio/sfx/bowling.mp3",
+   "at_s": 18.962,
+   "gain": 0.55
+  },
+  {
+   "shot": 5,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 16.946,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 6,
+   "comic_word": "BONK",
+   "file": "audio/sfx/bonk.mp3",
+   "at_s": 21.507,
+   "gain": 0.55
+  },
+  {
+   "shot": 6,
+   "comic_word": "HAMSTER WHEEL SQUEAK",
+   "file": "audio/sfx/hamster_wheel.mp3",
+   "at_s": 23.62,
+   "gain": 0.55
+  },
+  {
+   "shot": 6,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 20.456,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 7,
+   "comic_word": "TYPE TYPE TYPE",
+   "file": "audio/sfx/typing.mp3",
+   "at_s": 26.823,
+   "gain": 0.55
+  },
+  {
+   "shot": 7,
+   "comic_word": "MARIACHI TRUMPET",
+   "file": "audio/sfx/mariachi.mp3",
+   "at_s": 28.421,
+   "gain": 0.55
+  },
+  {
+   "shot": 7,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 26.016,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 8,
+   "comic_word": "BEEP BEEP BEEP",
+   "file": "audio/sfx/error_beeps.mp3",
+   "at_s": 30.898,
+   "gain": 0.55
+  },
+  {
+   "shot": 8,
+   "comic_word": "SLOT MACHINE JACKPOT",
+   "file": "audio/sfx/slot_jackpot.mp3",
+   "at_s": 32.219,
+   "gain": 0.55
+  },
+  {
+   "shot": 8,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 30.222,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 9,
+   "comic_word": "BOOM",
+   "file": "audio/sfx/boom.mp3",
+   "at_s": 34.795,
+   "gain": 0.55
+  },
+  {
+   "shot": 9,
+   "comic_word": "FIREWORK",
+   "file": "audio/sfx/firework.mp3",
+   "at_s": 37.002,
+   "gain": 0.55
+  },
+  {
+   "shot": 9,
+   "comic_word": "CRICKET CHIRP",
+   "file": "audio/sfx/cricket.mp3",
+   "at_s": 39.209,
+   "gain": 0.55
+  },
+  {
+   "shot": 9,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 33.699,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  },
+  {
+   "shot": 10,
+   "comic_word": "DING",
+   "file": "audio/sfx/ding.mp3",
+   "at_s": 40.538,
+   "gain": 0.55
+  },
+  {
+   "shot": 10,
+   "comic_word": "BOSS MUSIC STAB",
+   "file": "audio/sfx/boss_stab.mp3",
+   "at_s": 42.606,
+   "gain": 0.55
+  },
+  {
+   "shot": 10,
+   "comic_word": null,
+   "file": "audio/sfx/whoosh.mp3",
+   "at_s": 39.508,
+   "gain": 0.3,
+   "note": "cut whoosh"
+  }
+ ]
+}

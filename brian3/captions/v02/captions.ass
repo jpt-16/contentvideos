@@ -1,0 +1,83 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,Inter ExtraBold,88,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,470,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.80,Cap,,0,0,0,,THE SUBSTITUTE IS
+Dialogue: 0,0:00:00.80,0:00:01.63,Cap,,0,0,0,,A NINE-FOOT {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.63,0:00:02.05,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ROBOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.05,0:00:02.96,Cap,,0,0,0,,WRONG ANSWER DELETES
+Dialogue: 0,0:00:02.96,0:00:03.57,Cap,,0,0,0,,YOUR DESK
+Dialogue: 0,0:00:03.57,0:00:04.17,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}KEVIN{\c&HFFFFFF&} IS NOW
+Dialogue: 0,0:00:04.17,0:00:04.86,Cap,,0,0,0,,IN THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GODDAMN{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.86,0:00:05.35,Cap,,0,0,0,,CEILING
+Dialogue: 0,0:00:05.35,0:00:06.30,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.30,0:00:06.90,Cap,,0,0,0,,WHAT IS THE
+Dialogue: 0,0:00:06.90,0:00:07.89,Cap,,0,0,0,,CAPITAL OF FRANCE
+Dialogue: 0,0:00:07.89,0:00:08.21,Cap,,0,0,0,,UH
+Dialogue: 0,0:00:08.21,0:00:08.68,Cap,,0,0,0,,FRANCE
+Dialogue: 0,0:00:08.68,0:00:09.08,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCK{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.08,0:00:09.61,Cap,,0,0,0,,HIS DESK IS
+Dialogue: 0,0:00:09.61,0:00:09.97,Cap,,0,0,0,,GONE
+Dialogue: 0,0:00:09.97,0:00:10.53,Cap,,0,0,0,,HIS CHAIR IS
+Dialogue: 0,0:00:10.53,0:00:10.89,Cap,,0,0,0,,GONE
+Dialogue: 0,0:00:10.89,0:00:11.49,Cap,,0,0,0,,HE IS SITTING
+Dialogue: 0,0:00:11.49,0:00:12.05,Cap,,0,0,0,,ON A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.05,0:00:12.48,Cap,,0,0,0,,PENCIL
+Dialogue: 0,0:00:12.48,0:00:13.14,Cap,,0,0,0,,THEN THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ROBOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.14,0:00:13.76,Cap,,0,0,0,,GROWS A THIRD
+Dialogue: 0,0:00:13.76,0:00:14.09,Cap,,0,0,0,,ARM
+Dialogue: 0,0:00:14.09,0:00:14.72,Cap,,0,0,0,,IT'S HOLDING A
+Dialogue: 0,0:00:14.72,0:00:15.23,Cap,,0,0,0,,FRACTION
+Dialogue: 0,0:00:15.23,0:00:15.71,Cap,,0,0,0,,A SPINNING
+Dialogue: 0,0:00:15.71,0:00:16.63,Cap,,0,0,0,,MURDEROUS FRACTION
+Dialogue: 0,0:00:16.63,0:00:17.00,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SHIT{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.00,0:00:17.78,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.78,0:00:18.63,Cap,,0,0,0,,RUNS LIKE HELL
+Dialogue: 0,0:00:18.63,0:00:19.34,Cap,,0,0,0,,THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ROBOT{\c&HFFFFFF&} DOES
+Dialogue: 0,0:00:19.34,0:00:20.08,Cap,,0,0,0,,NOT USE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.08,0:00:20.51,Cap,,0,0,0,,DOORS
+Dialogue: 0,0:00:20.51,0:00:21.21,Cap,,0,0,0,,THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ROBOT{\c&HFFFFFF&} WANTS
+Dialogue: 0,0:00:21.21,0:00:22.21,Cap,,0,0,0,,FIVE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&} PARAGRAPHS
+Dialogue: 0,0:00:22.21,0:00:22.91,Cap,,0,0,0,,ON THE AMERICAN
+Dialogue: 0,0:00:22.91,0:00:23.51,Cap,,0,0,0,,REVOLUTION
+Dialogue: 0,0:00:23.51,0:00:24.32,Cap,,0,0,0,,IN TWO SECONDS
+Dialogue: 0,0:00:24.32,0:00:25.25,Cap,,0,0,0,,ALL {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.25,0:00:26.07,Cap,,0,0,0,,KNOWS IS {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}TACOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.07,0:00:26.74,Cap,,0,0,0,,SO HE WRITES
+Dialogue: 0,0:00:26.74,0:00:27.58,Cap,,0,0,0,,ABOUT THE BOSTON
+Dialogue: 0,0:00:27.58,0:00:28.30,Cap,,0,0,0,,TACO PARTY
+Dialogue: 0,0:00:28.30,0:00:29.01,Cap,,0,0,0,,FIVE PAGES
+Dialogue: 0,0:00:29.01,0:00:29.81,Cap,,0,0,0,,OF PURE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.81,0:00:30.27,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}TACOS{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.27,0:00:30.97,Cap,,0,0,0,,THE {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ROBOT{\c&HFFFFFF&} READS
+Dialogue: 0,0:00:30.97,0:00:31.26,Cap,,0,0,0,,IT
+Dialogue: 0,0:00:31.26,0:00:31.92,Cap,,0,0,0,,ITS EYES START
+Dialogue: 0,0:00:31.92,0:00:32.43,Cap,,0,0,0,,SPINNING
+Dialogue: 0,0:00:32.43,0:00:33.20,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ERROR{\c&HFFFFFF&} {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}TOO{\c&HFFFFFF&} {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.20,0:00:33.75,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}DELICIOUS{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.75,0:00:34.40,Cap,,0,0,0,,THE ROBOT'S HEAD
+Dialogue: 0,0:00:34.40,0:00:35.24,Cap,,0,0,0,,LAUNCHES INTO {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.24,0:00:35.62,Cap,,0,0,0,,SPACE
+Dialogue: 0,0:00:35.62,0:00:36.30,Cap,,0,0,0,,EVERY DESK COMES
+Dialogue: 0,0:00:36.30,0:00:36.64,Cap,,0,0,0,,BACK
+Dialogue: 0,0:00:36.64,0:00:37.25,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}KEVIN{\c&HFFFFFF&} LANDS IN
+Dialogue: 0,0:00:37.25,0:00:37.76,Cap,,0,0,0,,HIS SEAT
+Dialogue: 0,0:00:37.76,0:00:38.34,Cap,,0,0,0,,HE IS WEARING
+Dialogue: 0,0:00:38.34,0:00:38.91,Cap,,0,0,0,,A SOMBRERO
+Dialogue: 0,0:00:38.91,0:00:39.56,Cap,,0,0,0,,NOBODY ASKED
+Dialogue: 0,0:00:39.56,0:00:40.16,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SIXTY-ONE{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.16,0:00:41.03,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}BARELYPASSINGBRIAN{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.03,0:00:41.73,Cap,,0,0,0,,IS A {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}FUCKING{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.73,0:00:42.25,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}GENIUS{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.25,0:00:43.12,Cap,,0,0,0,,TOMORROW'S SUB IS
+Dialogue: 0,0:00:43.12,0:00:44.24,Cap,,0,0,0,,A TWELVE-FOOT {\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}ROBOT{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.24,0:00:44.42,Cap,,0,0,0,,OH
+Dialogue: 0,0:00:44.42,0:00:45.00,Cap,,0,0,0,,{\c&H3FD2FF&\t(0,70,\fscx118\fscy118)\t(70,140,\fscx100\fscy100)}SHIT{\c&HFFFFFF&}
